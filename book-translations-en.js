@@ -993,5 +993,269 @@ window.IYABookEnglish = {
       "Track your progress through small, consistent steps.",
       "Resume your habit after interruptions."
     ]
+  },
+  "zengin-baba-yoksul-baba": {
+    "title": "Rich Dad Poor Dad",
+    "genre": "Financial literacy",
+    "intro": "Money management, cash flow and financial literacy explored through two father figures.",
+    "body": "<p>Why do the rich become richer while the poor often remain in the same position? Is there <strong>a language of money that schools do not teach?</strong><br>In <em>Rich Dad Poor Dad</em>, Robert T. Kiyosaki answers these questions through two figures from his life: <strong>“Rich Dad”</strong> and <strong>“Poor Dad.”</strong><br>One is a university-educated, salaried government employee;<br>the other is an entrepreneur with a high-school education.<br>One says, <strong>“Study hard and find a good job,”</strong><br>while the other encourages financial literacy and making money work for you.</p>\n<p>Kiyosaki grows up with these two father figures and, by observing their differences, comes to believe that <strong>wealth is about mindset as well as income.</strong> The book argues that financial freedom depends not simply on a salary, but on one's relationship with money.</p>\n<p>Poor Dad goes to work each morning, receives his salary and tries to make ends meet.<br>Rich Dad offers a different perspective:</p>\n<p><strong>Depending entirely on a paycheck limits your financial independence.</strong></p>\n<p>No matter how hard you work, the cycle of earning and spending continues if your resources never generate income of their own.</p>\n<p>In Kiyosaki's account, wealthy people do more than work: they build <strong>income-generating systems.</strong><br>They invest, purchase property, establish businesses and benefit from the returns their money can generate.<br><strong>Salary = income.<br>System = assets.<br>Wealth = the ability to build assets.</strong></p>\n<p>Kiyosaki criticizes the school system for neglecting financial education.<br>Students learn mathematics, history and science, but he argues that practical subjects such as <strong>money management, investing, cash flow and understanding debt</strong> receive insufficient attention.</p>\n<p><strong>Financial literacy begins with four basic concepts:</strong></p>\n<p><strong>Income:</strong> money you receive.</p>\n<p><strong>Expenses:</strong> money you spend.</p>\n<p><strong>Assets:</strong> in Kiyosaki's cash-flow framework, things that generate money for you.</p>\n<p><strong>Liabilities:</strong> obligations that take money away from you.</p>\n<p>Kiyosaki contrasts purchasing income-producing assets with buying things that generate expenses while treating them as assets, such as expensive cars, large televisions and purchases financed through credit.</p>\n<p>Rich Dad expresses the distinction this way:</p>\n<p><strong>An income-producing asset can earn money even while you sleep.</strong></p>\n<p>A home, car or credit-card purchase can generate ongoing costs.<br>Rental property, digital products, a published book or investment funds may generate income, although their returns are not guaranteed. This is the author's simplified cash-flow distinction, rather than a formal accounting definition.</p>\n<p>Kiyosaki describes a cycle in which people who build wealth manage money as follows:</p>\n<p><strong>Income → allocated to assets.</strong></p>\n<p><strong>Assets → potentially generate further income.</strong></p>\n<p><strong>New income → directed toward additional assets.</strong></p>\n<p><strong>Building this cycle can help a person work toward financial independence.</strong></p>\n<p>Poor Dad seeks <strong>secure employment.</strong><br>Rich Dad favors taking calculated risks.<br>His approach includes investing with borrowed money, experiencing losses and trying again. His reasoning is that:</p>\n<p><strong>Losses can provide opportunities to learn.</strong></p>\n<p>Fear of losing money may prevent some people from pursuing opportunities.<br>However, Kiyosaki argues that learning to accept the possibility of mistakes is part of developing financial skills. Risk-taking must still be weighed against potential losses.</p>\n<p>Poor Dad says:</p>\n<p><strong>“I can't afford it.”</strong></p>\n<p>Rich Dad asks instead:</p>\n<p><strong>“What would it take for me to afford it?”</strong></p>\n<p>One response closes a door; the other looks for a possible opening.<br>Kiyosaki believes financial progress begins partly with the way people think.<br>He encourages looking for practical solutions rather than stopping at excuses.</p>\n<p>In this framework, building wealth means more than earning money; it also involves examining your beliefs about money.<br>Kiyosaki suggests that viewing money itself as inherently bad may create psychological barriers to financial goals.</p>\n<p>Rich Dad's advice can be summarized as follows:</p>\n<p><strong>Develop something of your own rather than devoting your entire working life solely to building someone else's wealth.</strong></p>\n<p>This does not necessarily mean establishing a company.</p>\n<p><strong>Developing an additional source of income.</strong></p>\n<p><strong>Creating digital content.</strong></p>\n<p><strong>Renting out property.</strong></p>\n<p><strong>Making informed investments.</strong></p>\n<p>In other words, the idea is to <strong>build a system of your own.</strong><br>Depending on a single job can leave you vulnerable if that job ends.<br>Building your own sources of income may offer greater control over time and finances, although running a business also involves uncertainty.</p>\n<p>Many people earn a good salary yet continually run short of money.<br>The issue is not only how much you earn, but also <strong>what you do with the money you receive.</strong></p>\n<p>Kiyosaki encourages people to manage their money deliberately before spending it.</p>\n<p>Monitor your spending.</p>\n<p><strong>Consider investing as part of a balanced financial plan.</strong></p>\n<p><strong>Continue learning how to increase your earning capacity.</strong></p>\n<p>The book contrasts increasing consumption as income rises with directing additional income toward long-term assets.</p>\n<p>According to Kiyosaki, one of the most valuable investments is:</p>\n<p><strong>Investing in yourself.</strong></p>\n<p>People who read books, attend educational seminars and acquire new skills can gradually develop <strong>financial intelligence.</strong></p>\n<p>When facing difficulties, they ask not only why something happened to them, but also what they can learn from it.<br>This perspective can help them continue developing their skills.</p>\n<p><em>Editor's note: This summary is not investment advice. Borrowing and investing involve a risk of loss.</em></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "The rich make money work for them"
+      ],
+      [
+        6,
+        "Financial literacy: practical knowledge beyond school"
+      ],
+      [
+        13,
+        "Cash flow: assets or liabilities?"
+      ],
+      [
+        21,
+        "Courage and calculated risk"
+      ],
+      [
+        24,
+        "Mindset and financial beliefs"
+      ],
+      [
+        30,
+        "Build something of your own"
+      ],
+      [
+        38,
+        "The art of managing money"
+      ],
+      [
+        44,
+        "Keep learning: develop financial intelligence"
+      ]
+    ],
+    "ideas": [
+      [
+        "Financial literacy",
+        "Learn the concepts of income, expenses, assets and liabilities."
+      ],
+      [
+        "Cash flow",
+        "Evaluate your financial position by tracking income and expenditure."
+      ],
+      [
+        "Learning",
+        "Continue developing your knowledge of money management and investing."
+      ],
+      [
+        "Risk",
+        "Consider potential losses and borrowing risks when making investment decisions."
+      ]
+    ],
+    "lessons": [
+      "Track your income and expenses regularly.",
+      "Evaluate risks and costs before investing.",
+      "Devote time to improving your financial knowledge."
+    ]
+  },
+  "aliskanliklarin-gucu": {
+    "title": "The Power of Habit",
+    "genre": "Habits",
+    "intro": "Changing individual and organizational habits by understanding the cue, routine and reward loop.",
+    "body": "<p><strong>Are you in control of your life, or are your habits?</strong><br>Why do some people change easily while others remain trapped in the same cycle?<br>Many of the decisions you make throughout the day are not deliberate choices, but <strong>habitual responses.</strong></p>\n<p>In <em>The Power of Habit</em>, Charles Duhigg explains the automatic mechanisms behind behavior and shows how you can begin to redesign them.<br>Change, in his framework, begins not with willpower alone, but with <strong>restructuring habit loops.</strong></p>\n<p>Every habit involves three basic stages:</p>\n<p><strong>Cue:</strong> something that triggers a behavior.</p>\n<p><strong>Routine:</strong> the behavior that has become automatic.</p>\n<p><strong>Reward:</strong> the outcome that encourages the brain to repeat the behavior.</p>\n<p><strong>Example:</strong></p>\n<p><strong>Cue:</strong> boredom.</p>\n<p><strong>Routine:</strong> opening social media.</p>\n<p><strong>Reward:</strong> temporary relief through distraction.</p>\n<p>As this three-part loop is repeated, the brain strengthens the association, and the behavior can become automatic without requiring conscious deliberation.</p>\n<p>Once the brain has formed a habit, completely erasing it can be difficult.<br>However, <strong>changing it is possible.</strong></p>\n<p>To change an unwanted habit, Duhigg suggests keeping the existing cue, developing a new routine and preserving the reward where possible.</p>\n<p><strong>Example:</strong></p>\n<p>When the urge to smoke arises (<strong>cue</strong>),</p>\n<p>try a breathing exercise (<strong>new routine</strong>),</p>\n<p>and seek a sense of relaxation (<strong>similar reward</strong>).</p>\n<p>Behavioral change can become easier when it follows a recognizable pattern. Nicotine dependence may also require additional support or treatment.</p>\n<p>Some habits affect not only the behavior itself but also other areas of your life.<br>Duhigg calls these <strong>keystone habits.</strong></p>\n<p><strong>Examples:</strong></p>\n<p><strong>Exercise:</strong> potentially better sleep, eating habits and mood.</p>\n<p><strong>Daily planning:</strong> more efficient work and less stress.</p>\n<p><strong>Regular reading:</strong> broader vocabulary, confidence and focus.</p>\n<p>These habits can produce a domino effect across several areas of life.<br>If you are unsure where to begin, choose one foundational habit.</p>\n<p><strong>Willpower has limits.</strong><br>Tiredness, stress and the demands of repeated decisions can make self-regulation more difficult.</p>\n<p>Useful habits can therefore reduce the need to rely on willpower alone, because familiar behaviors require less conscious effort.</p>\n<p>As a behavior becomes automatic, it may demand less deliberate self-control.</p>\n<p><strong>Examples:</strong></p>\n<p>Drinking a glass of water as part of your morning routine.</p>\n<p>Reading a book at a regular time in the evening.</p>\n<p><strong>Behaviors that require less mental effort can make consistent progress easier.</strong></p>\n<p>If you want to change a habit, begin by noticing its individual components.</p>\n<p>Duhigg recommends examining a habit loop through four questions:</p>\n<p><strong>What triggers the cue?</strong> A time, location, mood or another person?</p>\n<p><strong>What is the routine?</strong> What do you actually do?</p>\n<p><strong>What is the reward?</strong> What do you get from it?</p>\n<p><strong>Could a different routine provide a similar reward?</strong></p>\n<p>This analysis can help you understand the habit and experiment with a replacement behavior.</p>\n<p>The book explains that habits shape not only individuals but also <strong>companies, teams and institutions.</strong><br>Organizational change often requires understanding and deliberately improving shared routines.</p>\n<p><strong>Examples:</strong></p>\n<p>Starbucks trains employees to manage difficult customer interactions and regulate their responses.</p>\n<p>Retailers analyze customers' shopping patterns.</p>\n<p>Shopping algorithms use behavioral patterns to make predictions.</p>\n<p>Habits are therefore not simply an individual influence; they can also become a <strong>systemic force.</strong></p>\n<p>Duhigg argues that people sometimes justify unwanted habits by saying that this is simply who they are.<br>Behaviors can become deeply established through repeated experiences and choices, including those made without conscious awareness.</p>\n<p><strong>The encouraging news:</strong> repeated alternative behaviors can also help change established patterns.</p>\n<p><strong>A habit describes what you do, not the entirety of who you are.</strong></p>\n<p>Believing that a habit can change is an important part of sustaining the effort.</p>\n<p>That is why the process of change need not be undertaken alone.</p>\n<p>Support groups.</p>\n<p>Shared goals.</p>\n<p>Accountability to others.</p>\n<p>These can help sustain a person's belief in the possibility of change.</p>\n<p>When confidence in change is low, setbacks may be harder to overcome.<br>With realistic expectations, support and repeated practice, a new routine can gradually become part of everyday life.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "The habit loop: cue, routine and reward"
+      ],
+      [
+        11,
+        "Replacing unwanted routines"
+      ],
+      [
+        18,
+        "Keystone habits and their wider effects"
+      ],
+      [
+        24,
+        "Willpower and automatic behavior"
+      ],
+      [
+        31,
+        "Recognizing the habit loop"
+      ],
+      [
+        38,
+        "Organizational habits"
+      ],
+      [
+        44,
+        "Habits, identity and choices"
+      ],
+      [
+        47,
+        "Belief and lasting change"
+      ]
+    ],
+    "ideas": [
+      [
+        "The habit loop",
+        "Recognize the cue, routine and reward."
+      ],
+      [
+        "A new routine",
+        "Try a healthier behavior that meets a similar need."
+      ],
+      [
+        "Keystone habits",
+        "One consistent habit may support other areas of life."
+      ],
+      [
+        "Belief and support",
+        "Social support and sustainable goals may help during the process of change."
+      ]
+    ],
+    "lessons": [
+      "Observe the triggers behind your habits.",
+      "Reinforce new behaviors through regular repetition.",
+      "Seek support when you need it."
+    ]
+  },
+  "iyi-hissetmek": {
+    "title": "Feeling Good: The New Mood Therapy",
+    "genre": "Cognitive behavioral therapy",
+    "intro": "A self-help book exploring cognitive distortions, automatic thoughts and the relationship between thinking and emotions.",
+    "body": "<p>Why do you feel bad? Is life really that difficult, or could your mind sometimes be <strong>interpreting things in misleading ways?</strong></p>\n<p>In <em>Feeling Good</em>, David D. Burns argues that depression, anxiety and difficulties with self-confidence are influenced not only by experiences themselves but also by the meanings we assign to them. At the heart of the book is this idea:</p>\n<p><strong>Our emotional pain can be influenced by the thoughts through which we respond to events.</strong></p>\n<p>Burns uses techniques from <strong>cognitive behavioral therapy (CBT)</strong> to explain, step by step, how people can identify and challenge unhelpful patterns of thinking.</p>\n<p>The central argument is that <strong>thoughts about events can influence the way you feel about them.</strong> This does not mean that external circumstances or biological factors are unimportant.</p>\n<p>For example:<br>– After a job interview, thinking <strong>“I was terrible; they definitely didn't like me”</strong> may leave you feeling distressed.<br>– Thinking <strong>“I was nervous, but I did my best”</strong> may help you feel calmer.<br>The event is the same, but the interpretation and emotional response differ.</p>\n<p>Burns argues that examining and changing patterns of thinking can help change emotional responses.</p>\n<p>Burns describes common thinking errors, or <strong>cognitive distortions,</strong> that can contribute to emotional distress. The following examples illustrate these patterns:</p>\n<p><strong>All-or-nothing thinking:</strong> “If I'm not perfect, I'm a failure.”</p>\n<p><strong>Overgeneralization:</strong> “If this didn't work out, nothing ever will.”</p>\n<p><strong>Mental filtering:</strong> focusing on one negative comment while ignoring ten positive ones.</p>\n<p><strong>Discounting the positive:</strong> “Anyone could have done that.”</p>\n<p><strong>Catastrophizing:</strong> “Everything is ruined and it will never get better.”</p>\n<p><strong>Emotional reasoning:</strong> “I feel terrible, so the situation must be terrible.”</p>\n<p><strong>Labeling:</strong> calling yourself stupid or incompetent rather than evaluating a specific mistake.</p>\n<p><strong>Mind reading:</strong> “They definitely don't like me.”</p>\n<p><strong>Fortune telling:</strong> “I'm going to embarrass myself again anyway.”</p>\n<p><strong>Self-blame:</strong> taking personal responsibility for everything that goes wrong.</p>\n<p>These interpretations are not necessarily facts; they are mental patterns that can be examined.</p>\n<p>Burns recommends the following steps to identify <strong>automatic thoughts</strong> associated with distressing emotions:</p>\n<p><strong>Notice the emotion:</strong> When do you begin to feel bad?</p>\n<p><strong>Identify the thought:</strong> What went through your mind at that moment?</p>\n<p><strong>Write it down:</strong> What exactly did you say to yourself?</p>\n<p><strong>Look for evidence:</strong> What evidence supports this thought, and what evidence challenges it?</p>\n<p><strong>Develop a more balanced thought:</strong> for example, “I genuinely did the best I could.”</p>\n<p><strong>Daily thought record:</strong> Situation – Emotion – Automatic thought – Evidence – Alternative thought.</p>\n<p><strong>Write yourself a letter:</strong> respond to your inner criticism as you would respond to a friend.</p>\n<p><strong>Cognitive distortion cards:</strong> write an example and a balanced alternative for each thinking pattern.</p>\n<p><strong>Emotional journal:</strong> observe how your emotions change throughout the day.</p>\n<p><strong>Notice positive experiences:</strong> record three good things each day.</p>\n<p>These exercises can help people externalize and examine their mental processes.</p>\n<p>People who find it difficult to accept mistakes,</p>\n<p>who continually seek approval,</p>\n<p>or who feel compelled to be flawless</p>\n<p>may experience persistent feelings of inadequacy associated with perfectionism.<br>Burns recommends cultivating <strong>self-compassion</strong> to help interrupt this cycle.</p>\n<p>Consider whether you speak to yourself in ways you would never speak to another person.</p>\n<p>– Instead of <strong>“I'm stupid,”</strong> try “Sometimes I make mistakes; that is part of being human.”<br>– Instead of <strong>“I've ruined everything again,”</strong> try “I'm struggling right now, but this situation may change.”</p>\n<p>Constantly comparing yourself with others can contribute to unhappiness.<br>Burns encourages examining not only what others say about you, but also what you tell yourself.</p>\n<p><strong>Emotional distress need not be permanent. Changing patterns of thought can sometimes help improve the way you feel.</strong></p>\n<p>Burns describes people whose symptoms of depression and anxiety improved through psychological techniques without medication.<br>The book is intended not just to convey information, but also to offer practical exercises for psychological well-being. Different people may benefit from different treatments, including medication.</p>\n<p><em>Editor's note: This book summary is not a substitute for diagnosis or treatment. Appropriate treatment and medication decisions for depression and anxiety should be discussed with a qualified healthcare professional.</em></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "How thoughts influence emotions"
+      ],
+      [
+        7,
+        "Cognitive distortions: mental traps"
+      ],
+      [
+        19,
+        "Identifying and questioning thoughts"
+      ],
+      [
+        25,
+        "Exercises for feeling better"
+      ],
+      [
+        31,
+        "Perfectionism and feelings of inadequacy"
+      ],
+      [
+        35,
+        "How you speak to yourself"
+      ],
+      [
+        37,
+        "Social comparison and approval seeking"
+      ],
+      [
+        38,
+        "Depression and anxiety can improve"
+      ]
+    ],
+    "ideas": [
+      [
+        "Thoughts and emotions",
+        "The meanings assigned to events can influence emotions."
+      ],
+      [
+        "Cognitive distortions",
+        "Notice patterns such as overgeneralization, catastrophizing and mind reading."
+      ],
+      [
+        "Question your thoughts",
+        "Evaluate evidence that supports or challenges your interpretations."
+      ],
+      [
+        "Self-compassion",
+        "Develop more balanced self-talk instead of demanding perfection."
+      ]
+    ],
+    "lessons": [
+      "Notice and write down automatic thoughts.",
+      "Speak to yourself in a more balanced and compassionate way.",
+      "Seek professional support when emotional distress persists."
+    ]
+  },
+  "mutlu-olma-cesareti": {
+    "title": "The Courage to Be Happy",
+    "genre": "Adlerian psychology",
+    "intro": "A dialogue between a young man and a philosopher about happiness, freedom, relationships and contributing to society.",
+    "body": "<p><strong>Does happiness really require courage?</strong><br>What if, alongside the influence of your past, there are choices in the present that could help you move toward a more meaningful life?</p>\n<p>In <em>The Courage to Be Happy</em>, Ichiro Kishimi and Fumitake Koga examine a deeper, sometimes uncomfortable philosophical question behind everyday struggles:</p>\n<p><strong>What role does courage play in choosing a direction toward happiness?</strong></p>\n<p>The book is rooted in <strong>Adlerian psychology</strong> and unfolds as a dialogue between a young man and a philosopher.<br>The young man repeatedly objects, while the philosopher challenges familiar ways of thinking.<br>The result is not a simple recipe for changing yourself, but a philosophy that invites you to examine your assumptions.</p>\n<p>One of the central ideas is that the past influences us, but the way we understand it and act in the present also matters.</p>\n<p>From the perspective presented in the book:</p>\n<p><strong>The past need not completely determine the future; interpretation also matters.</strong></p>\n<p>The authors discuss how people may understand and use past experiences in relation to present goals.</p>\n<p>Adler's goal-oriented approach emphasizes the purposes of behavior rather than explaining everything solely through past events.</p>\n<p>The philosopher challenges explanations such as “I lacked love, so I cannot be confident” when they are treated as proof that change is impossible.<br>His intention is to emphasize present agency, although real trauma and neglect can have substantial lasting effects and are not simply excuses.</p>\n<p>The book presents a broad philosophical claim about emotional difficulties:<br>interpersonal relationships are central to many of the problems people experience.</p>\n<p>– Loneliness.<br>– Envy.<br>– Low self-confidence.<br>– Social anxiety.</p>\n<p>These difficulties can be influenced by the connections people form with others and the ways they compare themselves.</p>\n<p><strong>Improving the way you relate to others can be one route toward greater well-being.</strong></p>\n<p>According to the philosopher, a significant source of unhappiness is the desire for approval.</p>\n<p><strong>How do other people see me?</strong></p>\n<p><strong>Will they think badly of me?</strong></p>\n<p><strong>What if I am not accepted?</strong></p>\n<p>These concerns can encourage people to behave in ways that do not reflect their genuine values.<br>They may begin to live primarily for other people's approval.</p>\n<p>In the Adlerian perspective presented here, genuine freedom involves being yourself even when others do not approve.<br>It requires respecting other people's right to hold their own views without making their approval the measure of your worth.</p>\n<p>A recurring concept in the book is the <strong>separation of tasks.</strong><br>Each person should distinguish their own responsibilities from the choices that belong to other people.</p>\n<p><strong>Choosing whom to love is your task.</strong></p>\n<p><strong>Whether another person likes you is their task.</strong></p>\n<p>Constantly trying to manage other people's choices can lead to frustration.<br>You cannot completely control how others perceive you.</p>\n<p>This distinction is presented as a foundation for psychological freedom.</p>\n<p>At the center of Adlerian psychology is not isolation or individualism, but <strong>meaningful connection with the community.</strong></p>\n<p>The philosopher connects genuine confidence with experiencing a sense of contribution.</p>\n<p>– Doing meaningful work.<br>– Helping another person.<br>– Making even a small contribution.</p>\n<p>When people experience a sense of belonging, they may develop a stronger feeling of personal value.<br>In this account, confidence can grow through the satisfaction of contributing, rather than through seeking approval alone.</p>\n<p>The philosopher describes happiness in terms of a life that contributes to others without requiring the erasure of one's own needs.</p>\n<p>Neither put yourself above everyone else nor disregard your own worth.<br>The proposed balance involves:</p>\n<p><strong>The courage to be yourself.</strong></p>\n<p><strong>The courage to establish boundaries.</strong></p>\n<p><strong>The courage to contribute.</strong></p>\n<p>Happiness may develop through choices that encourage growth, rather than merely through choices that provide immediate comfort.</p>\n<p>The philosopher encourages the young man to focus on the day he is actually living, rather than becoming consumed by the future.</p>\n<p><strong>You cannot completely control the future.</strong></p>\n<p><strong>You cannot bring back the past.</strong></p>\n<p><strong>The present is where you can act.</strong></p>\n<p>The choices you make in the present contribute to the shape your life takes.</p>\n<p><strong>The Courage to Be Happy</strong> does not offer a guaranteed formula for happiness.<br>Instead, it challenges patterns of thinking that may stand in the way of a meaningful life.<br>Its concluding invitation can be expressed this way:</p>\n<p><strong>Recognize the influence of your past without treating it as the entirety of your future. Consider the responsibilities you can take on today, and find the courage to act.</strong></p>\n<p><em>Editor's note: The effects of trauma are real, and psychological distress is not simply a matter of personal choice. The philosophical approach presented in this book is not a substitute for professional psychological support.</em></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "Your past need not define your future"
+      ],
+      [
+        10,
+        "Personal difficulties and relationships"
+      ],
+      [
+        14,
+        "Moving beyond the search for approval"
+      ],
+      [
+        20,
+        "Your life, your responsibilities: understanding boundaries"
+      ],
+      [
+        25,
+        "Contribution and belonging"
+      ],
+      [
+        29,
+        "Meaningful living and courageous choices"
+      ],
+      [
+        35,
+        "Living in the here and now"
+      ]
+    ],
+    "ideas": [
+      [
+        "Separation of tasks",
+        "Distinguish your own choices from those that belong to others."
+      ],
+      [
+        "Seeking approval",
+        "Distinguish other people's opinions from your own values."
+      ],
+      [
+        "Contributing to society",
+        "Make room for meaningful relationships and mutual support."
+      ],
+      [
+        "Courage",
+        "Evaluate your choices today according to your values."
+      ]
+    ],
+    "lessons": [
+      "Focus on the choices you can influence.",
+      "Respect boundaries in relationships.",
+      "Approach yourself and others with understanding."
+    ]
   }
 };
