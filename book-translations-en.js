@@ -2821,5 +2821,249 @@ window.IYABookEnglish = {
       "Examine social expectations critically.",
       "Distinguish the consequences of actions from philosophical interpretations."
     ]
+  },
+  "seker-portakali": {
+    "title": "My Sweet Orange Tree",
+    "genre": "Classic",
+    "intro": "A childhood story about young Zezé’s imagination, longing for love, loneliness and encounters with loss.",
+    "body": "<p>Imagine <strong>a little boy with a vivid imagination and an enormous heart.</strong><br>He is often accused of misbehaving.<br>Yet nobody seems to notice the loneliness, hurt, imagination and, above all, longing for affection that he carries inside.</p>\n<p>José Mauro de Vasconcelos’s <em>My Sweet Orange Tree</em> is more than the story of a child growing up in a poor neighborhood.<br>It explores <strong>the absence of affection, the resilience of a child’s heart and what it means to grow up amid suffering.</strong><br>Throughout its pages, it seems to ask:</p>\n<p><strong>How much pain can a little child’s heart endure?</strong></p>\n<p>At the center of the novel is <strong>five-year-old Zezé.</strong><br>– He lives in an impoverished Brazilian neighborhood.<br>– He is intelligent and highly imaginative.<br>– He is frequently scolded and punished by his family.</p>\n<p>Zezé’s behavior is often misunderstood, and his punishments reflect that lack of understanding.<br>More than toys, he needs <strong>to be understood, loved and noticed.</strong></p>\n<p>In Zezé’s inner world, one refuge stands out:<br><strong>the young sweet orange tree in the garden, which he calls Minguinho.</strong></p>\n<p>– Zezé talks to the tree.<br>– He tells it his secrets.<br>– He shares his pain and hopes.<br>– Its imagined companionship eases his loneliness.</p>\n<p>For Zezé, the tree is not a toy; it is <strong>his imagination given a tangible form,</strong> part of a world he creates for himself.</p>\n<p><strong>The tree becomes a companion that seems to understand feelings he cannot easily share with others.</strong></p>\n<p>Zezé has rarely experienced the affection he longs for.<br>One day, he meets a Portuguese man in his neighborhood: <strong>Manuel Valadares.</strong></p>\n<p>– Valadares becomes an important source of affection in Zezé’s life.<br>– He listens and gradually develops a bond with him.<br>– Their relationship offers the boy companionship and hope.<br>– Above all, it conveys a message:</p>\n<p><strong>You matter.</strong></p>\n<p>To Zezé, Valadares becomes a father figure.<br>Their friendship forms one of the most meaningful emotional bonds of his childhood.</p>\n<p>Zezé’s story is not only about innocence; it is also <strong>a novel about encountering pain.</strong></p>\n<p>Even the world of childhood can contain:<br>– Loss<br>– Loneliness<br>– Physical punishment, misunderstanding and silence<br>– And the particularly painful experience of finding affection and then losing it.</p>\n<p>After losing Valadares, Zezé is forced to confront a devastating grief.<br>His emotional development is shaped not simply by age but by experiences far beyond what a young child should have to endure.</p>\n<p><strong>Loss leaves a lasting mark on Zezé’s heart and changes the way he experiences the world.</strong></p>\n<p>Through its deeper themes, the novel examines:</p>\n<p>– Poverty through a child’s eyes<br>– Lack of affection and violence within families<br>– Imagination as a refuge<br>– Growing up in the aftermath of loss<br>– The quiet longing of a heart deprived of affection</p>\n<p>Each of these themes is explored with considerable emotional depth.</p>\n<p>And the story reminds us of something important:</p>\n<p><strong>Every child needs a safe place to share their feelings, whether through imagination, trusted relationships or compassionate support.</strong></p>\n<p>Zezé is more than a fictional character.<br>He represents experiences that many people may recognize from childhood:</p>\n<p>– Feeling misunderstood<br>– Longing for affection<br>– Retreating into an inner world<br>– Carrying emotional burdens too heavy for a young child.</p>\n<p>That is why <em>My Sweet Orange Tree</em> is <strong>a book about childhood that speaks powerfully to adults as well.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Zezé: A Little Boy with a Heavy Burden"
+      ],
+      [
+        5,
+        "The Sweet Orange Tree: An Unusual Friendship"
+      ],
+      [
+        9,
+        "A Father Figure: Manuel Valadares"
+      ],
+      [
+        13,
+        "Childhood and Pain: Being Forced to Grow Up"
+      ],
+      [
+        17,
+        "What Does My Sweet Orange Tree Explore?"
+      ],
+      [
+        22,
+        "Why Is Zezé’s Story So Moving?"
+      ]
+    ],
+    "ideas": [
+      [
+        "Zezé",
+        "A young child’s need for understanding and affection lies at the heart of the novel."
+      ],
+      [
+        "Minguinho",
+        "The sweet orange tree provides a refuge in Zezé’s imaginative world."
+      ],
+      [
+        "Friendship",
+        "His bond with Manuel Valadares offers compassion and a sense of security."
+      ],
+      [
+        "Loss",
+        "The novel explores the profound effects of childhood bereavement."
+      ]
+    ],
+    "lessons": [
+      "Listen to children and take their feelings seriously.",
+      "Remember the value of compassion and understanding in relationships.",
+      "Make room for imagination and emotional support."
+    ]
+  },
+  "yasamak": {
+    "title": "To Live",
+    "genre": "Contemporary novel",
+    "intro": "The story of Fugui continuing to live through loss, family bonds and the social transformations of China.",
+    "body": "<p><strong>Life can be laughter one moment and a silence caught in the throat the next.</strong><br>Can a person still find a reason to live after losing almost everything?<br>When loved ones disappear, poverty weighs heavily and hope seems distant, what sustains a person?<br>Is living simply an act of existence, or can it also be an act of endurance?</p>\n<p>Yu Hua’s <em>To Live</em> is more than the story of one man.<br>Through his experiences, it gives voice to the suffering of ordinary people amid profound national upheavals.<br>Lives are lost, circumstances change, and <strong>life itself is slowly transformed.</strong></p>\n<p>The protagonist, <strong>Xu Fugui,</strong> was once a wealthy landowner who lived recklessly.<br>– He loses his fortune through gambling.<br>– His losses extend beyond property and money.<br>– His father dies, and his family’s circumstances, respect and prospects are profoundly altered.</p>\n<p>Through successive losses, he gradually learns to see life differently.<br>His experiences reveal dimensions of humanity that his former privileged existence had obscured.</p>\n<p><strong>Living is not always about gaining something; sometimes it means continuing despite painful losses.</strong></p>\n<p>The novel is not merely Fugui’s personal tragedy.<br>It also depicts the difficult turning points of modern Chinese history:</p>\n<p>– Civil war<br>– The Communist Revolution<br>– Land reform<br>– The Cultural Revolution<br>– The Great Chinese Famine</p>\n<p>Ideologies and leaders change over time, while ordinary people bear many of the consequences.<br>Fugui becomes a particularly moving representation of those whose everyday lives are reshaped by historical events.</p>\n<p><strong>History often records the powerful, while the burdens of upheaval are carried by ordinary people.</strong></p>\n<p>Fugui experiences the loss of his loved ones, one after another:<br>– <strong>His wife, Jiazhen:</strong> a patient and devoted woman whose health gradually declines.<br>– <strong>His son, Youqing:</strong> a child whose tragic death exposes the inequalities and failures of the surrounding society.<br>– <strong>His daughter, Fengxia:</strong> a young woman who loses her hearing and speech and faces further hardship.<br>– <strong>His grandson, Kugen:</strong> a source of renewed hope who also dies young.</p>\n<p>These deaths are narrated with striking restraint.<br>Sometimes life’s most devastating losses are presented through silence rather than dramatic declarations.</p>\n<p>Yu Hua’s narrative voice does not shout.<br><strong>Its emotional force builds quietly within the reader.</strong></p>\n<p>Throughout the novel, Fugui gradually embodies a philosophy of endurance.<br>He does not insist on discovering a grand explanation for his existence.</p>\n<p>Nevertheless, <strong>he continues living.</strong><br>The story emphasizes the difficult, everyday act of carrying on in the aftermath of grief.</p>\n<p><strong>Life does not always provide explanations or rewards, yet Fugui remains present within it.</strong></p>\n<p>The novel does not promise easy hope.<br>It suggests that patience, acceptance and quiet resilience can have their own dignity.</p>\n<p>By the end of the novel, Fugui shares his days with an unexpected companion: <strong>an old ox.</strong><br>This detail carries considerable symbolic weight.</p>\n<p>After a past filled with people, he now shares his quiet existence with an animal that cannot answer him in words.<br>The silence suggests a form of companionship and acceptance.</p>\n<p><strong>Even a quiet life can contain moments of connection.</strong></p>\n<p>– The vulnerability of individuals amid sweeping historical events<br>– Continuing after the loss of loved ones<br>– Deep, often unspoken attachment to family<br>– The resilience involved in acknowledging grief and uncertainty<br>– The possibility of meaning in ordinary life, even amid hardship</p>\n<p><strong>Living can mean remaining present even when familiar sources of meaning have disappeared.</strong></p>\n<p>In this sense, endurance is more than a literary theme; it is <strong>a way of confronting existence itself.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "Xu Fugui: From Wealth to Hardship and Endurance"
+      ],
+      [
+        5,
+        "Ordinary People Amid Sweeping History"
+      ],
+      [
+        9,
+        "Family: Losing Loved Ones One by One"
+      ],
+      [
+        12,
+        "To Live: Continuing Despite Hardship"
+      ],
+      [
+        16,
+        "The Ox: A Final Companion"
+      ],
+      [
+        19,
+        "What Does To Live Explore?"
+      ]
+    ],
+    "ideas": [
+      [
+        "Fugui",
+        "After losing his fortune, Fugui confronts the changing circumstances of his life."
+      ],
+      [
+        "History",
+        "Social transformations profoundly affect ordinary people’s lives."
+      ],
+      [
+        "Family",
+        "His relationships and losses form the emotional center of the novel."
+      ],
+      [
+        "Resilience",
+        "The novel depicts the continuation of life despite suffering."
+      ]
+    ],
+    "lessons": [
+      "Appreciate the time you spend with loved ones.",
+      "Treat yourself and others with compassion when dealing with loss.",
+      "Value the small moments of everyday life."
+    ]
+  },
+  "icimizdeki-seytan": {
+    "title": "The Devil Within Us",
+    "genre": "Psychological novel",
+    "intro": "A novel exploring conscience, personal responsibility and social pressure through the relationship between Ömer and Macide.",
+    "body": "<p><strong>Every person carries a courtroom within.</strong><br>Sometimes we act as our own prosecutor; sometimes we become the accused.<br>And sometimes…</p>\n<p>The answer to the question of who is responsible lies somewhere between external circumstances and our inner conflicts.<br>There, the novel locates its metaphorical <strong>devil.</strong></p>\n<p>Sabahattin Ali’s <em>The Devil Within Us</em> may begin like a love story, but it develops into <strong>an increasingly complex examination of conscience,</strong> the disintegration of character and the struggle with one's own darker impulses.</p>\n<p>The novel is more than a chain of events.<br><strong>It explores the conflicts within the human mind.</strong></p>\n<p>At the center of the novel is <strong>Ömer,</strong> an ordinary man.<br>He is neither a straightforward villain nor a hero, neither consistently brave nor openly cowardly.<br>His most distinctive characteristic is:</p>\n<p><strong>He repeatedly attributes his own behavior to external influences.</strong></p>\n<p>– He blames the failures of society for his mistakes.<br>– He attributes his lack of affection to social pressure.<br>– He allows himself to be carried along by his supposedly intellectual circle.<br>– He assigns his failures to bad luck or the cruelty of life.</p>\n<p>He describes the supposed cause of these shortcomings as <strong>the devil within him.</strong></p>\n<p><strong>Macide</strong> becomes both a moral counterpoint and an independent voice in the novel.<br>She is idealistic, sincere and strong, with faith in love and human connection.<br>Yet Ömer’s inconsistency and indecision repeatedly hurt her.</p>\n<p>Ömer’s weaknesses take a growing emotional toll on Macide.<br>Here, the author raises an important question:</p>\n<p><strong>Can one person’s indecision and refusal to take responsibility darken another person’s life?</strong></p>\n<p>A question echoes throughout the novel:<br><strong>What is the devil within us?</strong></p>\n<p>– Society?<br>– Family pressure?<br>– The political climate?<br>– Or fears and impulses that we refuse to acknowledge within ourselves?</p>\n<p>At this point, Sabahattin Ali challenges the reader:</p>\n<p><strong>Recognizing our own capacity for harmful behavior can require considerable courage.</strong></p>\n<p>Without such courage, people may:<br>– Avoid difficult choices<br>– Shift the blame<br>– Make excuses<br>– Allow their lives to become a collection of decisions for which they never accept responsibility.</p>\n<p>The supporting characters, especially the self-proclaimed intellectuals, are often portrayed as being full of impressive-sounding but insubstantial ideas.</p>\n<p>– They talk extensively without living by their principles.<br>– They criticize everyone except themselves.<br>– Many become detached from everyday realities.</p>\n<p>Through these figures, Sabahattin Ali also delivers a sharp criticism of <strong>intellectual pretension and insincerity.</strong></p>\n<p><strong>Knowledge alone is not enough; principles must be reflected in actions and responsibility.</strong></p>\n<p>The relationship between Ömer and Macide is more than a romance.<br>It is a struggle for balance in which apparent strength can conceal weakness, while painful experiences reveal Macide’s growing determination.</p>\n<p>The novel also illustrates a difficult reality:</p>\n<p><strong>Affection alone cannot repair a relationship in which one person repeatedly harms or neglects the other.</strong></p>\n<p>Macide becomes increasingly exhausted by the relationship.<br>Ömer’s dependence and inability to take responsibility persist despite receiving affection.</p>\n<p>One of the novel’s central messages can be expressed as follows:</p>\n<p><strong>Meaningful change requires the willingness to confront yourself.</strong></p>\n<p>– Recognize your fears rather than hiding behind them.<br>– Examine the excuses that prevent you from taking responsibility.<br>– Express love, convictions and ideas through deliberate and consistent action.</p>\n<p>In other words, <strong>before assigning every failure to the outside world, examine the role of your own choices.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "Ömer: Indecision, Weakness and Excuses"
+      ],
+      [
+        8,
+        "Macide: Hope, Conviction and Disappointment"
+      ],
+      [
+        11,
+        "What Is the Devil Within Us?"
+      ],
+      [
+        16,
+        "Intellectual Masks and Empty Pretensions"
+      ],
+      [
+        20,
+        "Love and Responsibility: Is Affection Enough?"
+      ],
+      [
+        24,
+        "The Novel’s Philosophy: Facing Yourself"
+      ]
+    ],
+    "ideas": [
+      [
+        "Ömer",
+        "A character who attributes his mistakes to external influences."
+      ],
+      [
+        "Macide",
+        "Relationship conflicts and disappointments affect her life."
+      ],
+      [
+        "The devil within us",
+        "The novel questions excuses and avoidance of responsibility."
+      ],
+      [
+        "Intellectuals",
+        "The author highlights contradictions between words and behavior."
+      ]
+    ],
+    "lessons": [
+      "Take responsibility for your decisions.",
+      "Value mutual respect and responsibility in relationships.",
+      "Examine whether your actions align with your words."
+    ]
+  },
+  "ikigai": {
+    "title": "Ikigai: The Japanese Secret to a Long and Happy Life",
+    "genre": "Life and self-awareness",
+    "intro": "A book exploring purpose, meaningful activities, daily habits and social connections through Japanese approaches to living.",
+    "body": "<p><strong>Do you have a reason to get up every morning?</strong><br>At the end of the day, do you feel a sense of fulfillment despite being tired?<br>Or does something seem to be missing?</p>\n<p><strong>Ikigai</strong> is a longstanding Japanese concept.<br>Its meaning can be expressed simply:</p>\n<p><strong>A reason for living.</strong><br>Its implications can be profound: discovering and cherishing what makes life worth living.<br>The book invites you to ask: <strong>What is your ikigai?</strong></p>\n<p>The book focuses on the lives of older people in Okinawa, Japan, particularly in the village of Ogimi.<br>It describes people who have reached advanced ages and continued to participate in meaningful activities and community life.</p>\n<p>What might contribute to their well-being?</p>\n<p>The authors highlight habits and circumstances such as:<br>– Having meaningful reasons to begin the day<br>– Strong community connections<br>– Moderate eating habits<br>– Regular everyday movement<br>– Maintaining a sense of purpose<br>These factors do not guarantee longevity, which also depends on health, genetics and environment.</p>\n<p>A popular modern framework associated with ikigai considers the intersection of four areas:</p>\n<p>– What do you love?<br>– What are you good at?<br>– What does the world need?<br>– What could you be paid for?</p>\n<p>Reflecting on these questions can help you explore possible sources of purpose.<br>However, <strong>the four-circle diagram is not the traditional Japanese definition of ikigai,</strong> and meaningful activities need not generate income.</p>\n<p>The aim is to discover activities that motivate you, engage your attention even when effort is required, and bring meaning to your life.</p>\n<p>The book emphasizes the concept of <strong>flow:</strong> a state of deep involvement in an activity.</p>\n<p>– You become so absorbed that your perception of time changes.<br>– Distractions recede as you concentrate on the task.<br>– The experience can support enjoyment and productivity.</p>\n<p>The authors connect this idea with the regular, meaningful activities of older Okinawan residents.</p>\n<p><strong>It is not constant busyness but meaningful engagement that can enrich everyday life.</strong></p>\n<p>Drawing inspiration from the lifestyles described in Okinawa, the book highlights <strong>the value of small daily habits:</strong></p>\n<p>– Maintaining a regular waking routine<br>– Starting the day without unnecessary haste<br>– Gentle physical activity<br>– Mindful eating, including the traditional idea of <em>hara hachi bu,</em> stopping before feeling completely full<br>– Spending time in nature<br>– Walking<br>– Conversation and community participation<br>Eating habits should be adapted to individual nutritional and health needs.</p>\n<p><strong>Well-being can grow from small, repeated experiences rather than exceptional events alone.</strong></p>\n<p>In contrast with the hurried pace of modern life, the authors emphasize calm, attention and a slower rhythm where possible.<br>They suggest several approaches to managing stress:</p>\n<p>– Meditation and breathing exercises<br>– Time in nature<br>– Social connection<br>– Practicing gratitude</p>\n<p>Above all, they recommend <strong>making room for activities that give your life meaning.</strong></p>\n<p>A sense of purpose may help people cope with stress, alongside practical support and appropriate care when needed.</p>\n<p>In Okinawa, a tradition known as <strong>moai</strong> involves groups formed around mutual support.<br>– Members develop social connections.<br>– They may offer emotional or financial assistance.<br>– Some friendships continue over many years.</p>\n<p><strong>Supportive relationships and a sense of belonging can contribute to a fulfilling life.</strong></p>\n<p>The authors encourage readers to consider how the spirit of mutual support might be adapted to modern communities.</p>\n<p>Ikigai is not merely about living for a long time.<br>It asks a deeper question:</p>\n<p><strong>What gives you a reason to engage with life today?</strong></p>\n<p>– Are you making time for things you enjoy?<br>– Do your activities give you a sense of fulfillment?<br>– Are you aware of the values that guide your life?</p>\n<p>If these questions are difficult to answer, you may benefit from exploring different sources of meaning.<br>Ikigai does not have to be a single, permanent calling.</p>\n<p>– Begin the day with a sense of purpose.<br>– Find meaningful activities.<br>– Develop supportive relationships.<br>– Build small, sustainable habits.<br>– Seek to live consciously rather than simply passing through each day.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Longevity and Everyday Life in Okinawa"
+      ],
+      [
+        6,
+        "Four Questions for Exploring Your Ikigai"
+      ],
+      [
+        10,
+        "Flow: Activities That Absorb Your Attention"
+      ],
+      [
+        14,
+        "The Power of Small Habits"
+      ],
+      [
+        17,
+        "Managing Stress Through Meaningful Living"
+      ],
+      [
+        21,
+        "Community and the Moai Tradition"
+      ],
+      [
+        24,
+        "More Than Longevity: Living Meaningfully"
+      ],
+      [
+        28,
+        "Bringing the Philosophy into Your Life"
+      ]
+    ],
+    "ideas": [
+      [
+        "Purpose",
+        "Explore activities that bring meaning to everyday life."
+      ],
+      [
+        "Flow",
+        "Recognize the value of focused attention while doing things you enjoy."
+      ],
+      [
+        "Habits",
+        "Develop small, sustainable habits."
+      ],
+      [
+        "Moai",
+        "Make room for friendship and mutual support."
+      ]
+    ],
+    "lessons": [
+      "Make time for meaningful activities.",
+      "Prioritize regular movement and rest.",
+      "Strengthen your social connections."
+    ]
   }
 };
