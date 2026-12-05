@@ -721,5 +721,277 @@ window.IYABookEnglish = {
       "Consider the long-term consequences of your decisions.",
       "Respect other people's boundaries and autonomy."
     ]
+  },
+  "ustalik-gerektiren-kafaya-takmama-sanati": {
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "genre": "Life and mindfulness",
+    "intro": "Choosing what matters, living by your values and accepting imperfection.",
+    "body": "<p><strong>When will we be happy?</strong> When everything falls into place? But what if nothing goes perfectly? What if life's difficulties, uncertainties and disappointments never end? In <strong>The Subtle Art of Not Giving a F*ck</strong>, Mark Manson stands directly opposed to the self-help craze that constantly tells us to stay positive. In his view, genuine peace lies <strong>not in caring about nothing, but in caring about the right things.</strong> And mastering this art, contrary to what one might imagine, is not easy. It is a painful process that requires courage.</p>\n<p>The book is filled with striking language, a measure of irreverence and uncomfortable truths. It does not flatter the reader; it wants to shake them awake. According to Manson, <strong>everything worthwhile in life comes at a cost.</strong> Only when you are willing to accept that cost can you find genuine peace.</p>\n<p>According to Manson, life is short, energy is limited and attention is scattered. Trying to care about absolutely everything will wear you down. His basic rule is therefore this: <strong>care not about everything, but about the things that truly matter.</strong></p>\n<p>People often become upset over trivial things without realizing it and end up feeling inadequate. Yet a difficulty becomes a different kind of problem when we attach importance to the wrong things. Real mastery does not mean suppressing your emotions; it means <strong>choosing when and where to direct them.</strong></p>\n<p>Happiness is not an objective in itself, but a by-product. Like everything valuable, it comes alongside discomfort. Love requires responsibility. Success involves stress. Freedom brings uncertainty.</p>\n<p>Manson's point can be expressed this way:</p>\n<p><strong>Life is shaped by the problems you choose.</strong><br>When your goal is sufficiently meaningful, even the difficulties that come with it can feel worth bearing, because they arise from something you have chosen.</p>\n<p>Modern culture tells us that everyone is special. But this can create a false sense of self-confidence. Manson offers an uncomfortable but clear perspective:</p>\n<p><strong>You are ordinary, and there is nothing wrong with that.</strong></p>\n<p>If everyone tries to be extraordinary, ordinary life starts to feel like a defect. Yet peace lies in <strong>accepting yourself as you are.</strong> Aim to be genuine rather than perfect.</p>\n<p>Everyone has values in life, but many people unknowingly choose harmful ones. Manson identifies several destructive values: <strong>the need for approval, the desire to always be right, and the obsession with being perfect at everything.</strong></p>\n<p>Good values, on the other hand, should be internal and within your influence. Examples include <strong>honesty, responsibility and compassion.</strong><br>The quality of your life depends to a considerable extent on the values by which you live.</p>\n<p>Not everything that happens to you is your fault, but you may still have <strong>responsibility for how you respond.</strong> The response is yours to choose where circumstances allow. Feeling powerless can make it difficult to find a way forward.</p>\n<p>Taking responsibility does not mean accepting blame. It means <strong>reclaiming your agency.</strong> Recognizing what you can influence can help you find greater peace.</p>\n<p>Manson frequently reminds readers that our minds are imperfect and limited. Accepting that what you believe might be wrong is a first step toward growth.<br>People who grow seek <strong>the truth rather than merely trying to be right.</strong></p>\n<p>In the same way, your past decisions, identity and beliefs can change. And sometimes they should. Growth is not about remaining fixed; it requires <strong>the courage to reconsider.</strong></p>\n<p>Success is not the absence of failure; it is <strong>being able to face failure in a healthy way.</strong> Failure brings you closer to understanding yourself, because it reveals your limits, mistakes and what truly matters to you.</p>\n<p>When you stop demanding perfection and accept being good enough, you begin to try. And trying is how you move forward in life.</p>\n<p>Saying yes to everyone and everything does not make you free. According to Manson, genuine freedom is connected to <strong>what you say no to.</strong> Saying no establishes boundaries. Without boundaries, it is easy to lose direction.</p>\n<p>To define who you are, <strong>you need to know who you are not.</strong> That means having the courage to reject things that do not align with your values.</p>\n<p>At the end of the book, Manson brings us to a difficult truth: <strong>we are all mortal.</strong><br>This is not necessarily a pessimistic statement; it is a reality that gives life meaning.</p>\n<p>We do not have an infinite lifetime. That is why time is precious. Who you give it to, what you believe in and which path you follow all matter. Awareness of mortality can help you understand <strong>how you want to live.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "You have a limited amount of attention to give"
+      ],
+      [
+        4,
+        "Happiness is a problem"
+      ],
+      [
+        7,
+        "You are not special"
+      ],
+      [
+        10,
+        "Choosing your values"
+      ],
+      [
+        12,
+        "Responsibility is the foundation"
+      ],
+      [
+        14,
+        "You could be wrong"
+      ],
+      [
+        16,
+        "Finding meaning in failure"
+      ],
+      [
+        18,
+        "Saying no is freedom"
+      ],
+      [
+        20,
+        "Mortality at the heart of life"
+      ]
+    ],
+    "ideas": [
+      [
+        "Choose what matters",
+        "Direct your limited attention toward meaningful priorities."
+      ],
+      [
+        "Your values",
+        "Focus on values you can influence, such as honesty and responsibility."
+      ],
+      [
+        "Learn from mistakes",
+        "Accepting that you may be wrong makes room for growth."
+      ],
+      [
+        "Set boundaries",
+        "Saying no is a way to protect your time and values."
+      ]
+    ],
+    "lessons": [
+      "Do not try to control everything.",
+      "Set boundaries in accordance with your values and priorities.",
+      "Treat your mistakes as opportunities to learn."
+    ]
+  },
+  "sabah-5-kulubu": {
+    "title": "The 5 AM Club",
+    "genre": "Productivity",
+    "intro": "The 20/20/20 formula, morning routines, focus and daily discipline.",
+    "body": "<p><strong>What time of day could make your approach to life different?</strong> Which hour, with the wisdom of silence and the strength hidden behind the darkness, belongs to you alone? In <strong>The 5 AM Club</strong>, Robin Sharma offers an answer that can be summed up in one sentence:</p>\n<p><strong>Victory begins before sunrise.</strong></p>\n<p>The book argues that waking up early is more than a familiar piece of advice and that five in the morning can become the heart of intentional living. Sharma's system is not just about getting out of bed early; it turns <strong>mental, spiritual and physical development into a daily ritual.</strong> The book organizes habits associated with high achievers into a lifestyle model readers can adapt.</p>\n<p>Five in the morning is portrayed as a moment when the world is quiet and the mind is clear. According to Sharma, it is a period when the mind can belong to the present rather than to the past or the future.<br>The distractions, demands and stimuli of the day have not yet arrived. This hour can become your personal time to recharge.</p>\n<p>That is why five in the morning should represent not only physical awakening, but also <strong>an awakening of awareness.</strong></p>\n<p>At the heart of Sharma's system is the <strong>20/20/20 formula.</strong> This one-hour routine, performed between five and six in the morning, nourishes three aspects of personal development:</p>\n<p><strong>5:00–5:20 AM | Move</strong></p>\n<p>The first twenty minutes are devoted to physical exercise. The aim is to awaken not only the body but also the mind. Sharma associates exercise with changes in stress-related hormones and neurotransmitters, including endorphins and dopamine.<br>Your heart rate rises, your body becomes active and your mind may feel clearer.<br>This part of the routine is designed to prepare you physically for the day.</p>\n<p><strong>5:20–5:40 AM | Reflect</strong></p>\n<p>The second twenty minutes are spent journaling, praying, doing breathing exercises or simply reflecting in silence.<br>The purpose is to avoid rushing without direction and make room for inner guidance.<br>This is an opportunity to reconnect with yourself.</p>\n<p><strong>5:40–6:00 AM | Grow</strong></p>\n<p>The final twenty minutes are for reading a book, listening to educational audio or working on a new skill.<br>The aim is to expand your mental capacity.<br>With consistent practice, a person who learns a little each day may notice meaningful changes over several months.</p>\n<p>Sharma argues that the 5 AM Club is not simply a productivity tactic; it is a form of <strong>character discipline.</strong> Disciplined people postpone immediate gratification and focus on longer-term rewards.</p>\n<p>This habit can strengthen one's sense of identity and self-respect. The choices a person makes in the quiet of the morning, when no one is watching, can reinforce their confidence in themselves.</p>\n<p>The value you give yourself in the first hours of the day can shape how you approach the rest of it.</p>\n<p>Attention is one of the most valuable resources of our age, and one of the easiest to lose. According to Sharma, five in the morning provides an opportunity to disconnect from the outside world and develop <strong>deep focus.</strong></p>\n<p>A mind working during quiet hours may be less interrupted by noise. As a result, work performed during these periods can be more focused and of higher quality.</p>\n<p>Sharma points to artists, inventors and entrepreneurs who use the morning for deep work and creative production. He presents this period as <strong>a time for high achievement.</strong></p>\n<p>Morning motivation alone is not enough to wake up at five. <strong>A sustainable morning ritual requires an evening ritual.</strong><br>Sharma recommends taking a break from digital devices, putting screens away at a designated time and creating space for mental calm.</p>\n<p>A good morning begins the night before. Instead of spending the entire evening on social media, people can devote some of that time to restorative quiet and sufficient sleep.</p>\n<p>When the world is quiet at five in the morning, a person is left alone with themselves. This is not easy, because many people avoid looking inward by constantly directing their attention outward.</p>\n<p>Yet meaningful growth can occur in that quiet solitude. You come face to face with your fears, desires and real goals. The silence of the morning gives you a chance to <strong>lead your inner world,</strong> not merely respond to the outside one.</p>\n<p>A one-hour morning routine may not transform your life in a single week. But if repeated consistently, it can contribute to mental, physical and emotional development over several months.</p>\n<p>Sharma describes this as a <strong>compounding effect of personal growth.</strong> Small habits, repeated consistently, can eventually produce substantial change.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Mental quiet and emotional strength"
+      ],
+      [
+        5,
+        "The 20/20/20 formula: a one-hour revolution"
+      ],
+      [
+        12,
+        "Living with daily discipline"
+      ],
+      [
+        15,
+        "Greatness is nourished by focus"
+      ],
+      [
+        18,
+        "Sleep and evening discipline"
+      ],
+      [
+        20,
+        "Learning to spend time alone"
+      ],
+      [
+        22,
+        "The compounding effect of small steps"
+      ]
+    ],
+    "ideas": [
+      [
+        "The 20/20/20 formula",
+        "Devote the first hour of your morning to movement, reflection and learning."
+      ],
+      [
+        "Evening discipline",
+        "Support your morning routine with enough sleep and a calm evening."
+      ],
+      [
+        "Deep focus",
+        "Create quiet working time by reducing distractions."
+      ],
+      [
+        "Small steps",
+        "Develop habits through consistent repetition."
+      ]
+    ],
+    "lessons": [
+      "Build a morning routine that fits your life and sleep requirements.",
+      "Make regular time for movement, reflection and learning.",
+      "Protect your attention and maintain small habits."
+    ]
+  },
+  "etkili-insanlarin-7-aliskanligi": {
+    "title": "The 7 Habits of Highly Effective People",
+    "genre": "Habits and leadership",
+    "intro": "Personal and interpersonal growth through seven character-centered habits.",
+    "body": "<p>What should you do to succeed in life? Work harder? Become smarter? What if neither is the real problem? What if the missing ingredient is <strong>the right habits of character?</strong> In <strong>The 7 Habits of Highly Effective People</strong>, Stephen R. Covey argues that an effective, balanced life requires not just technical skills, but <strong>principles rooted in character.</strong><br>His message can be summarized as follows:</p>\n<p><strong>Success comes not from short-term tactics, but from inner transformation built on a sound foundation.</strong></p>\n<p>The book offers a system that seeks success within rather than merely outside ourselves. Each habit is a building block for becoming a stronger and more intentional person, both individually and in relationships.</p>\n<p>The first habit involves <strong>taking responsibility for your choices.</strong> Covey distinguishes between two forms of behavior: reactive and proactive.<br>Reactive people are shaped by external circumstances. Bad weather spoils their mood; when someone shouts, they shout back.</p>\n<p><strong>Proactive people, by contrast, act according to their values. Whatever happens, they look for ways to choose their own response.</strong> The greatest form of power is the ability to govern oneself.<br>This habit is a foundation of <strong>freedom and responsibility.</strong></p>\n<p>Where do you want your life to go?<br>According to Covey, many people are so overwhelmed by busyness that they do not know where they are heading. They pursue success without knowing what success means to them.</p>\n<p>The second habit teaches you to see your life as something you can intentionally design. First identify the desired destination, then act accordingly.<br>Shape each day around the person you want to become.<br>Without a clear purpose, you might climb the ladder of success only to discover that it was leaning against the wrong wall.</p>\n<p>Covey distinguishes between <strong>urgent and important activities.</strong><br>Many people are constantly dealing with urgent matters: phone calls, emails and unexpected meetings. In the rush, they neglect what really matters: health, family, goals and character development.</p>\n<p>This habit is more about <strong>life management than time management.</strong><br>By prioritizing what is important but not urgent, you can build a better quality of life without constantly creating crises.</p>\n<p>Life is not a zero-sum game. For you to win, someone else does not necessarily have to lose.<br>This habit establishes a balance between selfishness and self-sacrifice. You neither allow others to disregard your needs nor disregard theirs.</p>\n<p>Genuine leadership means meeting your own needs while also recognizing the value of other people.<br>In relationships, business and family life, this habit can create secure and lasting connections.</p>\n<p>Many people listen only so that they can respond. They do not truly hear the other person; they simply wait for their turn to speak.<br>This habit teaches <strong>empathetic listening.</strong><br>When you focus on understanding the other person without judging them or immediately offering solutions, they are more likely to trust you.</p>\n<p>Then, when you speak, you are more likely to be heard. <strong>Connecting with someone's feelings can open the way to mutual understanding.</strong></p>\n<p>Synergy means working together to produce a result greater than the sum of individual contributions.<br>According to Covey, genuine success can come through creating together rather than working entirely alone.</p>\n<p>Be open to different perspectives and see criticism as an opportunity rather than a threat. In teams and relationships, differences should be brought together rather than suppressed.<br><strong>Differences can become a source of innovation rather than conflict.</strong></p>\n<p>The final habit is necessary to sustain the other six.<br>Covey divides renewal into four principal areas:</p>\n<p><strong>Physical:</strong> exercise, sleep and nutrition.</p>\n<p><strong>Mental:</strong> reading, writing and learning.</p>\n<p><strong>Social and emotional:</strong> family, friendship and time with loved ones.</p>\n<p><strong>Spiritual:</strong> faith, nature, silence and values.</p>\n<p>Someone who neglects themselves may struggle to sustain their efforts over the long term.<br>This habit is the foundation for <strong>remaining balanced, strong and focused.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "1. Be Proactive – Choose your response"
+      ],
+      [
+        5,
+        "2. Begin with the End in Mind – Define your destination"
+      ],
+      [
+        7,
+        "3. Put First Things First – Prioritize what matters"
+      ],
+      [
+        9,
+        "4. Think Win-Win – Seek mutual benefit"
+      ],
+      [
+        11,
+        "5. Seek First to Understand, Then to Be Understood – Listen actively"
+      ],
+      [
+        13,
+        "6. Synergize – Grow through differences"
+      ],
+      [
+        15,
+        "7. Sharpen the Saw – Renew body, mind and spirit"
+      ]
+    ],
+    "ideas": [
+      [
+        "Be proactive",
+        "Choose your responses according to your values."
+      ],
+      [
+        "Begin with the end in mind",
+        "Identify your purposes and priorities."
+      ],
+      [
+        "Think win-win",
+        "Look for mutual benefit."
+      ],
+      [
+        "Seek first to understand",
+        "Listen with empathy and learn from different perspectives."
+      ],
+      [
+        "Renew yourself",
+        "Make time for your body, mind, relationships and values."
+      ]
+    ],
+    "lessons": [
+      "Distinguish what is urgent from what is important.",
+      "Focus on mutual benefit and trust in your relationships.",
+      "Make regular self-renewal a priority."
+    ]
+  },
+  "atomik-aliskanliklar": {
+    "title": "Atomic Habits",
+    "genre": "Habits",
+    "intro": "Small behavioral changes, identity-based habits and sustainable systems.",
+    "body": "<p>Is change inherently difficult, or do we make it difficult? Why do we want to achieve a goal but so often give up? If starting is easy, why is continuing so hard?</p>\n<p>In <strong>Atomic Habits</strong>, James Clear shows how small behavioral changes can lead to remarkable results over time. His argument is that the problem often lies in the system rather than in the person.</p>\n<p><strong>Repeating the same actions tends to produce the same results. To change, you need to change the system that supports your behavior.</strong></p>\n<p>The book's recurring message is this:<br>big transformations begin with small steps. The smallest building blocks, <strong>atomic habits, can transform your life.</strong></p>\n<p>According to Clear, habits shape not only what you do but also <strong>who you become.</strong><br>A habit is more than a means of achieving an objective; it is part of constructing an identity.<br>For instance, instead of merely saying, <strong>“I want to be healthy,”</strong><br>you might think, <strong>“I am someone who takes care of my health.”</strong></p>\n<p>When your behavior aligns with the identity you want to develop, it can be easier to sustain.</p>\n<p><strong>Each habit is like casting a vote for the kind of person you want to become.</strong></p>\n<p>Habits are therefore not simply a route to a result; they are <strong>instruments of personal transformation.</strong></p>\n<p>Clear's system is based not on enormous steps but on small, consistent ones.<br>A mathematical illustration shows that improving by <strong>1% every day compounds to roughly 37 times the starting value after a year.</strong><br>Conversely, a daily 1% decrease approaches zero over the same period. This illustrates compounding, rather than guaranteeing measurable personal improvement.</p>\n<p>Setting huge goals can be exhausting. Progress through small, achievable actions, on the other hand, can initiate sustainable change.</p>\n<p><strong>The secret of progress is to keep casting those small votes for yourself each day.</strong></p>\n<p>One of James Clear's most striking insights is this:<br><strong>systems, rather than goals alone, change your life.</strong><br>Even when you reach a goal, you can slip back if you cannot sustain the behaviors behind it. When you build a system, however, you can keep developing beyond any single target.</p>\n<p>For example:<br>Goal: Improve your physical fitness.<br>System: Walk regularly, plan balanced meals and establish consistent routines suited to your needs.</p>\n<p>A goal provides direction; <strong>a system helps take you there.</strong></p>\n<p>Every habit is based on a cycle with four stages:</p>\n<p><strong>Cue:</strong> A trigger that signals your brain to begin a behavior.</p>\n<p><strong>Craving:</strong> The desire for a change in your state.</p>\n<p><strong>Response:</strong> The habitual action itself.</p>\n<p><strong>Reward:</strong> The experience that teaches your brain whether the action was worthwhile.</p>\n<p>By understanding this cycle, you can build or break habits.<br>The book's central framework is based on shaping these four stages.</p>\n<p>Clear proposes four fundamental laws for building good habits:</p>\n<p><strong>Make it obvious.</strong><br>The more visible a habit's cue is, the easier it is to remember.<br>– If you want to read, put a book on your pillow.<br>– If you want to exercise, lay out your workout clothes the night before.</p>\n<p><strong>Make it attractive.</strong><br>Appealing behaviors can be easier to perform.<br>– Pair a habit with something you enjoy or attach it to an existing routine through habit stacking.<br><strong>“After drinking my coffee, I will read ten pages.”</strong></p>\n<p><strong>Make it easy.</strong><br>The easier it is to begin a habit, the more likely you are to keep practicing it.<br>– Begin with habits that take less than two minutes.<br>– Rather than starting with an ambitious workout, establish the habit of putting on your workout shoes.</p>\n<p><strong>Make it satisfying.</strong><br>An immediate sense of reward can encourage repetition.<br>– Mark your progress on a calendar.<br>– Give yourself small, appropriate rewards.</p>\n<p><strong>The brain often responds more strongly to immediate consequences than to distant ones.</strong></p>\n<p>You can also use the inverse of the four laws to break unwanted habits:</p>\n<p><strong>Make it invisible →</strong> Remove the cue.</p>\n<p><strong>Make it unattractive →</strong> Focus on the disadvantages of the behavior.</p>\n<p><strong>Make it difficult →</strong> Introduce friction and reduce access.</p>\n<p><strong>Make it unsatisfying →</strong> Make the consequences apparent, track them or share your progress with someone supportive.</p>\n<p>The strongest habits tend to be those <strong>aligned with your identity.</strong><br>Setting a goal means saying, “I want to be healthier.”<br>Changing your identity means thinking, <strong>“I am someone who takes care of my health.”</strong><br>When giving up smoking, for instance, a person might move from “I'm trying to quit” toward <strong>“I'm a non-smoker.”</strong></p>\n<p>The more consistently your actions reinforce your chosen identity, the more deeply the habit can become established.</p>\n<p>You do not have to follow a perfectly uninterrupted path.<br>You may miss a day or forget.<br>What matters is the principle:</p>\n<p><strong>Try not to miss twice in a row.</strong></p>\n<p>If you fall out of your routine, begin again. Habits are like muscles:<br>– The more consistently you practice,<br>– the stronger they can become.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "The power of habits: shaping your identity"
+      ],
+      [
+        8,
+        "The 1% improvement: the power of compounding"
+      ],
+      [
+        11,
+        "Systems over goals"
+      ],
+      [
+        14,
+        "The habit loop: cue → craving → response → reward"
+      ],
+      [
+        20,
+        "The four laws of building habits"
+      ],
+      [
+        26,
+        "Inverting the laws to break bad habits"
+      ],
+      [
+        31,
+        "Identity-based habits"
+      ],
+      [
+        33,
+        "Setbacks are normal"
+      ]
+    ],
+    "ideas": [
+      [
+        "Small changes",
+        "Convert big goals into small, repeatable behaviors."
+      ],
+      [
+        "Build a system",
+        "Focus on the daily process as well as the outcome."
+      ],
+      [
+        "The four laws",
+        "Make a good habit obvious, attractive, easy and satisfying."
+      ],
+      [
+        "Identity",
+        "Connect your actions to the person you want to become."
+      ],
+      [
+        "Start again",
+        "Return to your routine after a setback."
+      ]
+    ],
+    "lessons": [
+      "Create an environment that makes getting started easier.",
+      "Track your progress through small, consistent steps.",
+      "Resume your habit after interruptions."
+    ]
   }
 };
