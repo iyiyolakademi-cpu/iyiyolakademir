@@ -1529,5 +1529,265 @@ window.IYABookEnglish = {
       "Establish regular working habits.",
       "Maintain a balance between rest and responsibilities."
     ]
+  },
+  "ustalik": {
+    "title": "Mastery",
+    "genre": "Expertise and learning",
+    "intro": "How to achieve mastery through apprenticeship, deliberate practice, mentorship and creativity.",
+    "body": "<p>Becoming <strong>truly masterful at something…</strong><br>Producing an idea that could change the world…<br>Becoming so skilled at your work that you can finally <strong>act instinctively…</strong><br>This is not an innate talent. According to Robert Greene, it is <strong>the fruit of a long process woven with determination.</strong></p>\n<p><em>Mastery</em> is a more inward-looking, quieter and deeper book than Greene’s strategic works such as <em>The 48 Laws of Power</em> and <em>The 33 Strategies of War</em>.<br>Here, victory is not over other people; it is <strong>a battle with yourself to realize your own potential.</strong></p>\n<p><strong>Mastery comes through years of observation, practice and patience.<br>No genius can bypass this process.</strong></p>\n<p>For Greene, the first stage in the life of every great master is <strong>apprenticeship.</strong><br>This period involves:</p>\n<p><strong>Observing</strong></p>\n<p><strong>Learning the fundamentals</strong></p>\n<p><strong>Letting go of arrogance and opening yourself to learning</strong></p>\n<p><strong>Learning to tolerate boredom and being underestimated</strong></p>\n<p>The aim at this stage is:<br><strong>To train the mind rather than merely acquire skills.</strong><br>This is where the seed of mastery is planted.</p>\n<p>Greene illustrates this through the early apprenticeships of many masters, from Leonardo da Vinci and Mozart to Darwin and Freddie Roach:</p>\n<p><strong>Genius is discipline shaped by patience.</strong></p>\n<p>Greene argues that technical knowledge alone cannot lead to mastery.<br>What really makes the difference is:<br><strong>Emotional control, patience, observation and the ability to read people.</strong></p>\n<p>This shows that:</p>\n<p><strong>Being intelligent is not enough</strong></p>\n<p><strong>Being knowledgeable is not enough</strong></p>\n<p><strong>Someone unable to navigate human relationships cannot unlock the door to mastery</strong></p>\n<p>That is why apprenticeship should cultivate not just professional skill but <strong>psychological maturity.</strong><br>People who manage their emotions can devote their mental energy to mastering their craft.</p>\n<p>You may have heard of the 10,000-hour rule.<br>Greene emphasizes not blind repetition but <strong>deliberate practice.</strong></p>\n<p><strong>What matters is not simply how much you work, but how you work.</strong></p>\n<p>When masters repeat their craft, they:</p>\n<p><strong>Seek constant feedback</strong></p>\n<p><strong>Analyze their mistakes</strong></p>\n<p><strong>Consider how to improve</strong></p>\n<p><strong>Choose the difficult task</strong></p>\n<p>Repeatedly doing what is difficult develops not just the muscles but the mind.<br>Over time, this deep learning becomes intuitive mastery.</p>\n<p>Greene stresses the critical role of mentorship on the road to mastery.<br>A mentor:</p>\n<p><strong>Shares experience</strong></p>\n<p><strong>Reveals blind spots</strong></p>\n<p><strong>Offers encouragement</strong></p>\n<p><strong>Saves time</strong></p>\n<p>But a mentor should not be chosen at random.<br>The ideal mentor:</p>\n<p><strong>Has walked the path before you</strong></p>\n<p><strong>Is not arrogant</strong></p>\n<p><strong>Welcomes questions</strong></p>\n<p><strong>Guides you rather than controls you</strong></p>\n<p>Greene emphasizes how a year with the right mentor can be worth many years of working alone.</p>\n<p>The journey to mastery is not only about learning and applying knowledge.<br>At some point, <strong>creativity comes into play.</strong></p>\n<p>By now, the individual:</p>\n<p><strong>Has internalized the rules</strong></p>\n<p><strong>Has learned the boundaries</strong></p>\n<p><strong>Begins to challenge those boundaries</strong></p>\n<p>This is what the summary describes as <strong>intuitive mastery.</strong><br>The master has become so experienced that decisions can be made intuitively.<br>Much as a chess master can glance at a board and sense its possibilities…</p>\n<p>At this stage, the individual:</p>\n<p><strong>Produces new ideas</strong></p>\n<p><strong>Breaks new ground in the field</strong></p>\n<p><strong>Creates a system of their own</strong></p>\n<p><strong>Becomes capable of guiding others</strong></p>\n<p>It is not enough to be good at your own work.<br>Greene also emphasizes the social dimension of mastery.<br>A master who cannot work with people, lead a team or communicate ideas may end up isolated.</p>\n<p>That is why:</p>\n<p><strong>Empathy</strong></p>\n<p><strong>Reading body language</strong></p>\n<p><strong>Quiet leadership</strong></p>\n<p><strong>Strategic communication</strong><br>…are the <strong>unseen side of mastery.</strong></p>\n<p>The summary identifies three major traps that can prevent people from reaching mastery:</p>\n<p><strong>Envy:</strong> Comparing yourself to others’ achievements and feeling worthless</p>\n<p><strong>Laziness:</strong> Giving up when things become difficult and choosing mental comfort</p>\n<p><strong>Impatience:</strong> Wanting immediate results instead of pursuing long-term goals</p>\n<p>Even a talented person can stop halfway after falling into these traps.<br><strong>Mastery is not just a skill; it is a test of character.</strong></p>\n<p>The book is not written only for artists, scientists and athletes.<br>– Teaching can also be a path to mastery.<br>– So can programming, carpentry, parenting or running a shop.<br>Whoever you are, if you want to explore a field deeply and leave a mark:<br><strong>Mastery can be your path.</strong></p>\n<p>For Greene, mastery is not a destination.<br>It is an unending process of growth.<br>Today’s master is tomorrow’s apprentice.<br>The journey always continues.</p>\n<p><strong>True masters do not need to proclaim their mastery.<br>They continue learning.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "The First Stage of Mastery: Apprenticeship"
+      ],
+      [
+        11,
+        "Emotional Intelligence: The Hidden Engine of Mastery"
+      ],
+      [
+        17,
+        "Deliberate Practice: Working with Deep Focus"
+      ],
+      [
+        25,
+        "Finding a Mentor: Moving Beyond Isolation"
+      ],
+      [
+        36,
+        "The Explosion of Creativity: Intuitive Mastery"
+      ],
+      [
+        47,
+        "Social Intelligence and Mastery: Relationship Wisdom"
+      ],
+      [
+        53,
+        "Major Obstacles: Envy, Laziness and Impatience"
+      ],
+      [
+        58,
+        "Mastery Is Universal: Applicable to Every Field"
+      ]
+    ],
+    "ideas": [
+      [
+        "Apprenticeship",
+        "Observe and learn fundamental skills."
+      ],
+      [
+        "Deliberate practice",
+        "Seek feedback and evaluate your mistakes."
+      ],
+      [
+        "Mentorship",
+        "Learn from experienced people."
+      ],
+      [
+        "Creativity",
+        "Combine what you have learned with new ideas."
+      ]
+    ],
+    "lessons": [
+      "Prioritize the quality of your practice.",
+      "Remain open to learning and criticism.",
+      "See mastery as continuous improvement."
+    ]
+  },
+  "cesur-yeni-dunya": {
+    "title": "Brave New World",
+    "genre": "Dystopian novel",
+    "intro": "A dystopian society where freedom is sacrificed for comfort, consumption and conditioning.",
+    "body": "<p>Imagine a world in the future…<br><strong>No war, no hunger, no disease, and everyone is happy…</strong><br>But this happiness has been purchased <strong>at the cost of freedom and humanity.</strong><br>Aldous Huxley’s <em>Brave New World</em> reveals <strong>a dark dystopia concealed behind a utopia.</strong></p>\n<p><strong>People were deprived of freedom so they would never be unhappy.<br>And they mistook this for happiness.</strong></p>\n<p>The novel takes place in a future where natural birth has disappeared.<br>People are produced in hatcheries, biologically engineered according to their castes:</p>\n<p><strong>Alpha:</strong> The most intelligent, governing caste</p>\n<p><strong>Beta:</strong> Produced for higher-level duties</p>\n<p><strong>Gamma, Delta, Epsilon:</strong> Intellectually restricted, obedient workers</p>\n<p>What people will do and who they will become is determined before birth.<br>In this world, <strong>individuality gives way to programmed identities.</strong><br>And almost nobody complains about the system. Because…</p>\n<p>In this new world, <strong>unhappiness is forbidden in practice.</strong><br>Feeling troubled? Take some <strong>soma</strong> immediately.<br>– No need to confront reality<br>– No need to question anything<br>– No need even to feel</p>\n<p>Soma is more than a drug; it is <strong>the system’s mental chain.</strong><br>It offers comfort rather than freedom.<br>Do not think, suffer or struggle — simply <strong>feel good.</strong></p>\n<p>Here, Huxley offers a particularly harsh criticism of modern societies:</p>\n<p><strong>People chose comfort instead of freedom.<br>In doing so, they scarcely noticed their own enslavement.</strong></p>\n<p>In this new world, people must not only be happy but <strong>consume constantly.</strong><br>– Old clothes are thrown away rather than repaired<br>– Shows are preferred to books<br>– Entertainment rather than thought is celebrated</p>\n<p>Consumption is a duty.<br>Anyone who refuses to consume becomes a threat to the established order.<br>The machinery of the system runs on constant consumption.</p>\n<p>The message of Huxley’s novel is clear:</p>\n<p><strong>Consumption can become a modern sedative that keeps people from thinking.</strong></p>\n<p>Concepts such as family, marriage, fidelity and love have <strong>disappeared.</strong><br>Children are conditioned from an early age to accept recreational sexuality, while lasting emotional attachments are discouraged.<br>Forming bonds can encourage independent thinking.<br>And that is dangerous to the system.</p>\n<p>People can be intimate with whomever they choose, yet <strong>cannot form a genuine lasting bond.</strong><br>Love, longing and passion have been replaced by <strong>fleeting pleasures.</strong><br>In the name of freedom, <strong>meaning has been destroyed.</strong></p>\n<p>At the center of the novel are two characters who struggle to fit into this order:</p>\n<p><strong>Bernard Marx:</strong> An Alpha whose physical differences and questioning nature set him apart.<br>The shallow happiness offered by the system does not satisfy him.</p>\n<p><strong>John (the Savage):</strong> Naturally born, educated through books and raised reading Shakespeare.<br>He rebels against the superficiality and dehumanization of the modern world.</p>\n<p>John wants <strong>freedom.</strong><br>But freedom is absent from this world.<br>People cannot bear even the possibility of being unhappy as a consequence of being free.</p>\n<p>The character who embodies the system’s true nature is <strong>Mustapha Mond.</strong><br>He is cultured, understands history and has read Shakespeare, but keeps this knowledge from the public.<br>If people think for themselves, the established order may collapse.<br>In his view, preserving happiness requires sacrificing:<br>– Art, philosophy, religion, individuality…<br>All must <strong>give way.</strong></p>\n<p>Mond’s perspective can be summed up as follows:</p>\n<p><strong>Freedom brings the possibility of pain.<br>To protect people from pain, the system removes freedom.</strong></p>\n<p>This captures the book’s most unsettling contradiction:<br><strong>Abandoning everything human in the pursuit of happiness.</strong></p>\n<p>Through this fictional world, Huxley asks:<br>– Is being happy all the time really a good thing?<br>– Is a person who never truly feels still fully human?<br>– Is a life worth living if freedom is exchanged for comfort?</p>\n<p>Throughout the novel, the reader confronts an unsettling possibility:</p>\n<p><strong>There is no rebellion in this system because hardly anyone thinks of rebelling.<br>People believe themselves happy.</strong></p>\n<p>In George Orwell’s <em>Nineteen Eighty-Four</em>, repression is external: surveillance, violence and threats.<br>In <em>Brave New World</em>, repression operates internally: the system controls you by making you happy.<br>People willingly accept their chains.<br>And they mistake those chains for <strong>comfort.</strong></p>\n<p>Huxley seems to anticipate a danger in the modern world:</p>\n<p><strong>People may one day choose comfort instead of freedom.<br>And this may become the most dangerous kind of captivity.</strong></p>\n<p>Huxley’s message is simple but severe:<br>If a society is created in which people do not think, feel or question, they may willingly submit to domination.<br>Everything appears perfect, but beneath it lies <strong>a hollow, directionless and unfeeling decay.</strong></p>\n<p>The novel resonates remarkably with modern digital addictions, algorithm-driven ideas of happiness, the pursuit of easy pleasures and lifestyles increasingly detached from meaning.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "Hatcheries: Human Beings Are Manufactured Rather Than Born"
+      ],
+      [
+        7,
+        "Soma: The Happiness Drug That Obscures Reality"
+      ],
+      [
+        11,
+        "The Religion of Consumption: Live as a Customer, Not an Individual"
+      ],
+      [
+        15,
+        "Sexuality and Morality: Control Disguised as Freedom"
+      ],
+      [
+        17,
+        "Bernard Marx and John: Two Outsiders"
+      ],
+      [
+        21,
+        "Mustapha Mond: The Face of Real Power"
+      ],
+      [
+        25,
+        "The Deeper Meaning of Brave New World"
+      ],
+      [
+        28,
+        "The Difference from 1984: Repression Through Pleasure Rather Than Fear"
+      ],
+      [
+        31,
+        "Brave New World: Not Just a Novel, but a Warning"
+      ]
+    ],
+    "ideas": [
+      [
+        "Conditioning",
+        "Social roles are determined before individuals are born."
+      ],
+      [
+        "Soma",
+        "Artificial happiness prevents questioning."
+      ],
+      [
+        "Consumption",
+        "Society is organized around constant consumption."
+      ],
+      [
+        "Freedom",
+        "John and Bernard question the values of the established order."
+      ]
+    ],
+    "lessons": [
+      "Consider the difference between comfort and freedom.",
+      "Reflect on the value of independent thought.",
+      "Evaluate the role of consumption in your life."
+    ]
+  },
+  "stoacinin-gunlugu": {
+    "title": "The Daily Stoic",
+    "genre": "Stoic philosophy",
+    "intro": "Reflections that bring the Stoic principles of perception, action and will into everyday life.",
+    "body": "<p>Ask yourself every morning:<br><strong>Whatever happens to me today, how will I choose to respond?</strong><br>Because <strong>it is not events themselves but our responses to them that shape us.</strong><br>Ryan Holiday and Stephen Hanselman’s <em>The Daily Stoic</em> is a guide to the inner journey for those who want to answer this question anew each day.</p>\n<p>The book brings the ideas of Stoic philosophers such as Epictetus, Marcus Aurelius and Seneca into contemporary language.<br>But it is not a dry philosophy textbook.<br>Across 365 days, it offers a short reflection, quotation and commentary for each day.<br>Its purpose is clear:</p>\n<p><strong>Live more consciously, become less easily shaken and keep growing.</strong></p>\n<p>The book is divided into three main parts and revolves around these three themes throughout the year:</p>\n<p><strong>Perception</strong></p>\n<p>How you see life and interpret what happens to you…</p>\n<p>– <strong>Events do not define you; you interpret them.</strong><br>– Judging what happens as bad involves your own assessment.<br>– Train your mind, because when it becomes confused, everything becomes blurred.</p>\n<p><strong>You cannot change the direction of the wind, but you can adjust your sails.</strong></p>\n<p><strong>Action</strong></p>\n<p>Thinking is not enough. A Stoic is someone who acts.</p>\n<p>– Virtuous behavior is not empty talk; it is practice.<br>– Bring patience, determination, courage and justice into your daily life.<br>– Even a small action can strengthen your inner resolve.</p>\n<p><strong>Do what is right and accept what lies beyond your control.</strong></p>\n<p><strong>Will</strong></p>\n<p>Inner determination matters more than external circumstances.<br>For a Stoic, the will is a vital inner resource.</p>\n<p>– Death, loss and hardship are part of life.<br>– Endure, persevere and be patient.<br>– Do so by cultivating strength rather than seeking suffering.</p>\n<p><strong>There may be a storm outside, but I can cultivate calm within.</strong></p>\n<p>The structure of the book is very practical:<br>– A Stoic quotation each day<br>– A short, simple and engaging commentary by the authors<br>– A connection with modern life: work, stress, relationships, ego and productivity…</p>\n<p>In this way, Stoicism becomes not an inaccessible philosophy but a way of thinking you can bring into your life while drinking your morning coffee.</p>\n<p>Illustrative daily reflections might include:</p>\n<p><strong>January 3 – Turn Inward</strong><br>Consider how your own thoughts influence your experience.</p>\n<p><strong>May 14 – Keep Your Ego in Check</strong><br>Arrogance can set the stage for a fall.</p>\n<p><strong>August 22 – Learn to Be Content with Yourself</strong><br>Can you find peace without depending on someone else to provide it?</p>\n<p>Each day is like a mirror turning you back toward yourself…</p>\n<p><strong>Stoicism is not merely knowledge; it is a habit.</strong><br>Even a few minutes of mental focus each day can teach you to ask:<br>– What can I change?<br>– What is beyond my influence?<br>– How can I become stronger and more balanced?</p>\n<p>The book therefore offers not a one-time lesson but an inner practice lasting throughout the year.</p>\n<p>The most common misconception is that Stoicism means <strong>feeling nothing.</strong><br>On the contrary, it teaches us to acknowledge feelings without being swept away by them.</p>\n<p>– Courage without surrendering to fear<br>– Justice despite anger<br>– Action despite sadness</p>\n<p>This balance distinguishes the Stoic approach:<br>It means <strong>living according to virtue rather than being ruled by emotion.</strong></p>\n<p>The ideas in the book offer tools for dealing with:</p>\n<p>Stress at work</p>\n<p>Obsession with social media approval</p>\n<p>Time management</p>\n<p>Fragile egos</p>\n<p>Loss, failure and disappointment<br>…simple but resilient tools for the mind.</p>\n<p><strong>Do not dwell solely on what you lack.<br>Notice what you already have.</strong></p>\n<p>This book works like a coach for the mind.<br>One step each day:<br>– Less complaining<br>– More understanding<br>– Less obsession with control<br>– More inner peace<br>– Less distraction<br>– More focus</p>\n<p>Over the course of a year, it helps you build your inner strength.<br>Ultimately, it offers the possibility of <strong>a mind that can remain balanced despite the outside world.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "The Fundamental Pillars of Stoicism"
+      ],
+      [
+        16,
+        "A Philosophical Pause Each Day: Bringing Stoicism into Daily Life"
+      ],
+      [
+        23,
+        "Why the Daily Format?"
+      ],
+      [
+        25,
+        "Stoicism Is Not Emotional Numbness: It Is Emotional Self-Regulation"
+      ],
+      [
+        28,
+        "Relevance to Modern Life"
+      ],
+      [
+        35,
+        "The Daily Stoic: A Mental Exercise for Every Morning"
+      ]
+    ],
+    "ideas": [
+      [
+        "Perception",
+        "Notice how you interpret events."
+      ],
+      [
+        "Action",
+        "Reflect your values in your behavior."
+      ],
+      [
+        "Will",
+        "Focus on the choices within your control."
+      ],
+      [
+        "Daily practice",
+        "Set aside time each day to reflect and evaluate."
+      ]
+    ],
+    "lessons": [
+      "Distinguish what you can control from what you cannot.",
+      "Examine your emotions without suppressing them.",
+      "Develop a daily habit of reflection."
+    ]
+  },
+  "tutunamayanlar": {
+    "title": "The Disconnected (Tutunamayanlar)",
+    "genre": "Modernist novel",
+    "intro": "A novel about Turgut Özben questioning his own identity as he investigates Selim Işık’s past.",
+    "body": "<p>A man disappears.<br>He leaves behind only <strong>memories, unfinished sentences and a gnawing emptiness.</strong><br>Another man tries to gather the pieces in his wake —<br>but each piece seems to fragment further.</p>\n<p>Oğuz Atay’s <em>Tutunamayanlar</em> (The Disconnected) is one of the most <strong>unsettling</strong> and <strong>singular</strong> novels in Turkish literature.<br>It is not a heroic narrative but <strong>a manifesto of not fitting in.</strong></p>\n<p><strong>Even those who seem to have found their place in the world may one day fall without realizing it.</strong></p>\n<p>At first glance, the novel begins with a simple premise:<br>Turgut Özben learns that his close friend <strong>Selim Işık has died by suicide.</strong><br>He sets out into Selim’s past to understand what happened.<br>Over time, however, he realizes that this journey is not just about understanding Selim…<br><strong>It is an excavation of his own inner world.</strong></p>\n<p><strong>The narrative turns toward the reader, asking where they stand in relation to the story.</strong></p>\n<p>Selim is portrayed not simply as someone pushed outside the system, but as someone who struggles to live apart from its expectations.<br>– <strong>Sensitive</strong><br>– <strong>Deeply reflective</strong><br>– <strong>Lonely</strong><br>– <strong>Lost among crowds</strong></p>\n<p>He resists society’s demands concerning success, career and respectability, but struggles with the emotional burden of doing so.<br>His isolation and distress become central to the tragedy.</p>\n<p><strong>Even understanding one’s own inner world can sometimes be difficult.</strong></p>\n<p>Turgut’s investigation leads him to various people.<br>Each can be understood as one of the <strong>disconnected:</strong><br>– <strong>Alienated from society</strong><br>– <strong>Without a sense of belonging</strong><br>– <strong>Overwhelmed by their inner world</strong><br>– <strong>Trying to establish their own values</strong><br>Yet often struggling with inner contradictions, loneliness and being misunderstood…</p>\n<p>Throughout the novel, a narrative resembling an <strong>encyclopedia of the disconnected</strong> takes shape.<br>The existence of these people invites readers to question society’s artificial standards of success.</p>\n<p><strong>The disconnected person cannot easily be translated into the language of the system.</strong></p>\n<p>Oğuz Atay’s style differs from that of conventional novels.<br>Throughout the text:<br>– The narrative voice fractures<br>– Time shifts<br>– Parody, poetry and encyclopedic forms intertwine<br>– Social order is satirized with an ironic voice<br>– Some pages seem entirely disconnected from one another</p>\n<p>Yet this literary play is really <strong>a rebellion against the absurdity of the established order.</strong></p>\n<p><strong>The work challenges the seriousness and conventions of traditional books.</strong></p>\n<p>The novel turns not only toward society but also inward, toward the individual.<br>The fundamental crisis experienced by Selim and Turgut takes the form of questions:<br>– <strong>Who am I?</strong><br>– <strong>Am I living out the roles society has assigned to me?</strong><br>– <strong>Or am I following my own inner voice?</strong></p>\n<p>Answering these questions does not resolve them…<br>They only grow deeper.<br><em>Tutunamayanlar</em> <strong>offers no easy solution; it values the act of questioning.</strong></p>\n<p>At first, Turgut Özben seems like an ordinary <strong>respectable citizen:</strong><br>– Married<br>– An engineer<br>– With a stable career<br>– A man integrated into the established order</p>\n<p>But the journey he undertakes after Selim’s death gradually transforms him.<br>Over time, he questions his life, beliefs and identity.<br>Eventually…<br><strong>Even his former identity begins to fall away.</strong><br>He too becomes one of <strong>the disconnected.</strong></p>\n<p><strong>The self he once knew no longer feels like his own.</strong></p>\n<p>The novel’s structure, like its characters, refuses to fit in.<br>– Sudden transitions between sections<br>– Fragmented narration<br>– Apparently misplaced quotations<br>– Pages of interior monologue<br>– Moments in which form becomes content</p>\n<p>This structural fragmentation exists not simply to disturb readers but to keep them alert and questioning.<br>Atay’s purpose is not merely to tell a story —<br><strong>it is to provoke thought.</strong></p>\n<p>Atay’s novel is more than a literary work;<br>it is a voice for people living on the margins of existence.<br>It expresses the quiet anguish of those whose voices are lost in the crowd, <strong>those exhausted by the search for meaning and everyone struggling to belong.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Who Is Turgut Özben? Who Was Selim Işık?"
+      ],
+      [
+        5,
+        "Selim Işık: A Soul on the Margins of Life"
+      ],
+      [
+        8,
+        "The Disconnected: Who Are These People?"
+      ],
+      [
+        11,
+        "Parody, Irony and Absurdity: Rebellion Through Literary Play"
+      ],
+      [
+        14,
+        "The Crisis of Self and Inner Fragmentation"
+      ],
+      [
+        16,
+        "Turgut’s Transformation: From Fitting In to Disconnection"
+      ],
+      [
+        19,
+        "The Fragmentation of Narrative: Even Form Refuses to Fit"
+      ]
+    ],
+    "ideas": [
+      [
+        "Belonging",
+        "The novel examines the tension between the individual and society."
+      ],
+      [
+        "Identity",
+        "Turgut’s investigation becomes a questioning of his own life."
+      ],
+      [
+        "Irony",
+        "Parody and fragmented narration challenge social conventions."
+      ],
+      [
+        "Loneliness",
+        "The need to be understood and alienation are central themes."
+      ]
+    ],
+    "lessons": [
+      "Do not judge people solely by social standards of success.",
+      "Take time to question your own values.",
+      "Approach people experiencing loneliness with understanding."
+    ]
   }
 };
