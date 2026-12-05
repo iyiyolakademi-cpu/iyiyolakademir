@@ -207,5 +207,227 @@ window.IYABookEnglish = {
       "Support people without expecting something in return.",
       "Learn to listen and connect people with each other."
     ]
+  },
+  "sac-orgusu": {
+    "title": "The Braid",
+    "genre": "Contemporary fiction",
+    "intro": "Three women on three different continents whose lives are connected by hope, dignity and solidarity.",
+    "body": "<p>We tend to think of this as something very simple: “Everyone lives their own life.” This book turns that idea upside down. <strong>The Braid</strong> shows how three women who have never met, living three separate lives on three different continents, are actually bound together by the same threads.</p>\n<p>India, Italy, Canada. The geography is different. The languages are different. Their troubles seem different. But at the heart of it all are the same things: <strong>surviving</strong>, <strong>preserving one's dignity</strong> and being able to say, “I exist too.”</p>\n<p>Colombani's language is not particularly elaborate; on the contrary, it is calm. Yet there is something in that calmness that draws the reader in. None of these stories feels like an epic act of heroism. They feel real, like life as it is.</p>\n<p>No one in this book grabs a microphone and saves the world. But each person tries to stand firm against something in her own small world. Sometimes that stance does not look like escape. Sometimes it looks like enduring, sometimes like remaining silent, and sometimes like saying “all right” and beginning again.</p>\n<p>And the most striking aspect of the book is this: strength does not always mean a tough personality, grand declarations or brilliant achievements. Sometimes strength means <strong>not falling apart.</strong></p>\n<p><em>“Some lives are lived quietly. But things woven in silence can be the strongest of all.”</em></p>\n<p>Smita was born into a community treated as “untouchable” in India. From the moment of her birth, her life has been confined within a predetermined framework: “This is the work you will do. This is how you will be treated. This is where you belong.”</p>\n<p>We are talking about a world where Smita's work is not merely difficult; it is work that <strong>breaks a person from within.</strong> Yet there is something inside Smita: perhaps not for herself, but <strong>for her daughter</strong>, she holds on to the possibility of a different life.</p>\n<p>Smita's story is not a romanticized account of motherhood. It is a stark reality: she does not want her daughter to endure the same humiliation, and she is willing to risk everything to prevent it. Going hungry, setting out on the road, being rejected by society.</p>\n<p><em>“My life may never change. But my daughter's must.”</em></p>\n<p>The moment when she offers her hair at the temple may seem like a small scene from the outside. But as you read it, you feel that a woman is leaving behind not only her hair, but also <strong>the destiny assigned to her.</strong> It is one of the harshest yet most human moments in the book.</p>\n<p>Giulia's life begins in what seems to be a more ordinary way. She works in her family's business in Italy. The workshop, the familiar order, the daily routine… until her father suffers a stroke. Suddenly, the familiar order is disrupted, and its full weight falls on Giulia's shoulders.</p>\n<p>Giulia's real problem is not simply money. Sometimes the hardest thing in life is to break away from what others consider right and choose your own path. Everyone tells you, “This is how things are done.” But no one asks, “What do you want?”</p>\n<p>Giulia takes a risk. She persists with an idea that others dismiss, something they insist will never work. And here the book seems to express a very real truth:</p>\n<p><em>“Courage gains its meaning not when everyone applauds, but when no one believes in you.”</em></p>\n<p>Giulia's story reveals the fine line between preserving tradition and building the future. Sometimes tradition is not a legacy; it can become <strong>a chain.</strong></p>\n<p>Sarah is a successful lawyer in Canada. You know those people who seem to have their lives completely under control? She is one of them. Organized, disciplined, strong and highly accomplished. If something goes wrong, she fixes it, finds a solution and gets things done.</p>\n<p>Then comes a cancer diagnosis. Suddenly, you realize that some things cannot simply be fixed by deciding to fix them. Because this time, the problem is not out there in the world; it is in her body.</p>\n<p>Losing her hair is not merely a physical detail. It touches Sarah's identity, her image as a strong woman, and her belief that she is in control. For the first time, Sarah asks herself:</p>\n<p><em>“Who am I if I am not strong?”</em></p>\n<p>What makes this part beautiful is that Sarah is not presented as a figure to be pitied. Instead, it reveals a stark truth: all of us can reach a breaking point. And sometimes being broken does not diminish us; it <strong>makes us more real.</strong></p>\n<p>The book is called <strong>The Braid</strong> for a reason. Hair has a very different meaning in the lives of these three women, yet it connects them through two shared experiences: <strong>loss</strong> and <strong>rebirth.</strong></p>\n<p>• For Smita, hair represents hope and an offering.<br>• For Giulia, hair represents labor and a way forward.<br>• For Sarah, hair represents acceptance and coming face to face with reality.</p>\n<p>The paths of these three lives touch not on a map, but in meaning. And that is where the heart of the book beats.</p>",
+    "sections": [
+      [
+        0,
+        "Three women, three continents"
+      ],
+      [
+        3,
+        "A novel of quiet resistance"
+      ],
+      [
+        6,
+        "Smita – a woman unable to bargain with fate"
+      ],
+      [
+        11,
+        "Giulia – a young woman beneath the weight of tradition"
+      ],
+      [
+        16,
+        "Sarah – where strength breaks"
+      ],
+      [
+        21,
+        "Hair: a symbol, a connection"
+      ]
+    ],
+    "ideas": [
+      [
+        "Three lives, one connection",
+        "Smita, Giulia and Sarah experience a shared struggle in different parts of the world."
+      ],
+      [
+        "Smita's hope",
+        "She wants to give her daughter a future different from her own."
+      ],
+      [
+        "Giulia's courage",
+        "She looks for new ways to protect the family business and her own future."
+      ],
+      [
+        "Sarah's reckoning",
+        "Illness leads her to question an identity built around success and control."
+      ],
+      [
+        "The meaning of hair",
+        "Hope, labor and rebirth connect the lives of three women."
+      ]
+    ],
+    "lessons": [
+      "Strength does not always mean being in control of everything.",
+      "Be sensitive to the struggles in other people's lives that you cannot see.",
+      "Solidarity can change the lives of people who have never even met."
+    ]
+  },
+  "is-bitirici": {
+    "title": "Getting Things Done",
+    "genre": "Productivity",
+    "intro": "Reducing mental burdens, organizing tasks and developing less stressful productivity through the GTD system.",
+    "body": "<p>Getting things done requires more than making a to-do list. The real challenge is to calm the quiet storm inside your mind. A disorganized mind can turn even the simplest task into an enormous source of stress. This is exactly where David Allen's <strong>GTD system</strong> comes in. Its purpose is to quiet mental noise and create clarity. Only when things settle down internally can a person begin to manage the outside world.</p>\n<p>Gathering everything that comes to mind in one place is like setting down the burdens you have been carrying mentally. Ideas, tasks, notes, everything you need to remember… When you place them all in an inbox, your mind takes a deep breath. Trying to remember is exhausting; writing things down is liberating. <strong>The cost of keeping things in your head</strong> is much greater than you might think.</p>\n<p>Ask one question about everything you have collected: “Is this actionable?”</p>\n<p>If the answer is yes, that item finds a way forward. If not, you let it go and stop it from becoming an unnecessary burden. In this way, you learn not to carry things that are not your responsibilities. As your mind becomes less cluttered, making decisions becomes easier.</p>\n<p><strong>Allen's system</strong> shows how much of life depends on context. Thinking about a task that can only be done at home while you are out walking adds a burden; remembering a computer-related task as you go to bed creates unnecessary mental clutter. That is why tasks are organized by context: things to do at home, things to do on a computer, things to do by phone… What matters is not merely time, but directing your attention to the right place.</p>\n<p>Breaking projects into small steps removes pressure from the mind. Looking at a project as one enormous whole is exhausting, but when you proceed step by step, everything begins to flow. You discover that small steps accumulate into big results. Just as small morning rituals can transform a person over the course of months, regular, modest progress creates a quiet revolution in productivity.</p>\n<p>Stopping once a week to look at your life from a broader perspective is an essential part of the system. This review is like a quiet renewal, a moment in which you gather yourself together. Completed tasks are cleared away, the coming week is reviewed and plans become clearer. This short ritual helps you feel more capable and in control of your life.</p>\n<p>Understanding your energy levels is another hidden key to productivity. There are tasks suited to periods of tiredness, and others better suited to periods of high energy. <strong>GTD teaches the management of energy and attention as much as the management of time.</strong> You can begin the right task at the right moment while feeling more balanced each day.</p>\n<p>The people described in the book had one thing in common: mental clutter was slowing down their lives. When they applied the system, their lives began to flow again. Stress decreased, productivity increased and clarity returned. When your mind is organized, you see the world differently.</p>\n<p>Allen's invitation is clear: set aside just 30 minutes today and collect everything that is on your mind. Organize it tomorrow. Then keep going. Few things are more reassuring than feeling that you are making progress. And progress often starts with a small step.</p>\n<p>At the heart of this entire system lies one simple idea:</p>\n<p>“The clearer your mind, the greater your capacity.”</p>",
+    "sections": [
+      [
+        0,
+        "Mental clarity and GTD"
+      ],
+      [
+        2,
+        "Clarifying and organizing tasks"
+      ],
+      [
+        5,
+        "Small steps and the weekly review"
+      ],
+      [
+        7,
+        "Managing energy and attention"
+      ],
+      [
+        9,
+        "Getting started today"
+      ]
+    ],
+    "ideas": [
+      [
+        "Clear your mind",
+        "Capture everything you need to remember in a trusted inbox."
+      ],
+      [
+        "Identify the next action",
+        "Turn actionable items into concrete steps."
+      ],
+      [
+        "Organize by context",
+        "Group tasks according to your surroundings, attention and energy."
+      ],
+      [
+        "Take small steps",
+        "Break large projects into manageable actions."
+      ],
+      [
+        "Review weekly",
+        "Clear completed tasks and prepare for the coming week."
+      ]
+    ],
+    "lessons": [
+      "Use a reliable task system instead of trying to remember everything.",
+      "Identify the next concrete action for large projects.",
+      "Make the weekly review a habit.",
+      "Choose tasks that suit your energy and surroundings."
+    ]
+  },
+  "zihnini-derle-topla": {
+    "title": "Declutter Your Mind",
+    "genre": "Mindfulness",
+    "intro": "Mindfulness and small habits for dealing with overthinking, mental clutter and anxiety.",
+    "body": "<p>When will we finally feel calm? Our minds are like a crowd that never falls silent: thoughts, worries and disappointments keep circling in our heads. The book's central approach emphasizes that peace comes not simply from silencing thoughts, but from understanding and managing them.</p>\n<p>S.J. Scott and Barrie Davenport explain from beginning to end how mental clutter and anxiety reduce our quality of life, and what we can do to cope with them.</p>\n<p>An important part of the book identifies four main causes of mental clutter:</p>\n<p>the constant flow of information, particularly from digital media; the habit of procrastinating; negative self-talk; and becoming stuck in the past or the future.</p>\n<p>For each of these topics, the authors provide clear and practical suggestions.</p>\n<p>They explain how to take digital detox days to reduce information overload, how to combat procrastination by setting small, clear and achievable daily goals, and how to observe and soften negative thoughts instead of fighting against them.</p>\n<p>One of the authors' main points is that remaining in the here and now when dealing with anxiety—being present in the moment—can be strengthened through regular practice and by writing down our thoughts.</p>\n<p>The book emphasizes that genuine peace becomes possible when we acknowledge and transform our existing mental burdens rather than trying to force ourselves to think positively.</p>\n<p>In discussing mental detox and simplification, it highlights the tangible benefits of small habits, morning routines, breathing exercises and keeping a journal. In each section, readers are encouraged to identify a thought or worry and then notice what it has taught them.</p>\n<p>In particular, the section on setting goals encourages awareness of what deserves priority in order to sustain long-term motivation. Instead of large and complicated goals, small and consistent actions that can be taken immediately are presented as a way to develop lasting peace of mind.</p>\n<p>With all of these ideas in mind, the book offers a practical, step-by-step path for anyone who wants to deal with anxiety, excessive thinking and the internal noise that constantly occupies the mind.</p>\n<p>Through practical points and examples, it demonstrates how to slow thoughts down and make sense of them. It reminds readers that mental overload is a natural consequence of modern life, but that they can take steps to regain their focus, energy and peace of mind.</p>",
+    "sections": [
+      [
+        0,
+        "Understanding mental clutter"
+      ],
+      [
+        2,
+        "The causes of mental disorganization"
+      ],
+      [
+        6,
+        "Being present and practicing acceptance"
+      ],
+      [
+        8,
+        "Small habits and goals"
+      ],
+      [
+        10,
+        "Regaining your focus and peace"
+      ]
+    ],
+    "ideas": [
+      [
+        "Recognize mental clutter",
+        "Notice the effects of information overload, procrastination and negative self-talk."
+      ],
+      [
+        "Observe your thoughts",
+        "Try to understand negative thoughts instead of forcibly silencing them."
+      ],
+      [
+        "Stay present",
+        "Breathing exercises and writing down your thoughts may help you regain focus."
+      ],
+      [
+        "Build small habits",
+        "Simplify through digital breaks, journaling and morning routines."
+      ],
+      [
+        "Set your priorities",
+        "Take consistent, achievable steps rather than pursuing overwhelming goals."
+      ]
+    ],
+    "lessons": [
+      "Set deliberate limits on your daily information intake.",
+      "Try observing your thoughts without judging them.",
+      "Set small, achievable goals.",
+      "Make room for rest and reflection during your day."
+    ]
+  },
+  "aklini-en-dogru-sekilde-kullan": {
+    "title": "Mindset: The New Psychology of Success",
+    "genre": "Growth mindset",
+    "intro": "The difference between a fixed and a growth mindset, and the power of a life open to learning.",
+    "body": "<p>Realizing that talent is often not the determining factor in success can be one of the greatest turning points in a person's life. Carol S. Dweck's book <strong>Mindset: The New Psychology of Success</strong> creates exactly this awareness. The way people view success, failure and effort quietly shapes the direction of their lives.</p>\n<p>Some people believe that intelligence is something you are born with. In their view, you are either intelligent or you are not; you either have talent or you do not. As a result, they regard <strong>making an effort</strong> as a sign of weakness. When they struggle, they retreat, thinking, “I guess I just don't have it.” When they fail, they see it as a permanent label engraved on their character.</p>\n<p>And throughout their lives, they feel a need to prove themselves. They avoid making mistakes, receiving criticism and taking risks. Their inner voice constantly whispers the same sentence:</p>\n<p>“If you were truly talented, you wouldn't be struggling this much.”</p>\n<p>This way of thinking traps people inside a closed box. Each defeat feels like proof of inadequacy. So they continue through life using only a small fraction of their potential.</p>\n<p>But someone with a growth mindset draws a completely different meaning from the same situation.</p>\n<p>For them, talent is a starting point.</p>\n<p>Not an endpoint.</p>\n<p>They believe intelligence can develop through practice and effective effort.</p>\n<p>When they make a mistake, they do not feel ashamed; <strong>they become curious.</strong></p>\n<p>When they get a low grade on a test, they do not get angry at themselves; they look for the gaps in their understanding.</p>\n<p>Instead of avoiding criticism, they treat it as a guide.</p>\n<p>Because they understand that failure is not a threat; it is a natural part of growth.</p>\n<p>Challenges are signs of progress rather than stagnation.</p>\n<p>Dweck's research reveals the same pattern in settings ranging from schools and sports to business and relationships:</p>\n<p>Two people with the same level of intelligence may end up miles apart simply because of the way they think.</p>\n<p>A person with a fixed mindset stops at the first obstacle.</p>\n<p>A person with a growth mindset, on the other hand, draws strength from that obstacle.</p>\n<p>One says, “I can't do it.”</p>\n<p>The other says, “I can't do it yet,” and keeps going.</p>\n<p>The people in the stories throughout the book do not change overnight; <strong>the rhythm of their lives changes as they change their thinking.</strong> A student improves their grades by embracing the idea that failure does not define them. An athlete makes a breakthrough in their career by choosing to train harder instead of giving up when things become difficult. A parent even relearns how to praise their child, because the wrong kind of praise reinforces a fixed mindset while the right kind encourages growth.</p>\n<p>The central point Dweck wants to communicate is this:</p>\n<p><strong>Human potential is shaped not simply by abilities, but by beliefs about those abilities.</strong></p>\n<p>As long as you tell yourself, “This is just who I am,” you remain the same.</p>\n<p>But when you say, “I can develop,” doors you have not seen for years begin to open.</p>\n<p>This book is a guide to changing the way you relate to your own mind. Genuine success begins not with changes in the outside world, but with change within. When your thinking becomes more flexible, your world becomes more flexible too.</p>\n<p>And over time, you realize:</p>\n<p>What holds you back is not your potential, but the thoughts that place limits on it.</p>",
+    "sections": [
+      [
+        0,
+        "How we view success"
+      ],
+      [
+        1,
+        "The fixed mindset"
+      ],
+      [
+        5,
+        "The growth mindset"
+      ],
+      [
+        14,
+        "I can't do it yet"
+      ],
+      [
+        20,
+        "Changing your thinking"
+      ]
+    ],
+    "ideas": [
+      [
+        "Fixed mindset",
+        "Viewing talent as unchangeable may lead people to avoid mistakes."
+      ],
+      [
+        "Growth mindset",
+        "Talent is a starting point; skills can develop through effective effort and learning."
+      ],
+      [
+        "Learn from mistakes",
+        "Treat criticism and failure as opportunities to learn."
+      ],
+      [
+        "I can't do it yet",
+        "Encountering a difficulty does not mean the possibility of growth has ended."
+      ]
+    ],
+    "lessons": [
+      "See your mistakes as opportunities to learn rather than as part of your identity.",
+      "Support your efforts with effective methods and feedback.",
+      "Remind yourself that you simply cannot do it yet."
+    ]
   }
 };
