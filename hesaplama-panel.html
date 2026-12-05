@@ -1888,4 +1888,45 @@ html:has(#pa-screen-menu.pa-active),body:has(#pa-screen-menu.pa-active){backgrou
 @media(min-width:850px){#pa-app #pa-screen-menu .pa-menu{max-width:950px;padding:44px 36px 60px}#pa-app #pa-menu-list{grid-template-columns:repeat(5,minmax(0,1fr));gap:34px 18px}#pa-app #pa-screen-menu .pa-icon-area{width:76px;height:76px;border-radius:22px}#pa-app #pa-screen-menu .pa-tool-title{font-size:14px}}
 @media(max-width:420px){#pa-app #pa-screen-menu .pa-menu{padding:24px 20px 40px}#pa-app #pa-menu-list{gap:22px 7px}#pa-app #pa-screen-menu .pa-icon-area{width:58px;height:58px;border-radius:18px}#pa-app #pa-screen-menu .pa-icon-area svg{width:26px;height:26px}#pa-app #pa-screen-menu .pa-tool-title{font-size:11px}}
 @media(prefers-reduced-motion:reduce){#pa-app .pa-hub-head,#pa-app #pa-screen-menu .pa-search-wrap,#pa-app #pa-screen-menu .pa-menu-item{animation:none}#pa-app #pa-screen-menu .pa-icon-area,#pa-app #pa-screen-menu #pa-search{transition:none}#pa-app #pa-screen-menu .pa-menu-item:hover .pa-icon-area,#pa-app #pa-screen-menu .pa-menu-item:active .pa-icon-area{transform:none}}
+</style><style id="pa-interior-white">
+/* Shared monochrome theme for every calculator. */
+html,body{background:#fff!important;color:#171717;color-scheme:light}
+#pa-app{--pa-bg:#fff;--pa-panel:#f6f6f6;--pa-text:#171717;--pa-muted:#666;--pa-gold:#171717;--pa-red:#171717;background:#fff;color:#171717}
+#pa-app .pa-screen:not(#pa-screen-menu) .pa-page{max-width:760px;padding:20px 24px 44px}
+#pa-app .pa-screen:not(#pa-screen-menu) .pa-inner{max-width:620px}
+#pa-app .pa-back-row{margin:0 0 16px}
+#pa-app .pa-back{display:inline-flex;align-items:center;min-height:44px;color:#252525;background:transparent;border:0;padding:4px 12px 4px 0;font-weight:650!important;transition:opacity .15s}
+#pa-app .pa-back:active{opacity:.55}
+#pa-app .pa-card{background:#fff;color:#171717;border:0;border-radius:0;padding:0;box-shadow:none}
+#pa-app .pa-card-title{color:#111;font-size:clamp(26px,5vw,34px);letter-spacing:-1px;text-align:left;line-height:1.15;font-weight:780;margin:0 0 10px}
+#pa-app .pa-card-desc{color:#666;text-align:left;max-width:none;font-size:14px;line-height:1.6;margin:0 0 28px}
+#pa-app .pa-field{margin-bottom:18px}
+#pa-app .pa-row{gap:12px;margin-bottom:18px}
+#pa-app .pa-row .pa-field{margin:0}
+#pa-app .pa-label{color:#272727;font-size:13px;font-weight:700;margin-bottom:8px}
+#pa-app .pa-input,#pa-app .pa-select{height:53px;border:1px solid #e5e5e5;border-radius:11px;background:#f6f6f6;color:#171717;padding:0 13px;box-shadow:none;transition:border-color .18s,background .18s,box-shadow .18s;color-scheme:light}
+#pa-app .pa-input::placeholder{color:#898989}
+#pa-app .pa-input:focus,#pa-app .pa-select:focus{border-color:#a1a1a1;background:#fff;box-shadow:0 0 0 3px #17171709;outline:0}
+#pa-app .pa-button{background:#171717;color:#fff;border:0;border-radius:12px;min-height:53px;font-weight:700!important;transition:background .15s,transform .15s}
+#pa-app .pa-button:hover{background:#333}
+#pa-app .pa-button:active{background:#262626;transform:scale(.985)}
+#pa-app .pa-result{background:#f6f6f6;border:1px solid #e8e8e8;border-radius:15px;padding:20px 16px;margin-top:20px;color:#171717}
+#pa-app .pa-result.pa-show{animation:pa-result-reveal .28s ease both}
+#pa-app .pa-result-main{font-size:clamp(22px,5vw,29px);color:#111;font-weight:800;letter-spacing:-.6px}
+#pa-app .pa-result-sub{color:#666}
+#pa-app .pa-result-line{border-bottom:1px solid #e1e1e1;padding:11px 0}
+#pa-app .pa-result-line:last-child{border-bottom:0}
+#pa-app .pa-result-left{color:#666}
+#pa-app .pa-result-right{color:#171717}
+#pa-app .pa-info{background:#f7f7f7;color:#666;border:1px solid #ededed;border-radius:11px;padding:14px;line-height:1.6}
+#pa-app .pa-info-title{color:#222}
+#pa-app .pa-chip{background:#fff;color:#171717;border:1px solid #ddd}
+#pa-app .pa-table-wrap{border:1px solid #e1e1e1}
+#pa-app .pa-table th{background:#171717;color:#fff}
+#pa-app .pa-table td{border-color:#e6e6e6;color:#222}
+#pa-app .pa-screen:not(#pa-screen-menu).pa-active .pa-inner{animation:pa-result-reveal .25s ease both}
+#pa-app button:focus-visible{outline:2px solid #333;outline-offset:3px}
+@keyframes pa-result-reveal{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:420px){#pa-app .pa-screen:not(#pa-screen-menu) .pa-page{padding:16px 20px 40px}#pa-app .pa-card-desc{margin-bottom:23px}#pa-app .pa-result{padding:16px 13px}}
+@media(prefers-reduced-motion:reduce){#pa-app .pa-result.pa-show,#pa-app .pa-screen:not(#pa-screen-menu).pa-active .pa-inner{animation:none}#pa-app .pa-button,#pa-app .pa-input,#pa-app .pa-select,#pa-app .pa-back{transition:none}#pa-app .pa-button:active{transform:none}}
 </style></body></html>
