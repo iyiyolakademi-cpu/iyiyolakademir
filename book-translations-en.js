@@ -4438,5 +4438,293 @@ window.IYABookEnglish = {
       "Make time for important priorities.",
       "Distinguish being busy from being effective."
     ]
+  },
+  "outliers": {
+    "title": "Outliers: The Story of Success",
+    "genre": "Success and motivation",
+    "intro": "An exploration of effort, opportunity, cultural heritage, timing and social circumstances behind exceptional success.",
+    "body": "<p><strong>Why do successful people succeed?</strong></p>\n<p>Is it intelligence? Hard work?<br>Or do timing, luck, birth dates and family circumstances also play an important role?</p>\n<p>Malcolm Gladwell’s <em>Outliers</em> investigates these questions.<br>Its purpose is not simply to celebrate success, but to examine how success develops.</p>\n<p>Gladwell argues that achievement cannot be understood through individual merit alone. <strong>Context matters.</strong></p>\n<p>The book begins with an example from ice hockey.</p>\n<p>Among the Canadian junior hockey players discussed in the book, birth dates in the first months of the year are disproportionately represented. Why?</p>\n<p>Selection is organized around age-group cutoffs. Children born earlier in the selection year may be older and more physically developed than their peers. Initial advantages can lead to additional coaching, practice and confidence.</p>\n<p>What initially appears to be a difference in talent may therefore partly reflect <strong>the calendar.</strong></p>\n<p>This example illustrates one of Gladwell’s central arguments:</p>\n<p><strong>Timing and access to opportunity can contribute to success.</strong></p>\n<p>Recognizing these influences does not diminish individual achievement; it places it in a wider context.</p>\n<p>Another well-known example is the <strong>10,000-hour rule.</strong></p>\n<p>The book discusses figures such as Bill Gates, the Beatles and Mozart, emphasizing extensive practice and the opportunities that enabled them to develop their skills.</p>\n<p>Gates gained unusually early access to computers, while the Beatles accumulated substantial performance experience during their engagements in Hamburg.</p>\n<p>Success depends not only on the willingness to practice, but also on access to opportunities for meaningful practice.</p>\n<p>Gladwell’s argument can be summarized as follows:</p>\n<p><strong>Personal effort interacts with environmental circumstances.</strong> Ten thousand hours is not a universal threshold for mastery or a guarantee of success.</p>\n<p>This perspective encourages us to recognize that limited opportunities, rather than insufficient ability or effort alone, can influence the outcomes people experience.</p>\n<p>Gladwell describes exceptional achievers as outliers.</p>\n<p>They stand outside familiar patterns, yet the conditions behind their achievements may include factors beyond their individual control.</p>\n<p>These include birthplace, family background, language, cultural traditions and socioeconomic circumstances.</p>\n<p>For example, the author explores possible links between educational achievement, number-language structures and historical traditions of work. These are interpretations that should not be generalized to every member of a cultural group.</p>\n<p>Achievement can therefore be understood as a combination of individual, social, cultural and historical factors.</p>\n<p>Throughout the book, a recurring idea emerges:</p>\n<p><strong>Exceptional achievements rarely develop in complete isolation.</strong></p>\n<p>This idea can also be applied to ordinary personal and professional development.</p>\n<p>Consider the influence of:<br>– Schools and educational resources<br>– Teachers and mentors<br>– Family support<br>– Community expectations<br>– Citizenship and access to opportunities</p>\n<p>These circumstances can influence the opportunities available to an individual.</p>\n<p>Gladwell challenges a familiar account of success:</p>\n<p>The image of the entirely self-made individual who has achieved everything without the assistance of other people or favorable circumstances.</p>\n<p>Such narratives may obscure unequal access to opportunities and encourage unfair judgments of people whose circumstances differ.</p>\n<p>The book offers a more nuanced perspective:</p>\n<p>Success can reflect sustained effort and preparation while also depending on factors beyond individual control.</p>\n<p>This is not an argument against personal responsibility. It is an invitation to understand the circumstances in which people make choices.</p>\n<p>When evaluating someone’s achievements, consider both the effort they have invested and the conditions under which that effort became possible.</p>\n<p>Reflecting on your own life can similarly reveal sources of support, unexpected opportunities and obstacles that may otherwise remain unnoticed.</p>\n<p>This awareness can encourage humility and a fairer understanding of other people’s experiences.</p>\n<p>Gladwell illustrates his arguments through a variety of stories:</p>\n<p>– The cultural and professional background of a successful New York lawyer<br>– The possible influence of communication and hierarchy in aviation safety<br>– Barriers affecting educational access for children from disadvantaged families</p>\n<p>These case histories bring abstract questions about opportunity and achievement into recognizable human situations.</p>\n<p>Each illustrates a different aspect of the complex relationship between individual ability and surrounding circumstances.</p>\n<p>Unlike a conventional motivational book, <em>Outliers</em> does not reduce success to a formula of working harder and refusing to give up.</p>\n<p>Instead, it invites readers to consider a different set of questions:</p>\n<p>– Where did you grow up?<br>– Who supported or influenced you?<br>– What opportunities were available?<br>– What resources or barriers shaped your choices?</p>\n<p>Exploring these questions can deepen self-understanding and inform future decisions.</p>\n<p>The purpose is to examine circumstances thoughtfully, rather than assigning blame or denying the importance of personal effort.</p>\n<p>Gladwell presents achievement as a human phenomenon rather than a sign of inherent superiority.<br>Success does not mean that someone has made every decision correctly, and setbacks do not establish that someone is lazy or incapable.</p>\n<p>This perspective can help us evaluate ourselves and others with greater accuracy and compassion.</p>\n<p>Recognizing that opportunities are not distributed equally can also motivate efforts to make access to education, training and other resources fairer.</p>\n<p><em>Outliers</em> challenges familiar stories about success while encouraging readers to think more deliberately about their own paths.</p>\n<p>Awareness of available opportunities and constraints can complement the effort required to develop a skill.</p>\n<p>Understanding the circumstances that have shaped you may help you identify realistic opportunities for further growth.</p>\n<p>You may discover new ways to move beyond your previous expectations.</p>\n<p>And you can do so with a clearer understanding of the factors that support your progress.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "Small Initial Advantages"
+      ],
+      [
+        11,
+        "The 10,000-Hour Rule"
+      ],
+      [
+        18,
+        "Cultural and Social Context"
+      ],
+      [
+        23,
+        "Invisible Sources of Support"
+      ],
+      [
+        31,
+        "A Fairer Understanding of Success"
+      ],
+      [
+        37,
+        "Real-Life Stories"
+      ],
+      [
+        41,
+        "Understanding Your Own Circumstances"
+      ]
+    ],
+    "ideas": [
+      [
+        "Timing",
+        "The hockey example illustrates how small initial advantages can accumulate."
+      ],
+      [
+        "Practice and access",
+        "Opportunities to practice matter alongside effort and the quality of practice."
+      ],
+      [
+        "Culture and environment",
+        "Family, education and social conditions can influence achievement."
+      ],
+      [
+        "Awareness",
+        "Evaluate success without attributing it exclusively to individual talent."
+      ]
+    ],
+    "lessons": [
+      "Consider the role of opportunity.",
+      "Practice regularly and deliberately.",
+      "Avoid judging others without understanding their circumstances.",
+      "Recognize your sources of support and the barriers you face."
+    ]
+  },
+  "dusunce-gucuyle-tedavi": {
+    "title": "You Can Heal Your Life",
+    "genre": "Belief and affirmations",
+    "intro": "Louise Hay’s personal development approach to self-love, affirmations and forgiveness. Claims that thoughts can cure diseases are not scientifically established. This summary is not medical advice.",
+    "body": "<p><strong>Editor’s note:</strong> This summary describes the author’s beliefs. Claims that negative thoughts cause specific diseases or that affirmations cure them are not scientifically established. Illness is not a personal failing. Seek qualified medical advice for diagnosis and treatment.</p>\n<p>In <em>You Can Heal Your Life</em>, Louise L. Hay explores the beliefs and patterns of self-talk that, in her view, influence people’s experiences.<br>External circumstances also play an important role in well-being.</p>\n<p>Hay argues that thoughts can influence both emotional and physical health. Her further claim that particular thoughts create particular diseases and positive beliefs can cure them is not supported by reliable medical evidence.</p>\n<p>A central theme of Hay’s approach is the belief that changing thought patterns can transform one’s experience of life.</p>\n<p>She compares the mind to a productive system in which frequently repeated thoughts can become familiar patterns of interpretation.</p>\n<p>A negative self-image may influence how a person interprets experiences or approaches relationships. It does not mean that someone attracts mistreatment or is responsible for adversity.</p>\n<p>One of the book’s most prominent themes is <strong>self-love.</strong></p>\n<p>Hay observes that people can become their own harshest critics. Repeated thoughts about being inadequate, unloved or unsuccessful may contribute to emotional distress.</p>\n<p>She encourages self-acceptance and kindness toward oneself. These practices may support emotional well-being, but they should not be presented as cures for physical illness.</p>\n<p>Hay also considers the influence of beliefs learned during childhood.</p>\n<p>Someone who repeatedly receives demeaning messages as a child may carry similar patterns of self-talk into adulthood. With appropriate support and practice, people can sometimes develop healthier ways of responding to these beliefs.</p>\n<p>The author compares this process to tending a garden: recognizing unhelpful patterns and cultivating more constructive ones.</p>\n<p>One recurring practice in the book is the use of <strong>positive affirmations.</strong></p>\n<p>Hay recommends repeating supportive statements, such as:<br>– I deserve kindness and respect.<br>– I can seek support when I need it.<br>– I can care for my health in practical ways.</p>\n<p>Repeated affirmations may help some people reflect on their beliefs and behavior, particularly when the statements feel realistic. Their effects vary, and they cannot replace medical or psychological treatment.</p>\n<p>Hay also presents her own interpretation of the relationship between mind and body.</p>\n<p>She associates specific physical conditions with particular emotional conflicts. These proposed associations are not medically validated, and physical symptoms can arise from many different causes.</p>\n<p>Stress and emotional well-being can interact with physical health, but appropriate medical treatment remains essential. Changing thoughts alone cannot be relied upon to cure disease.</p>\n<p>Another prominent theme is <strong>forgiveness.</strong></p>\n<p>Hay describes unresolved resentment and anger as emotional burdens that can affect the way people experience the present.</p>\n<p>Forgiveness, when personally appropriate, does not require approving wrongdoing, abandoning boundaries or reconciling with someone who has caused harm.</p>\n<p>Some people find that changing their relationship to past grievances offers emotional relief. Others may prefer different ways of processing painful experiences.</p>\n<p>The author also presents personal growth as a spiritual journey.</p>\n<p>She encourages gratitude, present-moment awareness and compassion toward oneself and others. These practices may be meaningful, but they do not guarantee physical health or recovery.</p>\n<p>The book offers several practical suggestions for reflection:</p>\n<p><strong>Try realistic, supportive statements when they are helpful.</strong></p>\n<p><strong>Respond to mistakes with kindness rather than harsh self-judgment.</strong></p>\n<p><strong>Care for your body and seek appropriate support for its needs.</strong></p>\n<p><strong>Explore ways of engaging with the present while acknowledging past experiences.</strong></p>\n<p><strong>Make room for gratitude and compassionate relationships if these practices suit you.</strong></p>\n<p>Hay’s broader personal development message concerns the possibility of changing familiar patterns of thought.</p>\n<p>Rather than waiting for circumstances to change on their own, people may benefit from taking manageable steps toward emotional well-being.</p>\n<p>Changing self-talk can sometimes influence feelings and actions. It is not a reliable means of curing physical disease, and persistent emotional distress may require professional care.</p>\n<p><em>You Can Heal Your Life</em> is best understood as a self-help and spiritual work, not an evidence-based guide to medical treatment.</p>\n<p>Hay describes her personal experiences and beliefs about illness and recovery. Individual experiences cannot establish that a particular practice cures disease.</p>\n<p>The book’s emphasis on self-kindness can be valuable when understood alongside practical care, realistic expectations and qualified medical support.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Thoughts and Beliefs"
+      ],
+      [
+        6,
+        "Self-Love"
+      ],
+      [
+        9,
+        "Beliefs Learned in Childhood"
+      ],
+      [
+        12,
+        "Affirmations"
+      ],
+      [
+        15,
+        "The Author’s View of Mind and Body"
+      ],
+      [
+        18,
+        "Forgiveness"
+      ],
+      [
+        22,
+        "The Spiritual Journey"
+      ],
+      [
+        24,
+        "Practical Suggestions"
+      ],
+      [
+        30,
+        "Conclusion"
+      ]
+    ],
+    "ideas": [
+      [
+        "Self-love",
+        "The author encourages a more compassionate way of speaking to yourself."
+      ],
+      [
+        "Learned beliefs",
+        "The book explores questioning negative beliefs acquired during childhood."
+      ],
+      [
+        "Affirmations",
+        "The author presents positive self-talk as a personal development practice."
+      ],
+      [
+        "Forgiveness",
+        "It invites reflection on one’s relationship to past grievances."
+      ]
+    ],
+    "lessons": [
+      "Treat yourself kindly.",
+      "Notice unhelpful patterns of self-talk.",
+      "Develop habits that support emotional well-being.",
+      "Consult qualified health professionals about illness; affirmations do not replace medical treatment."
+    ]
+  },
+  "savas-sanati": {
+    "title": "The Art of War",
+    "genre": "Strategy",
+    "intro": "A historical classic on strategic thinking, preparation, adaptability and leadership.",
+    "body": "<p>Written in ancient China, <em>The Art of War</em>, traditionally attributed to Sun Tzu, continues to be read and discussed around the world.<br>Beyond its historical military context, readers have found broader insights concerning preparation, judgment and strategy.</p>\n<p>The work is traditionally associated with Sun Tzu, although its precise date and authorship are debated. Originally a military treatise, it has inspired interpretations in business, sport, negotiation and personal development.</p>\n<p>Sun Tzu emphasizes the importance of preparation before entering a conflict. Understanding your own capabilities and the circumstances you face can support better decisions.<br>This broader lesson is relevant to challenges such as examinations, negotiations and professional projects.</p>\n<p><strong>Self-awareness and careful assessment</strong> are central themes. Understanding strengths, limitations and the surrounding conditions helps establish a realistic basis for action.</p>\n<p>The work emphasizes that resolving a conflict without fighting can be preferable to victory achieved through costly warfare. Even successful military campaigns can impose serious human and material costs.</p>\n<p>In modern civilian life, this can be understood as a preference for negotiation, thoughtful preparation and constructive problem-solving over unnecessary confrontation. Force should not be treated as a routine solution.</p>\n<p>Sun Tzu also emphasizes adaptability. A plan should be informed by circumstances rather than followed rigidly when those circumstances change.</p>\n<p>This principle has relevance in a changing technological, social and economic environment.<br>Reviewing plans and adapting to new information can help individuals and organizations respond more effectively.</p>\n<p>The treatise examines uncertainty and the management of information in its historical military setting. Its discussion reflects the competitive and dangerous circumstances for which it was written.</p>\n<p>In everyday life, a constructive interpretation is to protect appropriate privacy, avoid premature announcements and communicate plans responsibly without resorting to misleading others.</p>\n<p>The ancient text discusses deception as a feature of warfare. Such passages should be understood within their historical military context rather than treated as universal rules for personal relationships or business conduct.</p>\n<p>In ordinary disagreements, stepping away from an unproductive exchange can allow time for reflection. Thoughtful restraint and clear communication can be more useful than an escalating struggle for dominance.</p>\n<p>Sun Tzu warns that prolonged warfare can exhaust resources and impose severe costs on soldiers and civilians. The text therefore places importance on avoiding unnecessary conflict and its continuation.</p>\n<p>In civilian contexts, this suggests addressing disagreements through timely, fair and peaceful resolution rather than allowing avoidable tension to grow.</p>\n<p>The qualities associated with effective leadership in the work include wisdom, sincerity, benevolence, courage and discipline.<br>These qualities are valuable when balanced with sound judgment and consideration for others.</p>\n<p>Whether managing a team or organizing your own responsibilities, leadership involves more than directing people. It also involves establishing trust, communicating clearly and supporting cooperation.</p>\n<p>The treatise emphasizes the historical importance of gathering and evaluating information before making consequential decisions.</p>\n<p>In contemporary settings, the broader lesson is to use accurate, lawfully obtained information, evaluate its reliability and translate it into well-considered decisions.</p>\n<p>Although <em>The Art of War</em> was written about military affairs, many readers apply its general insights to the management of difficult situations, uncertainty and limited resources.</p>\n<p>The work can encourage a more deliberate approach to challenges: prepare carefully, remain adaptable and recognize that constructive solutions sometimes involve choosing not to engage in unnecessary conflict.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "Preparation Before Action"
+      ],
+      [
+        4,
+        "Judgment Rather Than Force"
+      ],
+      [
+        6,
+        "Adaptability and Flexibility"
+      ],
+      [
+        8,
+        "Information and Discretion"
+      ],
+      [
+        10,
+        "Understanding the Historical Role of Deception"
+      ],
+      [
+        12,
+        "Avoiding Prolonged Conflict"
+      ],
+      [
+        14,
+        "Leadership and Character"
+      ],
+      [
+        16,
+        "The Value of Information"
+      ],
+      [
+        18,
+        "Strategy in Everyday Life"
+      ]
+    ],
+    "ideas": [
+      [
+        "Preparation",
+        "Understand your capabilities, circumstances and limitations."
+      ],
+      [
+        "Conflict resolution",
+        "Recognize the value of avoiding unnecessary conflict."
+      ],
+      [
+        "Adaptability",
+        "Review plans when conditions change."
+      ],
+      [
+        "Leadership",
+        "Balance wisdom, sincerity, compassion, courage and discipline."
+      ]
+    ],
+    "lessons": [
+      "Assess the situation before deciding.",
+      "Prioritize constructive and peaceful conflict resolution.",
+      "Adapt to changing circumstances.",
+      "Evaluate information critically."
+    ]
+  },
+  "hizli-ve-yavas-dusunme": {
+    "title": "Thinking, Fast and Slow",
+    "genre": "Cognitive psychology",
+    "intro": "A psychology classic exploring how rapid intuition and slower, deliberate thinking influence our judgments and decisions.",
+    "body": "<p>The human mind is capable of both complex reasoning and remarkably rapid judgments.<br>Although we often believe our decisions are entirely rational, many everyday judgments involve automatic processes.</p>\n<p>In <em>Thinking, Fast and Slow</em>, psychologist and Nobel Memorial Prize in Economic Sciences recipient Daniel Kahneman examines these processes.</p>\n<p>He describes two modes of thinking:<br><strong>System 1:</strong> fast, intuitive and automatic.<br><strong>System 2:</strong> slower, effortful and deliberate.<br>These are explanatory labels, not two separate anatomical parts of the brain.</p>\n<p>Many everyday judgments arise automatically through System 1 rather than through conscious analysis alone.</p>\n<p><strong>System 1</strong> supports rapid activities such as recognizing a familiar face, interpreting a tone of voice or responding quickly to familiar signals while driving.</p>\n<p>It is efficient and often useful, but its shortcuts can also produce errors in certain situations.</p>\n<p><strong>System 2</strong> describes deliberate processes such as solving a difficult calculation, comparing alternatives or evaluating evidence.<br>These activities require attention and effort.</p>\n<p>Kahneman emphasizes that automatic impressions can influence our conclusions even when we believe we are reasoning carefully.</p>\n<p>Such tendencies can produce systematic patterns of judgment error known as <strong>cognitive biases.</strong></p>\n<p>One example is the <strong>anchoring effect.</strong><br>An initial number or piece of information can influence later estimates. For instance, an initially displayed price may affect how reasonable a subsequent price appears.</p>\n<p>Another example is <strong>confirmation bias:</strong> the tendency to seek, interpret or remember information in ways that support existing beliefs.</p>\n<p>These tendencies may shape choices without being immediately apparent to the person making them.</p>\n<p>Kahneman and Amos Tversky developed <strong>prospect theory</strong> to explain important patterns in decision-making under risk, including how people evaluate possible gains and losses relative to a reference point.</p>\n<p>People often exhibit loss aversion: a loss of a given amount may feel more significant than a gain of the same amount, although the strength of this tendency varies.</p>\n<p>Depending on the framing and circumstances, people may avoid risks involving potential gains while becoming more willing to take risks in an attempt to avoid a perceived loss.</p>\n<p>The book uses examples to illustrate how intuitive judgments can depart from statistical evidence.</p>\n<p>The <strong>availability heuristic</strong> describes the tendency to estimate frequency or likelihood partly according to how readily examples come to mind. Dramatic news coverage, for instance, can make a rare event seem more common than it actually is.</p>\n<p>These examples show that the accessibility and vividness of information can influence judgments independently of its actual probability.</p>\n<p>Another important topic is <strong>overconfidence.</strong></p>\n<p>People may become more certain of their forecasts than the evidence justifies. An investor may overestimate their ability to predict a stock price, or a manager may underestimate risks in a plan.</p>\n<p>Deliberate analysis, independent evidence and careful review can sometimes reduce such errors, although slow thinking is not immune to bias.</p>\n<p>The book’s insights extend beyond individual choices into organizations, finance and public decision-making.</p>\n<p>Investment mistakes, planning errors and poorly assessed risks may involve cognitive biases alongside incentives, institutional factors and incomplete information.</p>\n<p>Kahneman encourages readers to recognize the limitations of their own thinking and develop habits that support more careful judgment.</p>\n<p>System 1 is not inherently bad. Rapid, practiced responses are useful in familiar settings and can be important when immediate action is required.</p>\n<p>System 2 supports more detailed examination but requires limited attentional resources. Sustained concentration cannot be maintained indefinitely.</p>\n<p>The practical challenge is to recognize when intuition is adequate and when the consequences or uncertainty of a decision justify more deliberate examination.</p>\n<p>Kahneman also discusses common errors in reasoning about chance, probability and statistics.</p>\n<p>For example, a company’s success may generate a persuasive story about its leadership while the contribution of favorable circumstances or chance receives less attention.</p>\n<p>People often construct coherent explanations for uncertain events after they occur. Recognizing the possible role of luck and timing can encourage more modest forecasts.</p>\n<p>The book ultimately invites readers to reconsider their assumptions about rationality:</p>\n<p>Human judgment is often guided by intuitive impressions and shortcuts, and those processes can produce systematic errors.</p>\n<p>Recognizing these tendencies, considering alternative explanations and checking relevant evidence may help improve decisions.</p>\n<p><strong>Fast thinking</strong> supports efficient everyday judgments, while <strong>slow thinking</strong> can help evaluate important or unfamiliar choices more carefully.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "Fast Thinking"
+      ],
+      [
+        6,
+        "Slow Thinking"
+      ],
+      [
+        8,
+        "Cognitive Biases"
+      ],
+      [
+        12,
+        "Prospect Theory"
+      ],
+      [
+        15,
+        "The Availability Heuristic"
+      ],
+      [
+        18,
+        "Overconfidence"
+      ],
+      [
+        21,
+        "Decision-Making in Business"
+      ],
+      [
+        24,
+        "Balancing the Two Modes"
+      ],
+      [
+        27,
+        "Chance and Probability"
+      ],
+      [
+        30,
+        "Conclusion"
+      ]
+    ],
+    "ideas": [
+      [
+        "System 1",
+        "Fast, automatic and intuitive thinking."
+      ],
+      [
+        "System 2",
+        "Deliberate thinking requiring attention and effort."
+      ],
+      [
+        "Cognitive biases",
+        "Anchoring, confirmation and availability can influence judgment."
+      ],
+      [
+        "Loss aversion",
+        "People may evaluate losses and gains differently."
+      ],
+      [
+        "Overconfidence",
+        "Checking intuitions against evidence can support better-informed decisions."
+      ]
+    ],
+    "lessons": [
+      "Make time to examine important decisions.",
+      "Avoid relying excessively on the first information you encounter.",
+      "Look for contradictory evidence.",
+      "Remember the role of chance and uncertainty."
+    ]
   }
 };
