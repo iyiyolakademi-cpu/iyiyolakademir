@@ -429,5 +429,297 @@ window.IYABookEnglish = {
       "Support your efforts with effective methods and feedback.",
       "Remind yourself that you simply cannot do it yet."
     ]
+  },
+  "gunubirlik-hayatlar": {
+    "title": "Creatures of a Day",
+    "genre": "Psychotherapy",
+    "intro": "A journey through death, the transience of life and meaningful living, told through true psychotherapy stories.",
+    "body": "<p>When will we find the meaning of life? When will our suffering come to an end?</p>\n<p>These questions, echoing in the deepest parts of human existence, occupy all our minds from time to time. Life's difficulties, losses, fear of death and uncertainties can descend upon us like a dark cloud. In <em>Creatures of a Day</em>, however, Irvin D. Yalom shines a light directly into the midst of these questions. Through carefully selected true stories from therapy sessions, he invites readers to reconsider life and death.</p>\n<p>Yalom sees the therapy room not merely as a place to unload emotional burdens, but also as the starting point of a journey exploring the boundaries of the human psyche.</p>\n<p>Every story told in the silence of the room opens a window into someone else's inner world and into our own. Clients who consciously or unconsciously confront the reality of death begin to rewrite the turning points of their lives. The inner files opened during therapy overflow with truths that had remained hidden until then; pain, fears, regrets and little moments of happiness come together to form the fabric of life.</p>\n<p>The book unfolds through ten interwoven stories of considerable emotional intensity.</p>\n<p>In each story, you deeply feel the extraordinary struggles, fears and hopes of ordinary people.</p>\n<p>There is a CEO who moves into a retirement home in old age and struggles with mortality despite a successful past; Astrid, who faces a serious illness, and Justine, the hospital worker who accompanies her; a woman struggling with anger; and a man unable to find the happiness he has sought throughout his life.</p>\n<p>Every story contains life-changing moments and doors opened by courage. When we reflect on death, the aspects of life that we have missed or postponed become more visible. In these moments, Yalom helps his clients discover their inner courage.</p>\n<p>The unusual questions asked during therapy and Yalom's sincere approach reach the deepest corners of the human psyche.</p>\n<p>Faced with the inevitability of death, some clients grieve their losses while others find the courage to make fundamental changes in their lives. The book teaches us to embrace life as a whole, with pain, regret and happiness intertwined, and to appreciate it without postponing it, by living in the present.</p>\n<p>Through Yalom's skillful storytelling, therapy sessions become not only a process of healing but also a journey of self-discovery.</p>\n<p><em>Creatures of a Day</em> is a profound and inspiring bedside companion that offers new meaning with each reading.</p>\n<p>While it takes us on a journey into the depths of the human psyche, sometimes we recognize ourselves in a single sentence, and sometimes we discover our own fears in a character's pain. It reminds us how we might respond to the transience of life, of the courage it takes to live in the present, and of the value of existence.</p>",
+    "sections": [
+      [
+        0,
+        "On life and death"
+      ],
+      [
+        2,
+        "The human psyche in the therapy room"
+      ],
+      [
+        4,
+        "Ten different stories"
+      ],
+      [
+        7,
+        "Courage and acceptance"
+      ],
+      [
+        10,
+        "Knowing yourself"
+      ]
+    ],
+    "ideas": [
+      [
+        "The transience of life",
+        "Confronting mortality can help us recognize the parts of life we have postponed."
+      ],
+      [
+        "The therapy room",
+        "Other people's stories can also illuminate our own inner worlds."
+      ],
+      [
+        "Courage",
+        "It is possible to find a new direction in the face of loss and uncertainty."
+      ],
+      [
+        "Life as a whole",
+        "Accept pain, regret and happiness as parts of life."
+      ]
+    ],
+    "lessons": [
+      "Do not continually postpone the things you value.",
+      "Listen to other people's stories without judgment.",
+      "Give yourself time to face your losses and emotions."
+    ]
+  },
+  "insanin-anlam-arayisi": {
+    "title": "Man's Search for Meaning",
+    "genre": "Existential psychology",
+    "intro": "An exploration of the human search for meaning, from Frankl's concentration camp experiences to the development of logotherapy.",
+    "body": "<p>What is <strong>one of the most devastating experiences a human being can endure?</strong><br>In a place where <strong>everything is taken away</strong>, freedom is denied and <strong>death is never far away</strong>,<br>how does a person continue living?<br>And beyond that… <strong>how can they still find meaning in life?</strong></p>\n<p>Viktor E. Frankl's <strong><em>Man's Search for Meaning</em></strong> answers these questions not merely through theory,<br>but through lived experience.<br>The book consists of two main parts:<br><strong>the first</strong> recounts Frankl's experiences in concentration camps;<br><strong>the second</strong> explains the theoretical foundations of <strong>logotherapy</strong>, the psychotherapeutic approach he developed.</p>\n<p>Frankl's observations examine human resilience under extreme circumstances.<br>He considers the psychology of people imprisoned in Nazi concentration camps through three main stages: <strong>shock</strong>, <strong>emotional numbness</strong> and <strong>disorientation after liberation</strong>.</p>\n<p>The initial <strong>stage of shock</strong> begins with imprisonment.<br>With reality turned upside down, a person cannot tell whether what is happening is a nightmare or the new shape of life.<br>Prisoners brought to the camps are <strong>stripped of their identities.</strong><br><strong>Their clothes, hair, names and past lives are taken from them.</strong><br>This is not merely physical suffering;<br>it is <strong>a systematic assault on identity and human dignity.</strong></p>\n<p>In the second stage, <strong>emotional numbness</strong> sets in.<br>Prisoners become accustomed to witnessing brutality.<br>Extreme violence and deprivation may cease to evoke the same outward emotional response.<br>This numbness is a kind of <strong>survival mechanism.</strong><br><strong>Shutting down emotions</strong> helps the mind endure unbearable conditions.</p>\n<p>During this process, Frankl notices something striking:<br>under similar conditions, some people collapse while others are able to <strong>hold on to life.</strong><br>He emphasizes not merely physical endurance but <strong>the meaning a person finds in living</strong> as a source of resilience. Survival itself, of course, was never a simple matter of attitude or personal strength.</p>\n<p>The third stage <strong>begins with liberation from the camp.</strong><br>Yet freedom also brings psychological upheaval.<br>Although people have been freed from their chains,<br><strong>they cannot suddenly become happy.</strong><br>Feelings of emptiness, guilt and loss of identity, along with the question <strong>“Why did I survive?”</strong><br>begin to occupy the mind.</p>\n<p>The central lesson Frankl draws from his experiences is this:<br><strong>A person may be unable to eliminate suffering, but may still find meaning in how they respond to it.</strong><br>This idea forms the foundation of <strong>logotherapy.</strong><br>Unlike approaches centered on past trauma, logotherapy emphasizes <strong>meaning and possibilities in the future.</strong></p>\n<p><strong>In Frankl's comparison, Freud emphasizes the pursuit of pleasure, while Adler emphasizes the pursuit of power.<br>Frankl argues that the search for meaning is one of humanity's most fundamental motivations.</strong><br><strong>Knowing why one lives can help a person endure profound difficulties.</strong></p>\n<p>The meaning of a person's life is not fixed.<br>It must be questioned and sought anew in different circumstances.<br>The aim of logotherapy, therefore, is <strong>to help people discover their own particular meaning.</strong></p>\n<p>According to Frankl, meaning in life can be discovered in three principal ways:</p>\n<p>1. <strong>Creating something or performing a meaningful deed:</strong><br>People express their potential through work, art, writing, science, raising children and other meaningful activities.</p>\n<p>2. <strong>Experiencing something or loving someone:</strong><br>Love is more than an emotional connection;<br>it is an attempt to understand another person's existence.<br><strong>Through love, we recognize someone's value even in the midst of suffering.</strong></p>\n<p>3. <strong>Developing an attitude toward unavoidable suffering:</strong><br>When suffering cannot be avoided,<br><strong>the attitude we adopt toward it may matter profoundly.</strong><br>Frankl suggests that finding a meaningful purpose can sometimes make unavoidable suffering <strong>transformative rather than solely destructive.</strong></p>\n<p>Frankl identifies a major problem of modern life as <strong>a lack of meaning.</strong><br>As technological progress, comfort and freedom increase,<br>individuals may still be unsure what they are living for,<br>what they are willing to endure hardship for,<br>or what they hope to accomplish.<br>This emptiness may be associated with <strong>boredom, depression, addiction and a lack of direction.</strong></p>\n<p>People often try to live not <strong>their own lives, but the lives that others approve of.</strong><br>This can lead to <strong>a loss of identity and profound loneliness.</strong></p>\n<p>Frankl uses several specific techniques in logotherapy.</p>\n<p><strong>Paradoxical intention</strong> involves deliberately approaching a feared experience in a therapeutic context.<br>For instance, a person who fears stuttering while speaking might try intentionally exaggerating the stutter as part of therapy.<br>Frankl suggests that <strong>changing one's relationship to a fear can reduce its influence.</strong></p>\n<p><strong>Dereflection</strong> involves redirecting attention away from oneself<br>and toward another person or a meaningful purpose.<br>Someone who constantly focuses on their own difficulties<br>may find a different perspective and encounter new meaning by turning outward.</p>\n<p>Frankl's message is clear:<br><strong>People may discover meaning not only in freedom but also under constraint.</strong><br>Even in very difficult circumstances, there may remain some <strong>freedom to choose.</strong><br>When a person cannot change a situation, they may still have some choice in <strong>how they respond and what position they take toward it.</strong></p>\n<p>The fact that some people in the concentration camps <strong>shared their bread with others</strong><br>or <strong>tried to protect their fellow prisoners</strong><br>reveals <strong>the extraordinary depth of the human spirit.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Man's search for meaning"
+      ],
+      [
+        2,
+        "Concentration camp observations and human psychology"
+      ],
+      [
+        7,
+        "The search for meaning in life"
+      ],
+      [
+        10,
+        "Three principal sources of meaning"
+      ],
+      [
+        16,
+        "Methods used in logotherapy"
+      ],
+      [
+        19,
+        "Where life is put to the test"
+      ]
+    ],
+    "ideas": [
+      [
+        "The search for meaning",
+        "Frankl emphasizes meaning as one of humanity's fundamental motivations."
+      ],
+      [
+        "The human spirit",
+        "Solidarity and dignity remain important in difficult circumstances."
+      ],
+      [
+        "Three sources of meaning",
+        "Creating, loving and adopting an attitude toward unavoidable suffering."
+      ],
+      [
+        "Logotherapy",
+        "A psychotherapeutic approach focused on helping people discover their individual meaning."
+      ]
+    ],
+    "lessons": [
+      "Reflect on your values and the activities you find meaningful.",
+      "Make room in your life for love and solidarity.",
+      "Recognize the choices available to you in circumstances you cannot change."
+    ]
+  },
+  "dusun-ve-zengin-ol": {
+    "title": "Think and Grow Rich",
+    "genre": "Success and motivation",
+    "intro": "Hill's thirteen principles for goal-setting, planning, persistence and achievement.",
+    "body": "<p><strong>Can a person's thoughts create wealth?</strong><br>Is the secret of prosperity simply hard work,<br>or is there a hidden formula in the minds of those who seek it?</p>\n<p>In <em><strong>Think and Grow Rich</strong></em>, Napoleon Hill answers these questions by drawing on what he describes as <strong>25 years of interviews with hundreds of successful people.</strong><br>Examining the thinking of figures such as Andrew Carnegie, Henry Ford and Thomas Edison, he proposes a common system:<br><strong>wealth, in Hill's view, is not a coincidence but a result of the conscious and disciplined use of thought.</strong></p>\n<p>The book is not simply <strong>a recipe for wealth.</strong><br>Instead, it presents a way of life intended to encourage prosperity by <strong>changing habits of thought and mental attitudes.</strong></p>\n<p>The first and, according to Hill, <strong>indispensable step</strong> toward wealth is a <strong>determined, burning desire.</strong><br>Desire differs from an ordinary wish.<br>Hill says that many people <strong>“want to be rich,”</strong><br>but few turn that wish into a <strong>measurable goal.</strong><br>Desire becomes powerful when it is given <strong>a specific form and time frame.</strong></p>\n<p><strong>How much money do you want to earn? By when? What will you offer in return?</strong></p>\n<p>Rather than vague wishes, you need <strong>written plans and mental clarity.</strong><br>It is difficult to make progress without knowing what you are aiming for.</p>\n<p>The second element Hill identifies in turning desire into reality is <strong>faith.</strong><br>He describes faith as a powerful force that influences the subconscious mind.<br><strong>When people deeply believe in a goal, they may begin to look for ways to achieve it.</strong></p>\n<p><strong>Positive beliefs</strong> can function like self-fulfilling prophecies.<br><strong>Negative beliefs</strong> can also exert a powerful and damaging influence.<br>Hill therefore argues that cultivating belief should become a habit.</p>\n<p>Hill's proposed way of maintaining faith is <strong>repeated autosuggestion.</strong><br>He believes that positive messages repeatedly presented to the mind influence the subconscious,<br>which in turn shapes much of our behavior.</p>\n<p>Hill recommends <strong>repeating a specific financial goal aloud every morning and evening.</strong><br>His aim is to direct the subconscious mind.<br>In his view, the messages we repeatedly hear help shape our thinking.</p>\n<p>Hill argues that wealth depends not simply on general knowledge, but on <strong>specialized knowledge put into practice.</strong><br>In his view, the information taught in schools is not enough on its own to generate wealth.<br>What matters is not merely possessing knowledge, but <strong>knowing where and how to use it.</strong></p>\n<p><strong>Successful people invest in knowledge.</strong><br>When necessary, they consult experts, seek advice and assemble the right team.<br>They need not learn everything themselves, but they know <strong>how to access the knowledge they need.</strong></p>\n<p><strong>Wealth begins with ideas</strong> in Hill's framework,<br>and ideas arise from <strong>imagination.</strong><br>He sees creative thinking as a workshop for prosperity.<br>While some people focus on problems, others see opportunities.<br>This is the product of imagination.</p>\n<p><strong>Imagination is not reserved for artists; it is also one of the most valuable resources in business.</strong></p>\n<p><strong>Imagining a goal is not enough;</strong> achieving it requires a logical and workable plan.<br>Hill suggests that many unsuccessful people either fail to make plans<br>or discard their plans at the first setback.</p>\n<p><strong>Plans can change, but planning can become a way of life.</strong><br>Hill argues that success requires disciplined, strategic plans carried out step by step.</p>\n<p>Hill characterizes successful people as <strong>quick to make decisions and slow to change their minds.</strong><br>He describes unsuccessful people as doing the opposite.<br>He regards <strong>indecision as one of the greatest obstacles to success.</strong></p>\n<p><strong>Someone seeking prosperity must be able to evaluate opportunities promptly.</strong><br>People who constantly need the approval of others may struggle to chart their own course.</p>\n<p>It is easy to have a desire; <strong>maintaining it is difficult.</strong><br>Hill describes wealth as a reward for persistence.<br>Persistence, for him, is not merely resistance: it is <strong>the consistent conversion of energy and belief into action.</strong></p>\n<p>Giving up at the first setback may indicate a superficial commitment.<br><strong>Deeply held aspirations</strong> can encourage people to rise again after a fall.</p>\n<p><strong>The road to wealth need not be traveled alone.</strong><br>Hill argues that mastermind groups, formed by people who share a similar vision,<br>can accelerate personal achievement.</p>\n<p>Such a group offers not only an exchange of knowledge,<br>but also <strong>mental support, idea generation and shared accountability.</strong><br>Collective intelligence can extend beyond the knowledge of any one individual.</p>\n<p>Hill proposes that <strong>sexual energy can be redirected toward creative and productive activities</strong> rather than physical satisfaction alone.<br>He regards it as a powerful source of motivation and passion,<br>which, in his view, can be wasted if it is not directed effectively.</p>\n<p>In Hill's theory, successful people direct this energy into their work, ideas and goals.<br>He describes this transformation as a hidden source of creativity and leadership.</p>\n<p><strong>The subconscious mind</strong> is described by Hill as the part of the mind that stores and influences decisions.<br>He believes that ideas planted there can become expressed in behavior.<br>Autosuggestions, beliefs, dreams and fears take root there and shape personality.</p>\n<p>Hill advocates feeding the mind with positive messages.<br>He claims that the subconscious does not distinguish between positive and negative suggestions<br>and that repeated messages can influence outcomes. These are the author's theories, rather than established guarantees.</p>\n<p>Hill compares <strong>the human brain to a broadcasting and receiving station.</strong><br>He speculates that thoughts can connect to a universal mental network,<br>through which people receive intuition, inspiration and ideas.<br>In his view, this requires mental quiet and concentration.</p>\n<p>He also proposes that wealth has a mental frequency as well as a physical dimension,<br>and that raising one's mental vibration aligns a person with abundance.<br>This is Hill's speculative metaphor, not a scientifically established mechanism for obtaining wealth.</p>\n<p>Toward the end of the book, Hill argues that practicing all these principles can bring a person's <strong>sixth sense</strong> into play.<br>He describes it as intuition, insight or sudden awareness.</p>\n<p>The sixth sense, according to Hill, emerges through the accumulated practice of planning, faith, persistence and the other principles.<br>It operates like an inner voice that may help a person sense the right direction.<br>Hill regards this ability as a gateway to intelligence beyond ordinary reasoning.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Desire (Burning Desire)"
+      ],
+      [
+        6,
+        "Faith"
+      ],
+      [
+        8,
+        "Autosuggestion"
+      ],
+      [
+        10,
+        "Specialized Knowledge"
+      ],
+      [
+        12,
+        "Imagination"
+      ],
+      [
+        14,
+        "Organized Planning"
+      ],
+      [
+        16,
+        "Decision"
+      ],
+      [
+        18,
+        "Persistence"
+      ],
+      [
+        20,
+        "The Mastermind"
+      ],
+      [
+        22,
+        "Transmutation of Sexual Energy"
+      ],
+      [
+        24,
+        "The Subconscious Mind"
+      ],
+      [
+        26,
+        "The Brain and Universal Intelligence"
+      ],
+      [
+        28,
+        "The Sixth Sense"
+      ]
+    ],
+    "ideas": [
+      [
+        "Clear goals",
+        "Turn your desire into a measurable goal and a workable plan."
+      ],
+      [
+        "Expertise",
+        "Put knowledge into practice and seek support when necessary."
+      ],
+      [
+        "Persistence",
+        "Review your plans and make consistent progress."
+      ],
+      [
+        "Collaboration",
+        "Share knowledge and experience around a common purpose."
+      ]
+    ],
+    "lessons": [
+      "Write down your goals and create a realistic plan.",
+      "Evaluate your approach when you experience setbacks.",
+      "Invest in expertise and collaboration."
+    ]
+  },
+  "iktidar": {
+    "title": "The 48 Laws of Power",
+    "genre": "Strategy",
+    "intro": "A summary of Greene's controversial laws concerning power dynamics, strategy and human behavior.",
+    "body": "<p><strong>What is power?</strong> Why do some people retain control in almost every setting while others continually submit? Is the difference between the powerful and the powerless simply luck, or is there an invisible but functioning <strong>set of rules?</strong> Robert Greene pursues these questions in <strong><em>The 48 Laws of Power.</em></strong> The book is organized around 48 principles drawn from history, politics, royal courts, the streets and accounts of betrayal. These laws describe what Greene believes contributes to the acquisition of power and what can bring about a person's downfall.</p>\n<p>The book discusses not only acquiring power, but also retaining and strengthening it and exercising it without revealing one's motives. Greene portrays power as a game in which those who act discreetly may have an advantage over those who openly seek it. His approach is deliberately controversial and should be read critically.</p>\n<p>Greene argues that eclipsing a leader, employer or authority figure can threaten their ego. Even being right, in his view, may provoke jealousy if it makes them feel overshadowed. His first law describes the strategic importance of making a superior feel secure in their position, rather than publicly challenging their status before the time is right.</p>\n<p>The second law questions whether friendship always guarantees reliability. Greene suggests that excessive trust in friends can lead to blind spots, while a former rival may be particularly motivated to demonstrate loyalty. He contrasts the complacency that can accompany familiarity with the alertness that competition encourages.</p>\n<p>Greene observes that hidden intentions can create uncertainty. In his account, a person who conceals their real objectives may be misunderstood by others, who then develop plans based on incomplete assumptions. He uses the image of power moving through fog to illustrate his emphasis on secrecy and strategic ambiguity.</p>\n<p><strong>Words are cheap,</strong> in Greene's formulation. He argues that people often trust actions more than declarations. Effective actions taken quietly can have a greater impact than lengthy speeches. The principle emphasizes acting rather than merely talking.</p>\n<p>Greene presents power as something built through <strong>long-term strategy</strong> rather than chance. He emphasizes anticipating the consequences of several successive decisions and understanding when to advance, stop or withdraw. Unplanned power, in his metaphor, resembles a short-lived storm; planning can help people avoid foreseeable setbacks.</p>\n<p>Greene's discussion of ruthlessness presents forgiveness as a potential vulnerability in the face of a continuing threat. He warns that unresolved conflicts can return and that known weaknesses may be exploited again. This is a harsh, contested perspective on competition, not a reason to abandon compassion or harm others.</p>\n<p>Someone who blends into the crowd may go unnoticed, while a distinctive person attracts attention. Greene discusses clothing, personal style, ideas and even silence as ways people distinguish themselves. In his analysis, <strong>visibility and reputation</strong> are important components of power.</p>\n<p>Another law explores how reliance on someone's knowledge, skills, support or influence can strengthen that person's position. Greene advocates maintaining dependence rather than allowing others complete independence. This is one of the book's manipulative ideas, and it raises important ethical questions about autonomy and healthy relationships.</p>\n<p>Greene also presents the uncompromising argument that a defeated opponent may remain a threat if they later recover their influence. He regards partial victories as a potential source of retaliation. The principle illustrates the book's severe approach to rivalry and should not be interpreted as endorsing violence or the destruction of other people.</p>\n<p>The book describes mystery and inaccessibility as potential sources of fascination. Greene argues that distance and restraint can make an influential figure seem less ordinary, whereas constant availability can reduce that impression. He treats controlled visibility as part of his theory of charisma.</p>\n<p>Greene discusses the way powerful figures sometimes delegate questionable activities so that they avoid personal blame while retaining credit for success. This law illustrates the difference between reputation and accountability, and the ethical problems that arise when people shift responsibility onto others.</p>\n<p>Greene suggests that people admire what appears effortless. Displaying every detail of an achievement, he argues, may provoke jealousy, while making a difficult accomplishment look easy can enhance someone's image. In his view, intelligence and skill may be more impressive when their presence is apparent without being constantly announced.</p>\n<p>The book argues that people may lose interest in a fixed, predictable persona, while someone who continues to change can retain attention. Greene describes reinventing one's character, position and public image over time. He sees the <strong>ability to transform oneself</strong> as an important source of influence.</p>\n<p>Another controversial principle examines how presenting apparently different choices can conceal the fact that the outcomes favor the same person. Greene treats this as a form of control through the illusion of freedom. Recognizing such manipulation can help readers understand why genuinely informed and independent choices matter.</p>\n<p>Power, in Greene's account, is not always maintained by advancing; sometimes it depends on knowing when to retreat. He describes stepping away from conflict and waiting for circumstances to change. <strong>Withdrawal need not be weakness; it can be a strategic decision.</strong></p>\n<p>Concealing intentions while appearing clear, composed and confident represents, in Greene's view, a delicate balance at the heart of power. He discusses the effect of maintaining an air of mystery without appearing directionless. The book portrays uncertainty and admiration as intertwined aspects of how influence is perceived.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "Never outshine the master (Law 1)"
+      ],
+      [
+        3,
+        "Friends and former enemies (Law 2)"
+      ],
+      [
+        4,
+        "Concealing intentions (Law 3)"
+      ],
+      [
+        5,
+        "Influence through actions rather than words (Law 9)"
+      ],
+      [
+        6,
+        "Planning all the way to the end (Law 29)"
+      ],
+      [
+        7,
+        "Greene's argument for ruthlessness (Law 15)"
+      ],
+      [
+        8,
+        "Standing out from the crowd (Law 6)"
+      ],
+      [
+        9,
+        "Power through dependence (Law 11)"
+      ],
+      [
+        10,
+        "The dangers of unresolved rivalry (Law 15)"
+      ],
+      [
+        11,
+        "Cultivating an air of mystery (Law 17)"
+      ],
+      [
+        12,
+        "Delegation and accountability (Law 7)"
+      ],
+      [
+        13,
+        "Making achievements appear effortless (Law 30)"
+      ],
+      [
+        14,
+        "Recreating yourself (Law 25)"
+      ],
+      [
+        15,
+        "The illusion of choice (Law 31)"
+      ],
+      [
+        16,
+        "Knowing when to withdraw (Law 22)"
+      ],
+      [
+        17,
+        "Discretion and reputation (Synthesis of Laws 3, 4 and 6)"
+      ]
+    ],
+    "ideas": [
+      [
+        "Power dynamics",
+        "The book examines authority, reputation and competition."
+      ],
+      [
+        "Planning",
+        "Consider the long-term consequences of decisions."
+      ],
+      [
+        "Critical reading",
+        "Recognizing the book's manipulative approaches does not mean you have to practice them."
+      ],
+      [
+        "Withdrawal",
+        "Creating distance without escalating a conflict is also an option."
+      ]
+    ],
+    "lessons": [
+      "Evaluate power dynamics critically.",
+      "Consider the long-term consequences of your decisions.",
+      "Respect other people's boundaries and autonomy."
+    ]
   }
 };
