@@ -4134,5 +4134,309 @@ window.IYABookEnglish = {
       "Evaluate a company from the perspective of an owner.",
       "Remember that investing involves risk and returns are not guaranteed."
     ]
+  },
+  "nutuk": {
+    "title": "The Great Speech (Nutuk)",
+    "genre": "History of the Republic of Türkiye",
+    "intro": "A historical work recounting the organization of the Turkish National Struggle, the founding of the Republic and the legacy of independence entrusted to future generations.",
+    "body": "<p>At the beginning of the twentieth century, the Ottoman Empire was approaching its collapse, territories were occupied and the population faced immense uncertainty.<br>In <em>Nutuk</em>, Mustafa Kemal Atatürk recounts this difficult period and the subsequent <strong>struggle for national independence.</strong></p>\n<p><em>Nutuk</em> is more than a historical account; it is also a retrospective assessment of political decisions, an explanation of a national movement and a legacy addressed to future generations.</p>\n<p>Atatürk begins the speech by describing the situation in 1919.</p>\n<p>Following the Armistice of Mudros, the Ottoman armed forces were being demobilized and various parts of the country were occupied.<br>The government in Istanbul faced severe constraints, and the future of the population appeared increasingly dependent on the decisions of foreign powers.</p>\n<p>Atatürk describes this moment as a period in which the foundations of the Ottoman state had collapsed and the independence of the Turkish nation was threatened.</p>\n<p>Amid these circumstances, Atatürk began to act, placing his confidence in the determination of the people.</p>\n<p>His arrival in Samsun on 19 May 1919 became a defining milestone in the beginning of the Turkish National Struggle, beyond the immediate purpose of his military assignment.</p>\n<p>He proceeded to organize resistance and mobilize support for independence.<br>The Amasya Circular and the Erzurum and Sivas congresses were crucial milestones in this process.</p>\n<p>The essential principle articulated in the Amasya Circular was that <strong>national independence would be secured by the determination and decision of the nation itself.</strong></p>\n<p>In <em>Nutuk</em>, Atatürk discusses not only foreign opposition but also internal disagreements, uncertainty and actions he regarded as betrayals.</p>\n<p>Some political figures advocated accepting a foreign mandate, others remained committed to the sultan’s authority, and others accepted the existing conditions of occupation.<br>Atatürk sharply criticizes these positions.</p>\n<p>From his perspective, entrusting the nation’s future to foreign powers was incompatible with the pursuit of genuine independence.</p>\n<p>The speech recounts in detail how the War of Independence was organized.</p>\n<p>The emergence of the National Forces (Kuvâ-yi Milliye), the opening of the Grand National Assembly in Ankara and the assertion of the people’s political will became defining moments in the country's future.</p>\n<p>Atatürk repeatedly emphasizes the assembly’s importance and the principle that <strong>sovereignty belongs to the nation without condition or reservation.</strong></p>\n<p>The years of warfare occupy some of the most significant passages of the speech.</p>\n<p>The struggles on the eastern, southern and western fronts, the Battle of Sakarya and the Great Offensive are recounted as decisive stages of the independence movement.</p>\n<p>Atatürk presents the conflict as more than a military undertaking.<br>Its purpose, in his account, was to safeguard national independence, dignity and political existence.</p>\n<p><em>Nutuk</em> is also a critical retrospective assessment of the political conflicts of the period.</p>\n<p>Atatürk describes individuals and factions whose actions he regarded as harmful to the National Struggle, including disagreements over authority, strategy and the direction of the new state.<br>These passages reflect his historical and political perspective.</p>\n<p><strong>Recording and interpreting history carries considerable responsibility.</strong><br>The speech itself is an important primary source for understanding Atatürk’s account of these events.</p>\n<p>Following the military victory, one of the decisive political developments was <strong>the proclamation of the Republic on 29 October 1923.</strong></p>\n<p>In <em>Nutuk</em>, Atatürk recounts the founding of the Republic and the political principles he considered essential to the new state.</p>\n<p>His central emphasis is that the Turkish nation secured its independence through its own determination, struggle and sacrifices.</p>\n<p>One of the most enduring parts of <em>Nutuk</em> is its appeal to future generations.</p>\n<p>In the <em>Address to the Youth</em>, Atatürk declares that the first duty of Turkish youth is to preserve and defend Turkish independence and the Turkish Republic forever.</p>\n<p>The address entrusts future generations with the responsibility of safeguarding the Republic and its independence.</p>\n<p>Alongside its account of political and military events, the speech invites reflection on leadership, vision and responsibility.</p>\n<p>Remain determined when facing difficulties.</p>\n<p>Recognize the importance of the people’s confidence and participation.</p>\n<p>Be willing to confront difficult truths.</p>\n<p>Establish institutions and principles that can endure beyond the present generation.</p>\n<p>These themes recur throughout Atatürk’s account of the National Struggle and the establishment of the Republic.</p>\n<p>Reading <em>Nutuk</em> today can help illuminate the historical origins of contemporary institutions and debates.<br>Its account is most informative when read alongside other historical sources.</p>\n<p>Atatürk’s legacy in the speech emphasizes independence, national sovereignty and the responsibility of preserving the Republic.</p>\n<p>Delivered in 1927, <em>Nutuk</em> remains a significant historical and political document, as well as an expression of Atatürk’s understanding of leadership and national responsibility.</p>\n<p>It explains, from Atatürk’s perspective, how national independence was secured and why its preservation matters to future generations.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "The Situation in 1919"
+      ],
+      [
+        5,
+        "The Beginning of the National Struggle"
+      ],
+      [
+        9,
+        "Internal Political Disagreements"
+      ],
+      [
+        12,
+        "National Sovereignty and the Grand National Assembly"
+      ],
+      [
+        15,
+        "The Struggle and Victory"
+      ],
+      [
+        18,
+        "A Historical Retrospective"
+      ],
+      [
+        21,
+        "The Proclamation of the Republic"
+      ],
+      [
+        24,
+        "Address to the Youth"
+      ],
+      [
+        27,
+        "Leadership and Responsibility"
+      ],
+      [
+        33,
+        "Legacy and Conclusion"
+      ]
+    ],
+    "ideas": [
+      [
+        "1919",
+        "The speech describes the occupied country and the pursuit of independence."
+      ],
+      [
+        "National Struggle",
+        "Congresses and the organization of resistance through national determination are central themes."
+      ],
+      [
+        "National sovereignty",
+        "The opening of the assembly and the people’s role in determining their future are emphasized."
+      ],
+      [
+        "The Republic",
+        "The achievement of independence and the founding of the Republic are discussed."
+      ],
+      [
+        "Future generations",
+        "The responsibility of preserving independence and the Republic is entrusted to young people."
+      ]
+    ],
+    "lessons": [
+      "Remain determined in the face of difficulties.",
+      "Appreciate independence and national sovereignty.",
+      "Learn from historical experience.",
+      "Recognize your responsibilities toward future generations."
+    ]
+  },
+  "tongue-fu": {
+    "title": "Tongue Fu!: How to Deflect, Disarm, and Defuse Any Verbal Conflict",
+    "genre": "Human relationships",
+    "intro": "A guide to managing difficult conversations, regulating anger and preserving relationships through constructive communication.",
+    "body": "<p>One of the greatest challenges in relationships is miscommunication.<br>Misunderstandings, harsh remarks, angry outbursts and impulsive reactions can damage relationships even when we could express ourselves without causing unnecessary hurt.</p>\n<p>In <em>Tongue Fu!</em>, Sam Horn focuses on precisely this challenge.<br>The title plays on the name of the martial art kung fu, suggesting a way to develop verbal skills for navigating difficult interactions.</p>\n<p>The goal is not to avoid every disagreement, but to handle disagreements constructively.<br>Rather than attacking people with words, we can use language to seek solutions.</p>\n<p>Horn’s approach emphasizes a central idea:<br><strong>Well-chosen words can build bridges instead of escalating conflict.</strong></p>\n<p>Effective communication does not require agreeing with everyone.<br>It requires treating people respectfully and expressing yourself clearly without attempting to silence them.</p>\n<p>One recurring subject is <strong>anger management.</strong><br>When emotions are intense, people may respond impulsively and say things they later regret.<br>Recognizing this moment creates an opportunity to choose a different response.</p>\n<p>A useful practice is to pause, take a comfortable breath and consider your words before responding.</p>\n<p>Words cannot always be taken back, and harmful remarks can leave lasting effects on relationships.</p>\n<p>Responding to criticism is another important subject in the book.</p>\n<p>We often become defensive when criticized.<br>Immediate defensiveness can sometimes intensify an already difficult exchange.</p>\n<p>Horn recommends asking clarifying questions instead, such as:<br><strong>Could you explain a little more about what you mean?</strong></p>\n<p>A question like this may clarify the issue and reduce unnecessary tension.<br>Seeking understanding before responding can help shift a conversation toward cooperation.</p>\n<p>The book also emphasizes avoiding belittling and demeaning language.</p>\n<p>Humiliating someone rarely helps establish mutual understanding.<br>Whether at work, at home or among friends, people deserve to be treated with dignity.</p>\n<p>An important principle is to express disagreement without attacking another person’s worth.</p>\n<p>Another central theme is <strong>empathy.</strong></p>\n<p>Understanding another person’s perspective helps us communicate more effectively.<br>Speaking without listening can contribute to misunderstandings.</p>\n<p>Horn encourages readers to see communication as a cooperative process rather than a fight to be won.<br>Listening attentively may encourage others to listen in return.</p>\n<p>The book offers several practical communication techniques:</p>\n<p><strong>Consider using and instead of but when appropriate.</strong><br>For example, rather than dismissing an idea before presenting your own, acknowledge its merits and then add your perspective.<br>This can make the transition feel less adversarial.</p>\n<p><strong>Express requests in constructive terms.</strong><br>Instead of emphasizing what someone should avoid, clearly describe the action you would prefer, such as arriving on time.</p>\n<p><strong>Use people’s names naturally and respectfully.</strong><br>When appropriate, this can help make an exchange feel more personal.</p>\n<p>Horn also discusses the role of <strong>humor</strong> in communication.</p>\n<p>Gentle, well-timed humor can sometimes reduce tension.<br>It should not come at the expense of another person’s dignity or minimize a serious concern.<br>The aim is shared relief, not ridicule.</p>\n<p>One of the book’s valuable themes is prioritizing the relationship over winning an argument.</p>\n<p>Winning a disagreement can come at the cost of trust.<br>A more constructive goal is to communicate your needs clearly while respecting the other person and maintaining appropriate boundaries.</p>\n<p>Horn’s communication principles can be applied in both professional and personal life.</p>\n<p>A manager can use respectful communication to support cooperation.<br>A parent can use it to build trust with a child.<br>Partners can use it to express needs and address disagreements more effectively.</p>\n<p>Across these situations, the same principle applies:<br><strong>Words can become tools for connection rather than conflict.</strong></p>\n<p>The book ultimately encourages a more thoughtful approach to communication.</p>\n<p>By replacing impulsive anger with patience, premature judgment with curiosity, and contempt with respect, we can express ourselves more effectively while recognizing the dignity of others.</p>\n<p>Language can then become a constructive force that supports understanding, cooperation and healthier relationships.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "The Power of Communication"
+      ],
+      [
+        5,
+        "Managing Anger"
+      ],
+      [
+        8,
+        "Responding to Criticism"
+      ],
+      [
+        12,
+        "Respectful Communication"
+      ],
+      [
+        15,
+        "Empathy"
+      ],
+      [
+        18,
+        "Everyday Communication Techniques"
+      ],
+      [
+        22,
+        "The Role of Humor"
+      ],
+      [
+        24,
+        "Preserving Relationships"
+      ],
+      [
+        29,
+        "Conclusion"
+      ]
+    ],
+    "ideas": [
+      [
+        "Anger management",
+        "Reflecting before responding may reduce hurtful remarks."
+      ],
+      [
+        "Criticism",
+        "Ask clarifying questions rather than immediately becoming defensive."
+      ],
+      [
+        "Empathy",
+        "Try to understand the other person’s perspective."
+      ],
+      [
+        "Word choice",
+        "Constructive wording and appropriate humor may reduce tension."
+      ],
+      [
+        "Relationships",
+        "Prioritize mutual understanding over winning arguments."
+      ]
+    ],
+    "lessons": [
+      "Avoid responding impulsively when angry.",
+      "Ask for clarification when receiving criticism.",
+      "Avoid demeaning language.",
+      "Value listening and empathy."
+    ]
+  },
+  "tembellik-hakki": {
+    "title": "The Right to Be Lazy",
+    "genre": "Social criticism",
+    "intro": "A critique of the glorification of work, the exploitation of labor and the right of people to exercise greater control over their own time.",
+    "body": "<p>For centuries, societies have celebrated work as a virtue and sometimes stigmatized idleness as a failing. Paul Lafargue challenges this assumption in a deliberately provocative way, defending the right to leisure and criticizing exploitative forms of labor.</p>\n<p><em>The Right to Be Lazy</em> is not merely a criticism of working conditions. It is a radical argument about how human life should be organized.<br>From Lafargue’s socialist perspective, the elevation of work into a moral duty helps sustain an economic order that restricts workers’ freedom.</p>\n<p>Lafargue criticizes a society that measures people’s worth through the amount of labor they perform.<br>In the context of industrial capitalism, he argues that the glorification of work can reduce people to instruments of production while neglecting rest, intellectual development and personal life.</p>\n<p>In his analysis, the ideology of work helps justify unequal economic relationships.<br>He questions a system in which workers may remain impoverished despite long hours while owners benefit from their labor.</p>\n<p>The word laziness is often associated with aimlessness or inactivity.<br>Lafargue uses it provocatively to defend leisure, pleasure and the freedom to spend time on pursuits other than compulsory labor.</p>\n<p>From this perspective, leisure need not mean an absence of purpose. It can create room for creativity, relationships, reflection and enjoyment.<br>A life entirely consumed by work leaves little time for these other dimensions of human existence.</p>\n<p><strong>Rest can provide space for recovery and reflection.</strong><br>In a society increasingly organized around mechanical efficiency, Lafargue’s argument invites people to reconsider how their time is used.</p>\n<p>The work was written during the nineteenth century, amid the expansion of industrial capitalism.<br>Many workers faced extremely long working days, low wages and limited opportunities for rest. Lafargue regarded these conditions as a profound restriction on human freedom.</p>\n<p>He criticizes working arrangements that treat people as extensions of machinery, leaving limited opportunities for creativity, education or enjoyment.<br>His defense of leisure is therefore also a demand for more humane living conditions.</p>\n<p>Lafargue questions the pursuit of continually increasing production and consumption.<br>Does greater economic output necessarily produce a better life for workers, or can it perpetuate demands for still more labor?</p>\n<p>He examines a cycle in which production and consumption reinforce each other.<br>His argument suggests that reducing unnecessary demands and improving workers’ control over their time can expand opportunities for a more fulfilling life.</p>\n<p><em>The Right to Be Lazy</em> can also be read today as an invitation to reflect on exhaustion, excessive working hours and the pressure to pursue productivity continually.</p>\n<p><strong>Human beings have needs, interests and capacities that extend beyond their economic output.</strong></p>\n<p>For Lafargue, the right to leisure is not merely an individual escape from work. It is also a collective political demand concerning working hours, economic arrangements and the distribution of the benefits of production.</p>\n<p>Although written in the nineteenth century, the work offers a framework for reflecting on contemporary concerns.<br>Digital notifications, constant availability and expectations of uninterrupted productivity can extend demands on our time and attention beyond traditional working hours.</p>\n<p>One contemporary interpretation of Lafargue’s argument is that deliberately protecting time for rest and reflection can help us reconsider our relationship with work and technology.</p>\n<p>Lafargue’s legacy lies in his challenge to the idea that a person’s value should be determined solely by labor.<br>His radical critique invites continued debate about leisure, economic justice and human well-being.</p>\n<p><strong>The question is not simply how to work more, but how to organize work and life in ways that enable people to live well.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "The Work Ethic: A Critical Examination"
+      ],
+      [
+        4,
+        "Leisure as a Meaningful Part of Life"
+      ],
+      [
+        7,
+        "Industrial Society and the Commodification of Labor"
+      ],
+      [
+        9,
+        "Production and Consumption"
+      ],
+      [
+        11,
+        "The Right to Leisure as a Collective Demand"
+      ],
+      [
+        14,
+        "What Does It Mean Today?"
+      ],
+      [
+        16,
+        "Lafargue’s Legacy"
+      ]
+    ],
+    "ideas": [
+      [
+        "Work ethic",
+        "Lafargue criticizes measuring human worth solely through production."
+      ],
+      [
+        "The right to rest",
+        "He defends leisure as necessary for reflection, art and life beyond work."
+      ],
+      [
+        "Industrial society",
+        "He questions reducing human beings to instruments of production."
+      ],
+      [
+        "Production and consumption",
+        "He argues that the cycle of labor and consumption can distance people from other aspects of life."
+      ],
+      [
+        "Contemporary relevance",
+        "The summary connects his criticism to digital-age pressures on time and attention."
+      ]
+    ],
+    "lessons": [
+      "Do not measure human worth solely by productivity.",
+      "Make time for rest and reflection.",
+      "Examine your consumption habits.",
+      "Consider the balance between work and the rest of life."
+    ]
+  },
+  "80-20-kurali": {
+    "title": "The 80/20 Principle",
+    "genre": "Productivity",
+    "intro": "A guide to managing time, resources and priorities more effectively by identifying the small number of efforts that produce disproportionately large results.",
+    "body": "<p>Life often appears complicated.<br>Yet a useful pattern can sometimes be found in success, productivity and resource management:<br><strong>A large share of outcomes may arise from a relatively small share of causes.</strong></p>\n<p>In <em>The 80/20 Principle</em>, Richard Koch explores this idea, commonly associated with the Pareto principle.</p>\n<p>The familiar 80/20 formulation suggests that roughly 80 percent of results may come from 20 percent of inputs. These figures are illustrative, not a universal mathematical law.</p>\n<p>Koch proposes applying this way of thinking beyond economics, wherever outcomes are distributed unevenly.</p>\n<p>A large proportion of revenue may come from a relatively small group of customers.</p>\n<p>A few relationships or activities may contribute disproportionately to a person’s sense of fulfillment.</p>\n<p>A small number of recurring causes may account for a large share of operational problems.</p>\n<p>Identifying such patterns can help people manage resources and priorities more deliberately.</p>\n<p>One central message of the book is:<br><strong>Not every activity has the same impact.</strong></p>\n<p>People often spread time and energy across numerous commitments.<br>Some tasks, relationships and decisions may contribute much more to their objectives than others.</p>\n<p>The aim is to identify the most influential factors rather than assuming the ratio must be exactly 80/20.</p>\n<p>Koch’s approach can be applied through several practical steps:</p>\n<p><strong>Identify the activities that create the greatest useful impact.</strong><br>Which tasks contribute most to your objectives?<br>Which activities and relationships support your well-being?</p>\n<p><strong>Reduce unnecessary low-impact work.</strong><br>Where appropriate, simplify or spend less time on activities that consume substantial resources without providing comparable benefits.</p>\n<p><strong>Allocate resources deliberately.</strong><br>Direct time, effort and money toward priorities supported by evidence and consistent with your responsibilities.</p>\n<p>The book presents a range of examples from business.</p>\n<p>In some companies, a small share of products accounts for a large share of profit.<br>Identifying these patterns can help managers assess where additional resources may be most useful.</p>\n<p>Sales may also be concentrated among a relatively small customer group.<br>Understanding this distribution can support business decisions while preserving fair treatment and service standards for other customers.</p>\n<p>The 80/20 principle can also serve as a framework for reflecting on personal life.</p>\n<p>Some relationships may contribute especially strongly to emotional support and fulfillment.<br>Recognizing this can help you allocate time thoughtfully without reducing people to measures of utility.</p>\n<p>Similarly, foundational health habits such as adequate sleep, balanced nutrition and regular physical activity are important to well-being.<br>Health outcomes depend on many factors and cannot reliably be divided into a fixed 80/20 ratio.</p>\n<p>Koch treats the principle as a broader way of approaching decisions.</p>\n<p>Meaningful results can sometimes be achieved by simplifying activities and directing attention to the most important priorities.</p>\n<p><strong>Effective effort matters as much as the amount of effort.</strong><br>Working longer is not always the most useful response when the main difficulty is choosing the right approach.</p>\n<p>The book also emphasizes what Koch calls 80/20 thinking.</p>\n<p>This approach encourages a recurring question:<br><strong>Which relatively small set of factors contributes most to the outcome I care about?</strong></p>\n<p>When preparing for an examination, prioritize important or difficult topics while ensuring that you cover the material required.</p>\n<p>At work, consider concentrating on a few high-impact projects rather than scattering attention across too many simultaneous commitments.</p>\n<p>In everyday life, make time for meaningful relationships rather than treating the number of social interactions as a measure of fulfillment.</p>\n<p>This perspective may simplify decisions and improve the use of limited resources.</p>\n<p>Koch’s principle should not be confused with avoiding responsibility or assuming that effort is unnecessary.</p>\n<p>The aim is to improve the relationship between effort and results by focusing on what genuinely matters.</p>\n<p><strong>Thoughtful priorities can make effort more effective.</strong></p>\n<p>The book also considers possible applications of the principle to financial and professional success.</p>\n<p>Strategic choices, research and resource allocation can influence outcomes.<br>However, wealth and success also depend on circumstances, opportunities, risk and other factors, and cannot be guaranteed by applying a simple ratio.</p>\n<p>Koch encourages readers to apply this perspective to personal fulfillment as well as external achievements.</p>\n<p>Notice the everyday experiences that bring you genuine satisfaction.</p>\n<p>Reduce unnecessary commitments where doing so is practical and responsible.</p>\n<p>Seek simplicity without sacrificing depth or meaningful engagement.</p>\n<p>Small, well-chosen activities may contribute substantially to a sense of calm and satisfaction.</p>\n<p>Ultimately, <em>The 80/20 Principle</em> offers a framework for noticing unequal distributions of impact.</p>\n<p>Improving your life need not always require dramatic changes.<br>Identifying a few important priorities and acting on them consistently may produce meaningful benefits.</p>\n<p>Reducing unnecessary demands can free time and energy, provided that essential responsibilities and the needs of others remain in view.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Applications of the Pareto Principle"
+      ],
+      [
+        8,
+        "Priorities"
+      ],
+      [
+        11,
+        "Practical Steps"
+      ],
+      [
+        15,
+        "Business Applications"
+      ],
+      [
+        18,
+        "Personal Life"
+      ],
+      [
+        21,
+        "A Philosophy of Effective Effort"
+      ],
+      [
+        24,
+        "80/20 Thinking"
+      ],
+      [
+        30,
+        "Directing Effort Wisely"
+      ],
+      [
+        33,
+        "Success and Wealth"
+      ],
+      [
+        35,
+        "Happiness and Fulfillment"
+      ],
+      [
+        40,
+        "Conclusion"
+      ]
+    ],
+    "ideas": [
+      [
+        "Pareto principle",
+        "A large share of outcomes may arise from a small share of causes."
+      ],
+      [
+        "Priorities",
+        "Identify activities that create the greatest value."
+      ],
+      [
+        "Business",
+        "Direct resources toward high-impact products and projects using evidence."
+      ],
+      [
+        "Personal life",
+        "Notice habits and relationships that support your well-being."
+      ]
+    ],
+    "lessons": [
+      "Measure effectiveness; do not treat the 80/20 ratio as an exact law.",
+      "Reduce unnecessary tasks.",
+      "Make time for important priorities.",
+      "Distinguish being busy from being effective."
+    ]
   }
 };
