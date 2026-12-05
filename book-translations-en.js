@@ -3325,5 +3325,261 @@ window.IYABookEnglish = {
       "Remain open to differences in belief and thought.",
       "Reflect on the relationship between responsibility and compassion."
     ]
+  },
+  "beden-dili": {
+    "title": "What Every BODY Is Saying",
+    "genre": "Nonverbal communication",
+    "intro": "A guide to gestures, facial expressions, posture and nonverbal communication. Body movements alone cannot reliably establish deception or a person’s intentions.",
+    "body": "<p>People sometimes conceal information through words.<br><strong>Body language can offer additional clues, but it does not invariably reveal the truth.</strong></p>\n<p>Former FBI agent <strong>Joe Navarro</strong>, writing with Marvin Karlins in <em>What Every BODY Is Saying</em>, shares insights drawn from years of observing human behavior.<br>He emphasizes the importance of gestures, facial expressions and movements alongside spoken communication.</p>\n<p>Understanding nonverbal communication can help us notice possible feelings and reactions, although it cannot give us direct access to another person’s thoughts or intentions.</p>\n<p>One central message of the book is:<br><strong>Pay attention not only to what people say, but also to what they do.</strong></p>\n<p>Someone may say they are fine while crossing their arms or turning their feet toward the door. These movements might suggest discomfort or a desire to leave, but they can have other explanations.<br>A manager who repeatedly checks the time while discussing employees’ ideas may similarly give an impression of distraction.</p>\n<p>Nonverbal behavior can reflect processes outside conscious awareness, but it is not an infallible indicator of them.</p>\n<p>Navarro recommends <strong>observing behavior as a whole</strong> as a first step.</p>\n<p>Look for patterns and changes rather than interpreting isolated gestures.<br>Crossed arms alone do not establish defensiveness. Combined with other signs, such as facial tension or altered posture, they may warrant a respectful question about the person’s comfort.</p>\n<p><strong>Interpret body language in context, like an entire picture rather than a single detail.</strong></p>\n<p>One of the book’s distinctive topics is <strong>the language of the feet.</strong></p>\n<p>Navarro argues that people may pay less conscious attention to their feet than to their faces, making foot movements an interesting area of observation.</p>\n<p>Feet turning toward a doorway may suggest readiness to move, while rhythmic movement might accompany excitement, impatience or restlessness.<br>Such behavior should not be assigned a single meaning without context.</p>\n<p><strong>Hands</strong> are another important part of nonverbal communication.</p>\n<p>Touching the neck, face or arms may sometimes be a self-soothing response to tension, or simply a habit.<br>Open palms can convey an impression of openness, while hands held behind the back may reflect comfort, formality or other circumstances.</p>\n<p><strong>Facial expressions</strong> also deserve careful attention.</p>\n<p>A smile involving muscles around the eyes may be associated with enjoyment, but eye wrinkles are not a reliable test of sincerity. People smile in different ways, and deliberate smiles can involve these muscles too.</p>\n<p>A brief raising of the eyebrows can serve as a greeting or recognition signal, depending on context.</p>\n<p>The book also discusses <strong>microexpressions.</strong></p>\n<p>Microexpressions are very brief facial movements that may occur in connection with emotions such as fear, anger or surprise.<br>They can be difficult to notice.</p>\n<p>Even when observed, these expressions do not reliably establish what someone is feeling, why they feel it or whether they are concealing something.</p>\n<p>One of Navarro’s central themes is recognizing possible <strong>signals of comfort and discomfort.</strong></p>\n<p>He describes people as moving between different states of ease and unease throughout daily interactions.</p>\n<p>When comfortable, people may adopt more relaxed or open postures.</p>\n<p>When uncomfortable, they may become tense, withdraw or adopt a more protective posture.</p>\n<p>Pay attention to changes in someone’s apparent comfort, but confirm your impressions through conversation rather than assuming you know their feelings.</p>\n<p>The book also explores applications of nonverbal observation in everyday life.</p>\n<p>In interviews, observations may help you notice when a candidate seems nervous or uncomfortable, but they should not be used to determine honesty or competence.</p>\n<p>In relationships, you can notice apparent differences between words and behavior and ask about them respectfully.</p>\n<p>When speaking publicly, audience movements and expressions may offer tentative feedback about engagement.</p>\n<p>Navarro cautions against treating body language as <strong>a magical tool.</strong></p>\n<p>No one can make perfectly accurate judgments based on a few movements.<br>Careful observation may nevertheless help us become more attentive communicators.</p>\n<p>The key is to remain open-minded and consider gestures alongside context, individual habits and cultural differences.</p>\n<p>The book ultimately invites readers to remember:</p>\n<p><strong>Nonverbal communication can enrich our understanding of an interaction, but neither words nor body movements are infallible evidence of hidden intentions.</strong></p>\n<p>Navarro’s professional experiences inform a framework that readers can apply thoughtfully in professional settings, relationships and everyday conversations.</p>\n<p>Becoming aware of your own body language and observing others respectfully can help you become both a more attentive observer and a better communicator.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        6,
+        "Observing the Whole Picture"
+      ],
+      [
+        9,
+        "The Language of the Feet"
+      ],
+      [
+        12,
+        "Hands"
+      ],
+      [
+        14,
+        "Facial Expressions"
+      ],
+      [
+        17,
+        "Microexpressions"
+      ],
+      [
+        20,
+        "Comfort and Discomfort"
+      ],
+      [
+        25,
+        "Body Language in Everyday Life"
+      ],
+      [
+        29,
+        "The Limits of Observation"
+      ]
+    ],
+    "ideas": [
+      [
+        "Holistic observation",
+        "Consider behavior in context and alongside a person’s usual patterns."
+      ],
+      [
+        "Feet and hands",
+        "The book examines the role of posture and gestures in communication."
+      ],
+      [
+        "Facial expressions",
+        "Expressions may offer clues about emotions but cannot establish certainty."
+      ],
+      [
+        "Comfort and discomfort",
+        "Notice another person’s apparent comfort and ask directly when appropriate."
+      ]
+    ],
+    "lessons": [
+      "Avoid judging people based on a single movement.",
+      "Combine nonverbal observation with open and respectful conversation.",
+      "Do not treat body language as definitive proof of deception."
+    ]
+  },
+  "martin-eden": {
+    "title": "Martin Eden",
+    "genre": "Social novel",
+    "intro": "A novel about a poor sailor’s passion for writing, class differences, love and the disillusionment that accompanies success.",
+    "body": "<p>Sometimes a life’s transformation begins with an inner fire.<br>A poor young man with little formal education carries an unrelenting desire to achieve something more.<br>Jack London’s <em>Martin Eden</em> tells such a story.</p>\n<p>The protagonist, Martin Eden, is a poor sailor.<br>A chance encounter leads him to fall in love with <strong>Ruth Morse,</strong> a young woman from a wealthy, educated family.<br>For Martin, this meeting awakens not only romantic feelings but also a desire to transform himself.</p>\n<p>Martin is fascinated by the culture, knowledge and refinement he encounters in Ruth’s world.<br>He comes to believe that educating himself will bring him closer to her.</p>\n<p>Here begins his remarkable journey: <strong>from a sailor with limited formal education to an aspiring writer determined to master his craft.</strong></p>\n<p>Martin begins writing.<br>But his chosen path is far from easy.</p>\n<p>The literary world repeatedly rejects him. Publishers turn down his manuscripts, and people around him dismiss his ambition.<br>Despite poverty, hunger and isolation, he continues to write.</p>\n<p>For Martin, writing becomes more than an occupation.<br>It is a struggle to express himself, prove his abilities and make his existence known to the world.</p>\n<p>Ruth initially admires his determination but gradually grows impatient.<br>Her family and social circle doubt his literary ambitions and expect him to pursue a more conventional occupation.</p>\n<p>Some of the novel’s most powerful moments depict Martin caught between his romantic attachment and his literary dreams.</p>\n<p>Eventually, Martin achieves public success.<br>His work is published, his reputation grows, and publishers that once rejected him begin seeking his manuscripts.</p>\n<p>Yet the irony is that <strong>when Martin finally obtains what he has wanted for so long, he experiences profound emptiness.</strong></p>\n<p>Fame and wealth do not bring the fulfillment he anticipated.<br>Even the possibility of renewed affection from Ruth loses its former significance.</p>\n<p>His inner journey cannot be completed by external achievements alone.<br>At its heart lies the unresolved search for identity and meaning.</p>\n<p>Through Martin Eden, Jack London explores several disturbing contradictions:</p>\n<p>Society can readily exclude people who do not conform to its expectations.</p>\n<p>Recognition may arrive only after someone has already succeeded, exposing the conditional nature of public approval.</p>\n<p>Above all, lasting fulfillment cannot be reduced to recognition from others.</p>\n<p>Martin’s tragedy resonates with the experiences of people who pursue ambitious dreams, achieve their objectives, and nevertheless discover that achievement alone does not provide happiness.</p>\n<p>The applause of the outside world cannot automatically resolve loneliness or a loss of meaning.</p>\n<p>In the closing pages, Martin’s deep isolation and despair culminate in a tragic ending.<br>The novel exposes the gulf between outward achievement and emotional well-being.</p>\n<p><em>Martin Eden</em> is not simply a romance or a success story.<br>It examines the individual’s struggle with society, ambition, class and the inner self.</p>\n<p><strong>Success is not merely about what you accomplish; it also matters how you care for yourself and what you preserve along the way.</strong></p>\n<p>Jack London drew on aspects of his own life in writing the novel.<br>He, too, experienced hardship and struggled to establish himself as a writer.<br>These autobiographical echoes lend the story emotional authenticity.</p>\n<p>Martin Eden remains a compelling character for readers today.</p>\n<p>His story explores persistence, hard work and ambition, while also warning against making success the sole measure of a meaningful life.<br>Well-being, relationships and a sense of purpose deserve attention along the journey.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "The Journey of Self-Education"
+      ],
+      [
+        4,
+        "The Struggle to Become a Writer"
+      ],
+      [
+        7,
+        "Love and Ambition"
+      ],
+      [
+        9,
+        "Success and Emptiness"
+      ],
+      [
+        13,
+        "The Novel’s Message"
+      ],
+      [
+        17,
+        "Martin’s Tragedy"
+      ],
+      [
+        22,
+        "Echoes of Jack London’s Life"
+      ]
+    ],
+    "ideas": [
+      [
+        "Transformation",
+        "Martin educates himself in pursuit of his dream of writing."
+      ],
+      [
+        "Class and love",
+        "His relationship with Ruth reveals tensions between different social worlds."
+      ],
+      [
+        "Success",
+        "Fame and wealth fail to provide the fulfillment Martin anticipated."
+      ],
+      [
+        "Meaning",
+        "The novel explores the difference between external approval and inner meaning."
+      ]
+    ],
+    "lessons": [
+      "Do not measure your worth solely through achievement.",
+      "Care for your health and relationships while pursuing your goals.",
+      "Develop meaningful activities that do not depend on social approval."
+    ]
+  },
+  "yirtici-kuslar-zamani": {
+    "title": "The Time of Birds of Prey (Yırtıcı Kuşlar Zamanı)",
+    "genre": "Crime fiction and social novel",
+    "intro": "A crime novel exploring Chief Inspector Nevzat’s confrontation with his past and the social issues surrounding crime in Istanbul. This summary offers a primarily thematic interpretation of the work.",
+    "body": "<p>Ahmet Ümit is one of Turkey’s best-known crime novelists.<br>His work reaches beyond murders, suspects and clues to examine social structures, human psychology and the darker aspects of society.<br><em>Yırtıcı Kuşlar Zamanı</em> continues this approach with a deeply reflective narrative.</p>\n<p>A murder investigation lies at the center of the story.<br>It becomes a means of exploring contemporary Turkey, the changing character of Istanbul, personal conflicts and the workings of social institutions.</p>\n<p>The story unfolds against the complex urban landscape of Istanbul.<br>Modern buildings and traces of the past, wealth and poverty, and history and contemporary life coexist within a city that strongly shapes the novel’s atmosphere.</p>\n<p>Chief Inspector Nevzat and his team pursue a criminal investigation.<br>What initially appears to be an individual crime opens up broader questions about the past, human relationships and the social environment surrounding it.</p>\n<p>Ahmet Ümit moves beyond conventional detective fiction.<br>Rather than concentrating only on identifying a perpetrator, he explores the human consequences of crime and the complexity of the institutions and relationships that surround it.</p>\n<p>One of Ümit’s strengths is his ability to create characters with recognizable histories, vulnerabilities and contradictions.<br>Nevzat and those around him carry personal burdens, and the narrative resists simple divisions between wholly good and wholly evil people.</p>\n<p>A victim is more than an element of a criminal investigation.<br>Behind each loss lies a human life, shaped by personal experiences, relationships and circumstances that deserve attention.</p>\n<p>Nevzat is not simply a detective.<br>Haunted by his own past, he seeks to understand himself as well as pursue justice.<br>Viewing Istanbul, its inhabitants and its crimes through his perspective becomes a form of inward exploration.</p>\n<p>The novel’s crime narrative also invites broader questions:</p>\n<p><strong>How do individual wrongdoing and social conditions interact?</strong></p>\n<p><strong>What contributes to criminal behavior?</strong> How should personal responsibility be understood alongside wider structural problems?</p>\n<p>What happens when social pressures restrict people’s freedom, particularly the freedom and safety of women?</p>\n<p>What does justice mean when institutions fail to protect people or address wrongdoing adequately?</p>\n<p>Ümit develops these questions through events, dialogue and the experiences of his characters.<br>The narrative encourages readers to reflect rather than accept predetermined answers.</p>\n<p>One possible thematic reading considers the representation of women and the social expectations they encounter.<br>It invites attention to their agency, experiences and struggles rather than reducing them to passive figures within a crime story.</p>\n<p>Violence against women is not merely a statistic; each case concerns a human life.<br>Family pressure, economic dependence, cultural restrictions and institutional failures can form part of the wider social context.<br>These issues deserve serious attention without diminishing individual accountability.</p>\n<p><strong>Crime fiction can give voice to concerns that society too often overlooks.</strong></p>\n<p>Ümit uses the suspense of a detective story to explore questions that extend beyond the immediate crime.<br>The narrative invites readers to consider both the pursuit of justice and the society in which wrongdoing occurs.</p>\n<p>Istanbul’s atmosphere, human isolation and institutional shortcomings inform this interpretation of the novel.<br>The author explores these subjects through an accessible literary style.</p>\n<p>The prose favors clarity and directness over elaborate ornamentation.<br>Its simplicity can give emotionally charged moments greater force.</p>\n<p>Readers can become absorbed in the fictional investigation while recognizing parallels with real social concerns.<br>Fiction offers a way to examine those concerns, rather than serving as documentary evidence of particular events.</p>\n<p><em>Yırtıcı Kuşlar Zamanı</em> can therefore be read as social criticism as well as crime fiction.<br>Its interpretation invites reflection on inequality, justice, personal vulnerability and the contradictory character of Istanbul.</p>\n<p>The characters, events and streets may feel familiar because fictional narratives often draw on recognizable aspects of lived experience.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "A Criminal Investigation in the Shadow of Istanbul"
+      ],
+      [
+        5,
+        "Characters: Inner Wounds and Personal Burdens"
+      ],
+      [
+        8,
+        "Questions Larger Than the Crime"
+      ],
+      [
+        14,
+        "Gender, Vulnerability and Social Pressure"
+      ],
+      [
+        17,
+        "Crime Fiction as Social Criticism"
+      ],
+      [
+        19,
+        "Language and Narrative Style"
+      ],
+      [
+        21,
+        "The Novel as a Mirror of Society"
+      ]
+    ],
+    "ideas": [
+      [
+        "Istanbul",
+        "The city’s transformation and inequalities provide a social backdrop."
+      ],
+      [
+        "Nevzat",
+        "The burden of his past and the search for justice shape his inner world."
+      ],
+      [
+        "Crime and society",
+        "The novel invites reflection on the relationship between individual crimes and social conditions."
+      ],
+      [
+        "Narrative",
+        "Crime fiction creates space for social criticism."
+      ]
+    ],
+    "lessons": [
+      "Evaluate events without reducing them to a single cause.",
+      "Reflect on justice and social responsibility.",
+      "Remain attentive to people’s experiences and circumstances."
+    ]
+  },
+  "ufak-seyleri-dert-etmeyin": {
+    "title": "Don't Sweat the Small Stuff... and It's All Small Stuff",
+    "genre": "Stress management and mindfulness",
+    "intro": "A guide to softening reactions to minor everyday setbacks, reducing unnecessary haste and making room for inner peace.",
+    "body": "<p>Life can be fast, noisy and exhausting. Everything seems a little more urgent and complicated than it needs to be. An unanswered message, a traffic delay, emails, notifications and endless tasks can make small problems feel enormous.<br>Often, the intensity of our response adds to the difficulty of the moment.<br>Richard Carlson’s <em>Don't Sweat the Small Stuff</em> offers a way to reconsider these everyday pressures.</p>\n<p>This book is for people who want to move through life with greater calm and less unnecessary tension.<br>It offers ways of stepping back from everyday worries and recognizing when our reactions are making a manageable problem feel much larger.</p>\n<p>Carlson’s approach is not about dismissing life’s genuine difficulties.<br>It is about letting go of minor frustrations so that we can live more fully.<br>We may feel compelled to fix everything, hurry everywhere and complete every task. Carlson suggests that some of this urgency becomes a habitual way of thinking.</p>\n<p>Wanting to control every situation, expecting others to agree with us, feeling upset when we are not appreciated, or panicking when we are late can all generate tension that affects an entire day.<br>Recognizing these patterns can help us respond to a chaotic world with greater perspective.</p>\n<p>One of Carlson’s approaches begins with a simple question:</p>\n<p><strong>Is this really worth becoming upset about?</strong></p>\n<p>An email may have been misunderstood. Someone may have behaved rudely. Plans may have changed or a task may have gone wrong.<br>Consider how significant this problem is in the wider context of your life. Will it still matter five years from now?</p>\n<p>This perspective helps us recognize how temporary many frustrations are.<br>Holding on to anger long after a minor problem has passed may only increase our distress.</p>\n<p><strong>The way we respond to small difficulties helps shape our everyday experience and habits.</strong></p>\n<p>Carlson recommends softening unnecessary reactions: judging less quickly, becoming less defensive and letting go of the need to control everything.<br>This does not mean passivity. It means preserving your energy for matters that genuinely deserve it.</p>\n<p>Choosing not to sound your horn unnecessarily in traffic, avoiding a pointless argument, allowing a moment of silence or resisting the urge to prove you are right may seem like small decisions.<br>They can nevertheless create more room for calm.</p>\n<p>Modern life moves so quickly that we often find ourselves mentally rushing toward the next moment.<br>Constant attention to a task list can make it difficult to notice what is happening now. That disconnection may contribute to restlessness.</p>\n<p>Carlson suggests slowing down, taking a comfortable breath, noticing your surroundings and returning your attention to the present.<br>Each moment offers an opportunity to practice responding more calmly.</p>\n<p>The book pays particular attention to our reactions to other people’s opinions.<br>When someone criticizes you, do you immediately become defensive, or can you consider what was said without treating it as a judgment of your entire worth?</p>\n<p>Criticism often reflects another person’s perspective. It does not automatically define who you are.<br>Some feedback is useful, while some is mistaken or unhelpful. Recognizing the difference can prevent unnecessary conflict.</p>\n<p>Another important theme is <strong>inner dialogue.</strong><br>How do you speak to yourself? Do you constantly look for faults, dwell on shortcomings or tell yourself that you are not good enough?</p>\n<p>Carlson encourages readers to notice this inner voice without constantly fighting it or automatically believing everything it says.<br>Learning to relate differently to your thoughts can create more space for self-compassion.</p>\n<p>Rather than offering a rigid formula for personal development, the book proposes an attitude toward life:<br>– Live simply and attentively.<br>– Remember that you cannot do everything at once.<br>– Accept that you do not need to persuade everyone.<br>– Treat yourself with kindness without making it conditional on achievement.</p>\n<p>Carlson’s language is simple and his examples are accessible.<br>The book invites gradual change, helping readers reduce unnecessary burdens without dismissing the real challenges they face.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "The Philosophy of Simplifying"
+      ],
+      [
+        4,
+        "Stop and Ask: Does This Really Matter?"
+      ],
+      [
+        8,
+        "Small Reactions, Greater Peace"
+      ],
+      [
+        11,
+        "Live More Deeply, Not More Hurriedly"
+      ],
+      [
+        13,
+        "Responding to Criticism"
+      ],
+      [
+        15,
+        "Being at Peace with Yourself"
+      ],
+      [
+        17,
+        "A Simpler Approach to Life"
+      ]
+    ],
+    "ideas": [
+      [
+        "Priorities",
+        "Consider the long-term significance of a setback."
+      ],
+      [
+        "Reactions",
+        "Act without feeling compelled to win every disagreement."
+      ],
+      [
+        "Present moment",
+        "Make time for awareness rather than constantly rushing."
+      ],
+      [
+        "Inner dialogue",
+        "Develop a more compassionate approach toward yourself."
+      ]
+    ],
+    "lessons": [
+      "Avoid spending energy on pointless arguments.",
+      "Treat yourself kindly when evaluating criticism.",
+      "Practice accepting minor setbacks that you cannot control."
+    ]
   }
 };
