@@ -2313,5 +2313,261 @@ window.IYABookEnglish = {
       "Do not rush into investments you do not understand.",
       "Develop regular saving habits and financial knowledge."
     ]
+  },
+  "mutlu-yasam-uzerine-yasamin-kisaligi": {
+    "title": "On the Happy Life – On the Shortness of Life",
+    "genre": "Stoic philosophy",
+    "intro": "Two Stoic philosophical texts on using time consciously, living virtuously and finding inner peace.",
+    "body": "<p><strong>A lifetime…</strong><br>Sometimes it seems to be lived to the fullest; sometimes it passes in the blink of an eye.<br>For Seneca, however, what matters is <strong>not how long life lasts, but how it is lived.</strong></p>\n<p><em>On the Happy Life</em> and <em>On the Shortness of Life</em> contain some of the Stoic philosopher <strong>Seneca’s</strong> clearest warnings about the way we live:</p>\n<p><strong>Life is not necessarily too short; the problem is that we waste so much of it.</strong></p>\n<p>These essays cultivate a deep yet accessible awareness of problems familiar in modern life: distraction, dissatisfaction and wasted time.<br>They teach that happiness depends not solely on external circumstances but also on <strong>our own disposition.</strong></p>\n<p>Seneca poses a demanding question: <strong>How have you spent your time?</strong><br>– Years chasing amusement<br>– Days occupied by other people’s affairs<br>– Moments consumed by regrets about the past and anxiety about the future</p>\n<p>His reflections invite us to notice a contradiction:</p>\n<p><strong>People carefully consider how they spend their money, yet often pay little attention to how they spend their time.</strong></p>\n<p>Life, in his view, is not inherently too short.<br>We squander much of it on trivial pursuits, worries, ambition and appearances.<br>That is why <strong>genuine living must begin now,</strong> before more time slips away.</p>\n<p>People resist giving away their property, possessions or labor. But what about time?<br>– Unplanned meetings<br>– Endless conversations<br>– Pointless busyness<br>– Superficial relationships and fleeting pleasures</p>\n<p>They give their time to all these things and then complain that they have none left.<br>Seneca challenges this attitude:</p>\n<p><strong>Time is among our most precious resources, yet people often spend it as if it were worthless.</strong></p>\n<p>For Seneca, a happy life is one grounded in <strong>inner sufficiency.</strong><br>– It depends on virtue rather than fortune.<br>– It favors simplicity over display.<br>– It values inner peace more than other people’s approval.</p>\n<p><strong>A happy person cultivates inner balance and discipline instead of relying entirely on the outside world.</strong></p>\n<p>Happiness can come not from accumulating more but from <strong>needing less.</strong></p>\n<p>Therefore:<br>– Appreciate what you have.<br>– Pay attention to what is present rather than dwelling only on what is absent.<br>– Remember the value of inner peace.</p>\n<p>Seneca warns against continually postponing plans and promising to begin tomorrow:<br>– Every postponement uses some of the time available to you.<br>– The future is uncertain, and human life is finite.<br>– Living means more than breathing; it means using the present consciously.</p>\n<p><strong>Do not let your lifetime pass before learning how to live.</strong></p>\n<p>With this in mind:<br>– Engage fully with life.<br>– Approach each day with the openness of a new beginning.<br>– Make good use of today so that tomorrow can have greater meaning.</p>\n<p>Seneca’s ideal way of living describes a person who:</p>\n<p><strong>Understands personal limits</strong><br>Has learned contentment<br>Values time<br>Listens to conscience<br>Lives according to integrity rather than applause<br>Accepts mortality while making meaningful use of each day.</p>\n<p><strong>A wise person is neither crushed by having little nor corrupted by having much.</strong></p>\n<p>The wise person therefore:<br>– Lives attentively.<br>– Cultivates an inner attitude rather than depending entirely on external events.<br>– Understands that a life can be long yet unfulfilled if it is not lived well.</p>\n<p>For Seneca, the greater concern is not death itself but failing to live meaningfully before it arrives.<br>The tragedy he warns against is <strong>a life spent without attention to what matters.</strong></p>\n<p>This brings us to a question:</p>\n<p><strong>Have you genuinely lived, or have you simply gone through the motions?</strong></p>\n<p>– Treat your time as a precious resource.<br>– Live each day consciously and meaningfully.<br>– Recognize and reduce unnecessary distractions.<br>– Avoid excessive ambition and ostentation.<br>– Cultivate happiness within rather than seeking it solely outside yourself.<br>– Face mortality with reflection rather than fear.</p>\n<p><strong>A short life is not merely a matter of years; it can also be a life lived without purpose.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "Is Life Short, or Do We Shorten It?"
+      ],
+      [
+        8,
+        "The Value of Time: Precious Yet Neglected"
+      ],
+      [
+        11,
+        "True Happiness: Inner Sufficiency"
+      ],
+      [
+        15,
+        "Distraction and the Time It Takes from Meaningful Living"
+      ],
+      [
+        18,
+        "How Does a Wise Person Live?"
+      ],
+      [
+        22,
+        "The Greater Concern: Failing to Live Before Death"
+      ],
+      [
+        25,
+        "Seneca’s Guide to Living"
+      ]
+    ],
+    "ideas": [
+      [
+        "Time",
+        "Examine what you devote your time to."
+      ],
+      [
+        "Happiness",
+        "Do not make happiness depend entirely on external circumstances."
+      ],
+      [
+        "The present",
+        "Avoid continually postponing meaningful activities."
+      ],
+      [
+        "Wisdom",
+        "Value living according to your principles over appearances."
+      ]
+    ],
+    "lessons": [
+      "Use your time consciously.",
+      "Distinguish your needs from your desires.",
+      "Prioritize choices consistent with your values."
+    ]
+  },
+  "sinirsiz": {
+    "title": "Limitless",
+    "genre": "Expertise and learning",
+    "intro": "An approach to memory, focus and learning habits through mindset, motivation and learning methods.",
+    "body": "<p>Are you unable to do something because you believe you cannot, or do you feel unable because you were taught to believe that?</p>\n<p>How often have you said things like these?</p>\n<p>– <strong>My memory is terrible.</strong><br>– I cannot concentrate.<br>– I am lazy.<br>– I do not enjoy reading.<br>– My brain simply does not work that way.</p>\n<p>In <em>Limitless</em>, Jim Kwik challenges these beliefs.<br>He argues that a person’s learning potential is not determined solely by intelligence or inherited characteristics.</p>\n<p><strong>Beliefs about your own limits can become barriers to your development.</strong></p>\n<p>The book offers an approach to changing those beliefs, not through motivation alone but through <strong>practical learning techniques.</strong></p>\n<p>It begins by explaining that:<br>– The brain can adapt through learning and practice.<br>– Memory skills, attention management and learning strategies can improve with training, although individual abilities differ.</p>\n<p>Kwik uses his own life as an example:<br>– He describes suffering a head injury at the age of five.<br>– He recalls being labeled negatively because of learning difficulties.<br>– Years later, he became known for his work as a learning and memory coach.</p>\n<p>His experience raises a question:</p>\n<p><strong>What possibilities might you discover if you reconsidered the limits you have accepted?</strong></p>\n<p>He encourages readers to:<br>– Rediscover themselves.<br>– Recognize their current abilities while remaining open to improvement.<br>– Avoid treating every present difficulty as an unchangeable part of their identity.</p>\n<p>Kwik discusses three beliefs that can obstruct mental development:</p>\n<p><strong>Limiting identity</strong><br>→ Labels such as being forgetful or incapable can discourage change.<br>→ Fixed self-beliefs can prevent experimentation and growth.<br>→ Our understanding of ourselves can evolve.</p>\n<p><strong>The belief that ability is fixed</strong><br>→ Intelligence and learning are more complex than a single unchangeable label.<br>→ Neuroplasticity allows the brain to adapt through experience.<br>→ Learning strategies are skills that can be developed.</p>\n<p><strong>The misconception that knowledge alone is power</strong><br>→ Knowledge becomes more useful when it is applied.<br>→ Access to information does not automatically lead to meaningful action.</p>\n<p>Recognizing and questioning these beliefs can help loosen <strong>self-imposed mental constraints.</strong></p>\n<p>The book organizes its approach to learning around three fundamental areas:</p>\n<p><strong>Mindset</strong><br>→ Reconsider limiting beliefs.<br>→ Notice the things you repeatedly tell yourself.<br>→ Learn to respond constructively to negative self-talk.</p>\n<p><strong>Motivation</strong><br>→ Connect your activities to personally meaningful reasons.<br>→ Combine clear goals, a sense of purpose and small actions.<br>→ Explore why you want to do something rather than relying only on obligation.</p>\n<p><strong>Method</strong><br>→ Reading strategies<br>→ Memory techniques<br>→ Note-taking, learning and review strategies<br>→ Structured practices such as the Feynman technique, mind maps and Pomodoro sessions.</p>\n<p>Together, these three areas provide a framework for turning potential into <strong>practical learning performance.</strong></p>\n<p>The book goes beyond motivational encouragement and offers techniques readers can experiment with.</p>\n<p><strong>Reading strategies:</strong><br>– Practice reading meaningful groups of words.<br>– Improve attention to the text.<br>– Reduce unnecessary rereading, while prioritizing comprehension over speed.</p>\n<p><strong>Memory techniques:</strong><br>– Visualization<br>– Storytelling<br>– The method of loci, or memory palace<br>– Acronyms, associations and other mnemonic devices</p>\n<p><strong>Focus strategies:</strong><br>– Reduce digital distractions.<br>– Establish a dedicated period of focused work.<br>– Simplify your surroundings and organize your attention.</p>\n<p><strong>Learning how to learn:</strong><br>– Explain concepts simply using the Feynman technique.<br>– Learn to ask useful questions.<br>– Use active recall and brief self-tests to support retention.</p>\n<p>For Kwik, a major challenge today is not a lack of information but <strong>information overload.</strong></p>\n<p>– Constant notifications<br>– Fragmented attention<br>– Social media fatigue<br>– Superficial learning habits</p>\n<p>To maintain mental clarity, the book encourages practices such as:<br>– Spending the first thirty minutes of the morning away from your phone.<br>– Scheduling breaks from digital media.<br>– Creating and applying knowledge rather than consuming information endlessly.</p>\n<p><strong>Be deliberate about what you allow to occupy your attention.</strong></p>\n<p>Physical health can also influence cognitive performance. The book discusses:<br>– Sleep quality<br>– Dietary sources of omega-3 fats<br>– Physical activity<br>– Mindful breathing<br>– Stress management<br>– Adequate hydration<br>– Moderating added sugar and highly processed foods.</p>\n<p>These are general habits that may support well-being; they are not guarantees of improved cognitive performance.</p>\n<p>Developing your learning potential is therefore not simply a matter of thinking differently, but of considering <strong>your wider lifestyle.</strong></p>\n<p><em>Limitless</em> does not offer magical mental abilities.<br>It provides a framework for experimenting with ways to improve learning and focus.</p>\n<p>Its central message emphasizes a possibility:</p>\n<p><strong>You can learn to reconsider and change many of your patterns of thinking.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        6,
+        "The Brain’s Potential: Developing Your Abilities"
+      ],
+      [
+        11,
+        "Three Limiting Beliefs About Identity, Ability and Knowledge"
+      ],
+      [
+        16,
+        "Mindset, Motivation and Methods"
+      ],
+      [
+        21,
+        "Techniques for Effective and Lasting Learning"
+      ],
+      [
+        26,
+        "Mental Clarity in the Digital Age"
+      ],
+      [
+        30,
+        "Brain Health and Mental Energy"
+      ]
+    ],
+    "ideas": [
+      [
+        "Mindset",
+        "Question limiting beliefs about yourself."
+      ],
+      [
+        "Motivation",
+        "Break meaningful learning goals into small steps."
+      ],
+      [
+        "Method",
+        "Try active recall, note-taking and focus techniques."
+      ],
+      [
+        "Digital attention",
+        "Reduce distractions and dedicate time to learning."
+      ]
+    ],
+    "lessons": [
+      "Try explaining what you learn in your own words.",
+      "Reduce distractions when you need to focus.",
+      "Make time for regular review and rest."
+    ]
+  },
+  "suc-ve-ceza": {
+    "title": "Crime and Punishment",
+    "genre": "Psychological novel",
+    "intro": "A novel in which Raskolnikov confronts conscience, pride, justice and compassion after committing a crime.",
+    "body": "<p>Imagine a thought echoing in someone’s mind:</p>\n<p><strong>Extraordinary people are entitled to break ordinary rules.</strong></p>\n<p>Slowly, the thought becomes an action.<br>Then comes silence, followed by the crushing weight of conscience.<br><em>Crime and Punishment</em> is more than a murder story; it is <strong>a novel about the conflict between reason and the human soul.</strong></p>\n<p><strong>Guilt can reveal itself through even the smallest gesture.</strong></p>\n<p>The protagonist, <strong>Rodion Romanovich Raskolnikov,</strong> is a former law student.<br>He struggles with poverty and feels alienated from himself and the world.<br>His greatest conflict, however, takes place within him.</p>\n<p>A dangerous theory develops in his mind:<br>– He rationalizes violence as a response to society’s perceived corruption.<br>– He divides people into ordinary and supposedly superior individuals.<br>– He imagines that extraordinary people have the right to violate established moral rules.</p>\n<p>This theory leads him to commit murder.<br>The act does not merely destroy other lives; it also shatters <strong>his own sense of identity.</strong></p>\n<p>Raskolnikov murders a pawnbroker whom he regards as cruel.<br>He attempts to justify the crime as socially beneficial.<br>Reality proves otherwise:</p>\n<p>– Events do not unfold as he imagined.<br>– Another innocent person is killed.<br>– Raskolnikov is overwhelmed by psychological distress and guilt.</p>\n<p><strong>He begins to question whether he is the extraordinary figure he imagined himself to be, or simply someone who committed a terrible crime.</strong></p>\n<p>The crime is not the end of the story; <strong>it is the beginning of his collapse.</strong></p>\n<p>Here Dostoevsky’s psychological mastery becomes evident.<br>Although the crime has already occurred, the central drama is only beginning:<br>– Raskolnikov is tormented by his conscience.<br>– He fears that his words or behavior will expose him.<br>– Sleep and ordinary communication become difficult.<br>– He is torn between acknowledging guilt and defending his pride.</p>\n<p><strong>Raskolnikov becomes a prisoner of his own mind.</strong></p>\n<p>One of the novel’s most compelling characters is <strong>Porfiry Petrovich.</strong><br>He approaches Raskolnikov with the insight of a psychologist:<br>– He avoids relying solely on direct accusation.<br>– He carefully examines Raskolnikov’s reactions.<br>– He combines evidence with an understanding of human behavior.</p>\n<p>His questioning brings a deeper issue into focus:</p>\n<p><strong>Can a person bear the psychological and moral consequences of a serious crime?</strong></p>\n<p>Another central figure is <strong>Sonya.</strong><br>– Driven into sex work by poverty, she remains compassionate.<br>– She maintains her faith and concern for others.<br>– She approaches Raskolnikov with compassion rather than contempt.</p>\n<p>Sonya confronts the darkness of Raskolnikov’s conscience and encourages him to pursue <strong>confession, responsibility and atonement.</strong></p>\n<p>Ultimately, Raskolnikov confesses and is sentenced to imprisonment in Siberia.<br>The novel presents punishment not only as a legal consequence but also as <strong>an internal moral struggle.</strong></p>\n<p>Sonya follows him to Siberia.<br>There, the possibility of a gradual transformation emerges:<br>– He begins to loosen his attachment to pride.<br>– He moves toward recognizing his moral responsibility.<br>– He starts to reconsider what it means to be human.</p>\n<p><strong>Love and compassion open the possibility of renewal, even after profound suffering.</strong></p>\n<p>The novel offers much more than its plot.<br>Through these characters, Dostoevsky explores:</p>\n<p><strong>Morality:</strong> Who has the authority to decide what is right?<br><strong>Will:</strong> Should every thought become an action?<br><strong>Exceptionalism:</strong> Can anyone genuinely stand above moral obligations?<br><strong>Faith:</strong> What can compassion accomplish that condemnation cannot?<br><strong>Conscience:</strong> Can inner judgment be more severe than legal punishment?</p>\n<p>And above all, the novel asks readers to consider:</p>\n<p><strong>How destructive ideas can take root within a person, and why moral responsibility matters.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "Raskolnikov: Cold Reason and Inner Conflict"
+      ],
+      [
+        7,
+        "Crime: Justice or Pride?"
+      ],
+      [
+        11,
+        "Conscience: The Most Relentless Interrogator"
+      ],
+      [
+        13,
+        "Porfiry Petrovich: A Master of Psychological Investigation"
+      ],
+      [
+        16,
+        "Sonya: The Voice of Faith and Compassion"
+      ],
+      [
+        18,
+        "Punishment: Beyond the Prison Walls"
+      ],
+      [
+        21,
+        "The Deeper Themes of Crime and Punishment"
+      ]
+    ],
+    "ideas": [
+      [
+        "Conscience",
+        "Raskolnikov’s ideas collide with the consequences of his actions."
+      ],
+      [
+        "Justice",
+        "The novel questions the moral consequences of claims to human superiority."
+      ],
+      [
+        "Compassion",
+        "Sonya represents understanding and faith."
+      ],
+      [
+        "Confrontation",
+        "Confession and responsibility mark the beginning of transformation."
+      ]
+    ],
+    "lessons": [
+      "Consider the consequences of your actions.",
+      "Avoid judging people through categories of superiority and worthlessness.",
+      "Value responsibility and compassion when confronting mistakes."
+    ]
+  },
+  "iknanin-psikolojisi": {
+    "title": "Influence: The Psychology of Persuasion",
+    "genre": "Social psychology",
+    "intro": "An examination of decision-making through principles such as reciprocity, consistency, social proof, liking, authority and scarcity.",
+    "body": "<p>Why does someone say yes when they want to say no?<br>How can advertisements, salespeople, teachers or leaders influence our decisions?<br><strong>Persuasion is a subject of scientific study as well as a practical skill.</strong><br>Understanding it can help us communicate effectively and protect ourselves from manipulation.</p>\n<p>Robert B. Cialdini’s <em>Influence: The Psychology of Persuasion</em> examines automatic patterns underlying human decisions.<br>A central idea is:</p>\n<p><strong>People often rely on mental shortcuts instead of evaluating every decision from the beginning.</strong></p>\n<p>These shortcuts can be useful, but they can also create opportunities for manipulation.</p>\n<p>Reciprocity is a powerful social norm:<br>– When someone does us a favor, we may feel an obligation to return it.<br>– This feeling can arise even when we did not request the favor.</p>\n<p>Cialdini illustrates how reciprocity can appear in marketing:<br>– A small gift from a server may increase tips.<br>– Free samples may make purchases more likely.<br>– An initial favor can create pressure to agree to a subsequent request.</p>\n<p><strong>People often dislike feeling indebted to others.</strong></p>\n<p>Recognize this feeling when it arises.<br><strong>A gift does not obligate you to accept an unrelated request,</strong> and gifts should not be used to pressure people.</p>\n<p>People often prefer to remain consistent with their earlier behavior.<br>A small commitment can therefore influence their willingness to make a larger one.</p>\n<p>Examples:<br>– Someone who initially pledges modest support may later consider a larger donation.<br>– A customer who completes a brief survey may become more receptive to a related offer.</p>\n<p><strong>People sometimes persist in a choice to preserve their self-image, even when reconsideration would be beneficial.</strong></p>\n<p>Commitments should be made freely and transparently.<br>A previous agreement does not prevent someone from declining a later request or changing their mind.</p>\n<p>What do people often do in uncertain situations? <strong>They look to others.</strong><br>The behavior of a group can serve as a mental shortcut for deciding what is appropriate.</p>\n<p>– A busy restaurant may appear popular or reliable.<br>– A bestseller label may increase interest in a product.<br>– A large registration count may make an event appear attractive.</p>\n<p><strong>Popularity can create an impression of safety or quality.</strong></p>\n<p>Cialdini warns that social proof can also be manufactured.<br>Popularity claims should be checked rather than accepted automatically.</p>\n<p>Whose requests are people often more receptive to?<br>– People they like<br>– People they know<br>– People they trust<br>– People they find attractive</p>\n<p>Appearance, friendly language, perceived similarity and sincere compliments can increase liking, which may influence persuasion.</p>\n<p><strong>We are often less inclined to reject requests from people we like.</strong></p>\n<p>Build genuine relationships and communicate honestly, while evaluating requests on their merits.</p>\n<p>Symbols of authority, such as uniforms, qualifications and titles, can influence judgments.<br>– An actor dressed as a doctor may appear credible in an advertisement.<br>– A title may lend undeserved weight to an argument.<br>– Claims of expert endorsement may affect purchasing decisions.</p>\n<p><strong>Perceived authority can discourage independent questioning.</strong></p>\n<p>Distinguish relevant, verifiable expertise from superficial or misleading authority signals.</p>\n<p>People often assume that <strong>something difficult to obtain is more valuable.</strong></p>\n<p>– Limited-edition products<br>– Offers with deadlines<br>– Tickets advertised as nearly sold out</p>\n<p><strong>A sense of scarcity can create urgency and reduce the time people spend evaluating a choice.</strong></p>\n<p>Not all scarcity claims are genuine, even though their psychological effects may be real.</p>\n<p>Persuasion can begin before a request is presented, a subject Cialdini explores in his separate work <em>Pre-Suasion.</em></p>\n<p>– An initial question can frame attention.<br>– Surroundings and opening remarks may influence expectations.<br>– What people notice beforehand can affect the way they evaluate information.</p>\n<p><strong>The context preceding a decision can influence the decision itself.</strong></p>\n<p>Use relevant context to help people understand a request, not to conceal information or undermine informed choice.</p>\n<p>– Learn these principles to improve honest communication.<br>– Use this knowledge especially to recognize and resist manipulation.</p>\n<p><strong>Awareness of persuasion techniques can help you pause, assess a request and make an independent decision.</strong></p>\n<p><strong>Habits and mental shortcuts influence many everyday decisions.</strong></p>\n<p><strong>Emotional reactions can sometimes precede deliberate reasoning.</strong></p>\n<p><strong>Perceptions can affect behavior even when they do not accurately reflect reality.</strong></p>\n<p><strong>Everyone can be susceptible to influence, but persuasion is not guaranteed and people retain the right to refuse.</strong></p>\n<p><strong>Understanding influence is a form of self-protection.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "Reciprocity: The Pressure to Return a Favor"
+      ],
+      [
+        8,
+        "Commitment and Consistency: The Influence of Earlier Choices"
+      ],
+      [
+        12,
+        "Social Proof: Looking to Others for Guidance"
+      ],
+      [
+        16,
+        "Liking: How Affinity Influences Decisions"
+      ],
+      [
+        20,
+        "Authority: The Influence of Perceived Expertise"
+      ],
+      [
+        23,
+        "Scarcity: Why Limited Availability Feels Valuable"
+      ],
+      [
+        27,
+        "Pre-Suasion: The Context Before a Decision"
+      ],
+      [
+        31,
+        "Cialdini’s Warning: This Knowledge Is Not Just for Sales"
+      ],
+      [
+        33,
+        "Key Lessons from the Psychology of Persuasion"
+      ]
+    ],
+    "ideas": [
+      [
+        "Reciprocity",
+        "Recognize the impulse to return a favor."
+      ],
+      [
+        "Consistency",
+        "Notice how previous choices influence new decisions."
+      ],
+      [
+        "Social proof",
+        "Remember that group behavior alone does not establish truth."
+      ],
+      [
+        "Authority and scarcity",
+        "Question claims of expertise and pressure created by deadlines."
+      ]
+    ],
+    "lessons": [
+      "Take time to decide and verify claims.",
+      "Use persuasion principles for honest and ethical communication.",
+      "Remember that you have the right to refuse a request."
+    ]
   }
 };
