@@ -2569,5 +2569,257 @@ window.IYABookEnglish = {
       "Use persuasion principles for honest and ethical communication.",
       "Remember that you have the right to refuse a request."
     ]
+  },
+  "devlet": {
+    "title": "The Republic",
+    "genre": "Political philosophy",
+    "intro": "A philosophical classic exploring justice, the ideal society, education, wisdom and the pursuit of knowledge through Socratic dialogues.",
+    "body": "<p>Imagine a city…<br><strong>Renowned for justice and admired for its order.</strong><br>A society in which everyone has a place, a role and a sense of harmony.<br>How might such a society be possible?</p>\n<p>Plato’s <em>Republic</em> is more than a proposal for an ideal society.<br>It is also a profound philosophical examination of the question:</p>\n<p><strong>What is justice?</strong><br>And, even more importantly:<br><strong>What makes a person just?</strong></p>\n<p>Throughout the work, the leading voice is that of <strong>Socrates.</strong><br>He asks questions, challenges answers and encourages his companions to reconsider their assumptions.</p>\n<p><strong>What is justice?</strong><br>– Whatever serves the interests of the stronger?<br>– Repaying what one owes?<br>– Helping friends and harming enemies?</p>\n<p>Socrates does not simply supply an answer.<br>He examines inadequate definitions in the pursuit of a deeper understanding.<br>For Plato, justice concerns not only actions but also <strong>the proper ordering of the soul.</strong></p>\n<p>Socrates suggests that the soul of an individual can be difficult to examine.<br>Perhaps its structure will become clearer if we look at the city as a larger-scale counterpart.</p>\n<p>The <em>Republic</em> therefore presents both <strong>a model of society and a model of the soul.</strong><br>In constructing the ideal city, Plato identifies aspects of the soul and considers their corresponding roles in society.</p>\n<p>Plato’s ideal city consists of three principal groups:</p>\n<p><strong>Rulers (reason)</strong><br>– They should be wise and virtuous.<br>– Their decisions should be guided by justice.<br>– They should pursue truth.</p>\n<p><strong>Auxiliaries (spirit)</strong><br>– They should display courage and loyalty.<br>– They protect the city from dangers.<br>– Their spirited impulses should be guided by reason.</p>\n<p><strong>Producers (appetite)</strong><br>– Artisans, farmers and merchants<br>– Those responsible for meeting material needs<br>– In Plato’s model, they concentrate on their occupations rather than governing.</p>\n<p>When, according to this model, does justice emerge?</p>\n<p><strong>When each group fulfills its proper function without taking over the functions of the others.</strong></p>\n<p>Plato applies a similar principle to the individual.<br><strong>A just person is one whose reason, spirit and appetites exist in proper harmony.</strong></p>\n<p>One of Plato’s most striking proposals is that <strong>philosophers should govern.</strong><br>They seek genuine knowledge, aim to act according to reason and accept the responsibility of leadership rather than simply desiring power.</p>\n<p><strong>Political power and philosophical wisdom should come together in the same people.</strong></p>\n<p>The philosopher-ruler represents an ideal of leadership guided by wisdom.<br>Plato argues that such a ruler is best equipped to govern justly.</p>\n<p>For his historical context, Plato advances a remarkable proposal:<br>– Women with the necessary abilities can also become guardians and rulers.<br>– Relevant abilities are not exclusive to men.<br>– Women and men in the guardian class should receive comparable education.<br>– Qualified women can participate in philosophical leadership.</p>\n<p><strong>Plato does not regard philosophical and governing capacities as exclusive to men.</strong></p>\n<p>This proposal was unusual in ancient Greek political philosophy, although it should not be equated with a complete modern theory of gender equality.</p>\n<p>For Plato, education develops the soul’s capacity to recognize truth.<br>It should introduce learners to beauty, cultivate character through music, mathematics and physical training, and ultimately guide them beyond deceptive appearances.</p>\n<p>This brings us to the most famous metaphor in the <em>Republic</em>:</p>\n<p>Imagine a group of people:<br>– They have been confined in a cave since childhood.<br>– They see only shadows projected onto a wall.<br>– They mistake these reflections for reality.</p>\n<p>One prisoner is released and eventually reaches the outside world.<br>There, he discovers a reality beyond the shadows and finally encounters the sunlight, which symbolizes a higher understanding.</p>\n<p>When he returns to explain what he has discovered, the others resist believing him.</p>\n<p><strong>People may prefer familiar appearances to an unfamiliar truth.</strong></p>\n<p>The allegory illustrates <strong>the difficulty of acquiring knowledge</strong> and the resistance a philosopher may encounter when challenging accepted beliefs.</p>\n<p>For Plato, injustice involves not only wrongdoing but also <strong>disorder within the soul and society.</strong></p>\n<p>– Rulers may become preoccupied with wealth.<br>– The spirited element may be dominated by anger.<br>– Competing desires may displace rational judgment.</p>\n<p>When the proper ordering of the soul breaks down, Plato sees a parallel deterioration in the city.<br>His model closely connects individual character with political order.</p>\n<p><strong>Justice:</strong> Harmony among the parts of a whole<br><strong>Wisdom:</strong> An essential quality of ideal leadership<br><strong>Education:</strong> A path toward understanding<br><strong>Society:</strong> A larger-scale reflection of the soul<br><strong>Reality:</strong> Something to investigate beyond mere appearances</p>\n<p>And above all, the dialogue invites reflection on the relationship between good character and good government:</p>\n<p><strong>A just society requires serious attention to the character, knowledge and responsibilities of those who govern it.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "The Socratic Method and the Search for Justice"
+      ],
+      [
+        6,
+        "Understanding the City Through the Individual"
+      ],
+      [
+        8,
+        "The Three Classes of the Ideal City"
+      ],
+      [
+        15,
+        "Philosopher-Rulers: Wisdom and Political Power"
+      ],
+      [
+        18,
+        "Women and Men: A Remarkable Ancient Proposal"
+      ],
+      [
+        21,
+        "Education: Turning the Soul Toward Truth"
+      ],
+      [
+        23,
+        "The Allegory of the Cave: Beyond Appearances"
+      ],
+      [
+        28,
+        "Injustice: Disorder in the Soul and Society"
+      ],
+      [
+        31,
+        "What Does Plato’s Republic Teach?"
+      ]
+    ],
+    "ideas": [
+      [
+        "Justice",
+        "Socrates examines competing definitions of justice."
+      ],
+      [
+        "Soul and society",
+        "Plato draws a parallel between the individual soul and the ideal city."
+      ],
+      [
+        "Philosopher-rulers",
+        "The work explores the relationship between wisdom and government."
+      ],
+      [
+        "Allegory of the cave",
+        "Reflect on the difference between appearances and knowledge."
+      ]
+    ],
+    "lessons": [
+      "Remain open to questioning your beliefs and assumptions.",
+      "Value education and critical thinking.",
+      "Evaluate philosophical models of government in their historical context."
+    ]
+  },
+  "rezonans-kanunu": {
+    "title": "The Law of Resonance",
+    "genre": "Belief and affirmation",
+    "intro": "The author’s metaphysical approach to thoughts, emotions, visualization and goals. Claims that thoughts attract events or illnesses through physical frequencies are not scientifically established.",
+    "body": "<p><strong>Reader’s note:</strong> This summary describes the author’s metaphysical beliefs. There is no scientific evidence establishing that thoughts attract events or illnesses through physical frequencies. It is not a substitute for medical advice.</p>\n<p>Have you ever noticed coincidences that seem connected to what you have been thinking about?<br>– Someone you were thinking about calls you.<br>– Something you feared happens.<br>– When you focus on a subject, you notice more opportunities related to it.</p>\n<p>Is this simply coincidence, selective attention or something else?<br>The book approaches the question from a metaphysical perspective.</p>\n<p><strong>Could the universe operate according to a supposed law of resonance or harmony?</strong></p>\n<p>Pierre Franckh’s <em>The Law of Resonance</em> explores this idea:</p>\n<p><strong>The author proposes that thoughts and emotions produce frequencies that resonate with the universe.</strong></p>\n<p>The book presents this spiritual belief as a framework for conscious living, rather than an established scientific explanation.</p>\n<p>It begins with the proposition that every thought is a vibration.<br>Franckh believes that ideas and convictions correspond to frequencies in the universe.</p>\n<p>Within this framework, the author associates:<br>– Positive thoughts with positive frequencies<br>– Fear, anger and anxiety with lower vibrations<br>– Gratitude, love and hope with higher vibrations</p>\n<p>The book claims that these supposed frequencies attract corresponding events, people and opportunities.<br>This is a metaphysical claim, not a demonstrated mechanism of causation.</p>\n<p><strong>Franckh emphasizes the importance of emotions and inner attitudes rather than words alone.</strong></p>\n<p>In the author’s account, the law of resonance differs from merely thinking about what one wants.<br>It involves cultivating an emotional state consistent with the desired outcome.</p>\n<p>For example:<br>– Stating a wish for happiness may not change daily habits.<br>– The author recommends imagining a life in which that wish is fulfilled.<br>– It may be useful to align intentions with practical behavior.</p>\n<p>Franckh expresses the belief that changing one’s inner state changes how the outside world responds.<br>Such outcomes are not guaranteed.</p>\n<p>The book organizes its approach into three stages:</p>\n<p><strong>1. Clearly identify what you want.</strong><br>– Vague wishes can be difficult to translate into plans.<br>– Clarity can support focus and consistent action.</p>\n<p><strong>2. Explore the feelings associated with your goal.</strong><br>– Imagine what achieving your goal might feel like.<br>– Consider why it matters emotionally.<br>– The author interprets these feelings through his metaphysical framework.</p>\n<p><strong>3. Accept uncertainty about timing.</strong><br>– Avoid demanding immediate results.<br>– Practice patience.<br>– Recognize that many circumstances are beyond your control.</p>\n<p>The book goes beyond encouraging positive thinking and examines forms of inner resistance:</p>\n<p>– The belief that you do not deserve something<br>– The feeling that good outcomes are unlikely<br>– The expectation that an effort will fail before you try</p>\n<p>Franckh interprets these beliefs as conflicting resonance signals.<br>A psychological alternative is that expectations can influence attention, motivation and behavior without directly controlling external events.</p>\n<p>The book recommends:<br>– Notice self-defeating thoughts.<br>– Observe them without condemning yourself.<br>– Explore more constructive and realistic ways of thinking.</p>\n<p>One practical aspect of the book is its collection of reflective exercises:</p>\n<p>– Keep a journal of your wishes and goals.<br>– Describe the outcome you hope to achieve.<br>– Practice gratitude and affirmations if helpful.<br>– Revisit your intentions in the morning or evening.<br>– Try visualization.<br>– Reflect on the emotions associated with your goals.</p>\n<p>The author repeatedly recommends focusing on what you want rather than what you fear.<br>However, the claim that the brain cannot understand negation is inaccurate.</p>\n<p>For example, the author interprets a fear of illness as an illness-related frequency.<br><strong>Thinking about illness does not cause or attract illness through such a frequency.</strong></p>\n<p>Supportive affirmations may help some people manage their feelings, but health depends on many biological, environmental and social factors. Seek appropriate medical care when needed.</p>\n<p>Another recurring theme is trust in the universe, understood as a spiritual belief:</p>\n<p>– The author associates excessive attempts at control with lower resonance.<br>– He associates acceptance with higher resonance.<br>– He believes that the universe determines the timing of outcomes, a claim that cannot be treated as established fact.</p>\n<p>Acceptance, in this context, need not mean waiting passively.</p>\n<p>It can instead be understood as bringing feelings, intentions and actions into alignment while acknowledging uncertainty.</p>\n<p>Among the book’s recurring ideas are the metaphysical beliefs that inner convictions shape resonance and that repeated emotional patterns correspond to external experiences.<br>These beliefs should be distinguished from evidence-based findings about attention, habits and behavior.</p>\n<p><em>The Law of Resonance</em> combines conscious living, emotional reflection and spiritual beliefs.<br>Readers may find some journaling or goal-setting practices useful, while recognizing that its proposed cosmic mechanisms are not scientifically established.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        7,
+        "The Author’s Theory of Thought Frequencies"
+      ],
+      [
+        11,
+        "How the Author Describes the Law of Resonance"
+      ],
+      [
+        18,
+        "Recognizing Inner Resistance"
+      ],
+      [
+        22,
+        "Wish Journals and Reflective Exercises"
+      ],
+      [
+        27,
+        "Acceptance and Patience"
+      ],
+      [
+        31,
+        "Key Messages from the Book"
+      ]
+    ],
+    "ideas": [
+      [
+        "Intention",
+        "The author recommends defining goals clearly."
+      ],
+      [
+        "Visualization",
+        "Wish journals and mental imagery are suggested practices."
+      ],
+      [
+        "Inner voice",
+        "Reflect on limiting beliefs about yourself."
+      ],
+      [
+        "Action",
+        "Plan concrete steps toward your goals; wishes do not guarantee results."
+      ]
+    ],
+    "lessons": [
+      "Turn goals into clear and achievable steps.",
+      "Observe your emotions without judgment.",
+      "Do not attribute illness or adverse events to a person’s thoughts."
+    ]
+  },
+  "akilli-yatirimci": {
+    "title": "The Intelligent Investor",
+    "genre": "Financial literacy",
+    "intro": "A classic on value investing, margin of safety, market psychology and long-term investment discipline.",
+    "body": "<p>Imagine having savings but not knowing where or how to invest them.<br>The stock market feels intimidating, cryptocurrencies seem complicated and investment funds may be difficult to evaluate.<br>What if you had a guide to help you think through these uncertainties?</p>\n<p>Benjamin Graham’s <em>The Intelligent Investor</em> offers such a framework.<br>A foundational work in finance, it addresses not only investment techniques but also <strong>the temperament and discipline of investors.</strong></p>\n<p><strong>Intelligent investing involves managing risk rather than pursuing profit alone.</strong></p>\n<p>From the opening chapters, Graham distinguishes between investment and speculation:</p>\n<p><strong>Investor:</strong> Evaluates value and risk through analysis, aiming to protect capital and earn an adequate return.</p>\n<p><strong>Speculator:</strong> Seeks gains from uncertain price movements, sometimes relying heavily on short-term expectations and market sentiment.</p>\n<p><strong>Patience and disciplined judgment can be valuable when other market participants act impulsively.</strong></p>\n<p>For Graham, investing involves paying attention to a company’s estimated underlying value rather than reacting to every daily fluctuation in its share price.</p>\n<p>Graham personifies the stock market as an imaginary business partner called <strong>Mr. Market.</strong></p>\n<p>– His mood changes from day to day.<br>– Sometimes he offers to sell shares at very high prices.<br>– At other times he offers surprisingly low prices.<br>– His quotations can reflect extreme and inconsistent sentiment.</p>\n<p>Your task is not to imitate his mood but to <strong>evaluate whether his offers represent worthwhile opportunities.</strong></p>\n<p><strong>Market quotations are tools for investors, not instructions they must obey.</strong></p>\n<p>One of the most important concepts in the book is the <strong>margin of safety.</strong></p>\n<p>When evaluating a potential stock investment:</p>\n<p>– Seek a reasonable gap between the market price and your estimate of intrinsic value.<br>– Such a gap can provide a cushion against errors or adverse developments.<br>– It may reduce certain risks, although losses remain possible.</p>\n<p><strong>A disciplined investor considers the possibility of loss as carefully as the possibility of profit.</strong></p>\n<p>Graham identifies two broad types of investors:</p>\n<p><strong>Defensive investor:</strong><br>– Prefers simplicity and manageable risk.<br>– Has limited time for detailed analysis.<br>– May favor diversified investments and high-quality bonds.<br>– Values a balanced portfolio and emotional discipline.</p>\n<p><strong>Enterprising investor:</strong><br>– Conducts extensive research.<br>– Examines individual securities in detail.<br>– Seeks potentially undervalued opportunities.<br>– Devotes time and effort to analysis.<br>– Maintains discipline despite market fluctuations.</p>\n<p>Every investor should consider their financial circumstances, risk tolerance and ability to withstand potential losses.</p>\n<p>Graham encourages investors to focus on a company’s financial strength rather than its popularity.</p>\n<p>Relevant considerations may include:</p>\n<p>– Balance-sheet strength<br>– A history of earnings<br>– Dividend history where applicable<br>– Debt relative to equity<br>– Market price compared with estimated intrinsic value</p>\n<p><strong>Value, rather than price alone, is central to Graham’s investment philosophy.</strong></p>\n<p>Graham emphasizes that one of the most important elements of investing is <strong>emotional discipline.</strong></p>\n<p>– Recognize the effects of fear and greed.<br>– Avoid following the crowd blindly.<br>– Base decisions on research rather than headlines.<br>– Avoid impulsive purchases and panic selling.<br>– Consider capital preservation alongside return objectives.</p>\n<p><strong>Your own reactions to market movements can be a significant source of investment risk.</strong></p>\n<p>A disciplined long-term investor:<br>– Allows time for an investment strategy to develop.<br>– Understands the potential effects of compounding.<br>– Acts with patience and a considered plan.<br>– Evaluates long-term performance rather than every daily price change.</p>\n<p><strong>Financial security is often built through sustained, thoughtful decisions over time, rather than overnight gains.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Investment and Speculation: Understanding the Difference"
+      ],
+      [
+        8,
+        "Mr. Market: An Emotional Business Partner"
+      ],
+      [
+        12,
+        "Margin of Safety: A Cushion Against Risk"
+      ],
+      [
+        16,
+        "Defensive and Enterprising Investors"
+      ],
+      [
+        20,
+        "Stock Selection: Look Beyond Popularity"
+      ],
+      [
+        24,
+        "Managing Emotional Reactions to the Market"
+      ],
+      [
+        27,
+        "Long-Term Thinking: Building Financial Security"
+      ]
+    ],
+    "ideas": [
+      [
+        "Investment and speculation",
+        "Distinguish long-term analysis of value and risk from short-term price expectations."
+      ],
+      [
+        "Mr. Market",
+        "Do not make market fluctuations the sole basis of your decisions."
+      ],
+      [
+        "Margin of safety",
+        "Consider the difference between price and estimated intrinsic value."
+      ],
+      [
+        "Discipline",
+        "Prioritize research and risk management in investment decisions."
+      ]
+    ],
+    "lessons": [
+      "Examine financial strength and risks before investing.",
+      "Avoid emotional and rushed decisions.",
+      "Consider diversification and your long-term goals."
+    ]
+  },
+  "yabanci": {
+    "title": "The Stranger",
+    "genre": "Philosophical novel",
+    "intro": "A novel about Meursault’s alienation, conflict with society, trial and the philosophy of the absurd.",
+    "body": "<p><strong>Can someone appear indifferent to the death of their mother?</strong><br>Can a person commit murder and describe the oppressive glare of the sun as part of the experience?</p>\n<p>Albert Camus’s <em>The Stranger</em> tells the story of a man alienated from society, conventional meaning and perhaps his own existence.<br>The novel examines this alienation alongside the consequences of a grave crime.</p>\n<p>The protagonist, <strong>Meursault,</strong> is a French Algerian living in colonial Algeria.<br>His mother has died.<br>He does not express grief in the conventional way expected by those around him.</p>\n<p><strong>The novel opens with Meursault reporting his mother’s death and expressing uncertainty about its exact date.</strong></p>\n<p>Other people find his behavior troubling because society has established expectations about how grief should be expressed.<br>Meursault does not convincingly perform the emotional roles demanded of him, and he becomes an outsider.</p>\n<p>Meursault approaches love, death and religion with an apparent detachment.<br>The novel invites us to consider whether this reflects emotional distance, unusual honesty or a combination of both.</p>\n<p>When Marie asks whether he loves her, he does not offer the reassuring answer she might expect and expresses uncertainty about his feelings.</p>\n<p>His behavior surrounding his mother’s funeral similarly fails to conform to social expectations.</p>\n<p>His responses can be read as a refusal to manufacture emotions or meanings he does not experience.</p>\n<p>During an encounter on a beach, Meursault kills an Arab man who remains unnamed in the novel.<br>The event is narrated through Meursault’s immediate physical sensations, including the intense heat and glare of the sun.</p>\n<p><strong>The narration emphasizes sensory experience rather than supplying a convincing moral justification for the killing.</strong></p>\n<p>The murder becomes central to the novel’s examination of absurdity and responsibility.<br>Its philosophical significance does not remove Meursault’s responsibility for taking another person’s life.</p>\n<p>Meursault is put on trial.<br>Alongside the homicide, the prosecution places considerable emphasis on his behavior at his mother’s funeral.</p>\n<p>He is judged not only for the crime but also for failing to display the emotions society expects.<br>The novel examines how unconventional conduct can shape perceptions of a defendant’s character.</p>\n<p><strong>The judicial proceedings expose tensions among legal responsibility, religious expectations and judgments about personal character.</strong></p>\n<p>Meursault is sentenced to death.<br>While awaiting execution, he confronts mortality and the absence of an objectively guaranteed meaning to life.<br>His reflections bring him toward acceptance of the world’s indifference.</p>\n<p><strong>He begins to accept that the universe does not necessarily provide the answers human beings seek.</strong></p>\n<p>His final reflections suggest a kind of existential clarity, though they do not erase the harm he has caused or the consequences he faces.</p>\n<p>Camus’s philosophy of the absurd is central to the novel:<br>– Human beings seek meaning and coherence.<br>– The world does not necessarily answer that demand.<br>– The tension between the two gives rise to the absurd.</p>\n<p><em>The Stranger</em> explores what it means to confront this tension.<br>Meursault does not discover a universal purpose, and he refuses to pretend that such an answer has been given to him.</p>\n<p><strong>The novel invites readers to examine how one might live with uncertainty and the absence of predetermined meaning.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "Meursault: A Man Outside Social Expectations"
+      ],
+      [
+        5,
+        "Indifference or Honesty?"
+      ],
+      [
+        9,
+        "The Killing and the Absurd"
+      ],
+      [
+        12,
+        "The Trial: Crime and Social Judgment"
+      ],
+      [
+        15,
+        "Confronting Death and the Absence of Guaranteed Meaning"
+      ],
+      [
+        18,
+        "Camus’s Message: Living with the Absurd"
+      ]
+    ],
+    "ideas": [
+      [
+        "Alienation",
+        "Meursault lives in a way that conflicts with social expectations."
+      ],
+      [
+        "Emotions",
+        "The novel questions expectations about how people should express their feelings."
+      ],
+      [
+        "Judgment",
+        "The trial raises questions about social norms as well as criminal responsibility."
+      ],
+      [
+        "The absurd",
+        "Camus explores the tension between the human search for meaning and the silence of the world."
+      ]
+    ],
+    "lessons": [
+      "Do not judge people solely by how they express emotions.",
+      "Examine social expectations critically.",
+      "Distinguish the consequences of actions from philosophical interpretations."
+    ]
   }
 };
