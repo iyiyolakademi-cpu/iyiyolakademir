@@ -21,6 +21,7 @@
 @keyframes iya-particle{0%{opacity:0;transform:translate(-50%,-50%) scale(.4)}15%{opacity:1}75%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--rot))}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.fx{display:none}}
 .bar .bar-tools{display:flex;align-items:center;justify-self:end;grid-column:3;grid-row:1;gap:12px}.bar .sound{width:34px;min-height:40px;display:grid;place-items:center;padding:0;flex:none}.bar .sound svg{width:20px;height:20px}.bar .sound[aria-pressed="false"] .sound-waves{display:none}.bar .sound[aria-pressed="true"] .sound-off{display:none}.bar h1{grid-row:1}.bar #back{grid-row:1;grid-column:1}@media(max-width:360px){.bar{padding-left:10px;padding-right:10px}.bar .bar-tools{gap:5px}.bar h1{font-size:17px}.bar .today{font-size:12px}}
+html[lang=en] .bar h1{font-size:18px} @media(max-width:360px){html[lang=en] .bar h1{font-size:16px}.actions{gap:12px}}
 </style></head><body>
 <div class="app"><header class="bar"><button id="back" type="button" hidden><svg viewBox="0 0 24 24"><path d="m15 4-8 8 8 8"/></svg>Geri</button><h1 id="title">Yapılacaklar</h1><div class="bar-tools"><button class="today" id="today" type="button">Bugün</button><button class="sound" id="sound" type="button" aria-pressed="true" aria-label="Görev seslerini kapat" title="Görev seslerini kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><g class="sound-waves"><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></g><g class="sound-off"><path d="m16 9 6 6m0-6-6 6"/></g></svg></button></div></header><div class="progress" id="progress" role="progressbar" aria-label="Görev ilerlemesi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><div class="progress-fill" id="progressFill"></div></div><div class="warning" id="warning" hidden>Kalıcı kayıt kullanılamıyor. Görevler bu oturumda saklanır.</div><main id="content" class="content"></main><button type="button" class="fab" id="add" aria-label="Görev ekle"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="toast" id="toast" role="status" hidden></div></div>
 <div class="overlay" id="overlay" hidden><section class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"><h2 id="dialogTitle"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v12M6 12h12"/></svg><span id="dialogText">Görev Ekle</span></h2><input class="field" id="taskName" placeholder="Başlık" aria-label="Görev başlığı" maxlength="200" autocomplete="off" enterkeyhint="done"><div class="priority" role="group" aria-label="Öncelik"><span>Öncelik</span><button type="button" class="option high" data-priority="high" aria-label="Yüksek" aria-pressed="false"></button><button type="button" class="option medium" data-priority="medium" aria-label="Orta" aria-pressed="true"></button><button type="button" class="option low" data-priority="low" aria-label="Düşük" aria-pressed="false"></button></div><p class="error" id="error" role="alert" hidden>Bir görev başlığı yaz.</p><div class="actions"><button id="remove" type="button" hidden>Sil</button><button id="cancel" type="button">İptal</button><button id="save" type="button">Ekle</button></div></section></div>
@@ -29,6 +30,45 @@
 'use strict';
 var days=['Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi','Pazar'],key='iya-todo-weekdays-v1',tasks={},day=null,editing=null,priority='medium',timer,focusBefore;
 function el(id){return document.getElementById(id);}
+var languageKey='iya-language',language='tr',lastToast=null;
+var translations=Object.freeze({"Pazartesi":"Monday","Salı":"Tuesday","Çarşamba":"Wednesday","Perşembe":"Thursday","Cuma":"Friday","Cumartesi":"Saturday","Pazar":"Sunday","Yapılacaklar":"To-Do List","Geri":"Back","Bugün":"Today","Görev seslerini kapat":"Mute task sounds","Görev seslerini aç":"Enable task sounds","Görev ilerlemesi":"Task progress","Kalıcı kayıt kullanılamıyor. Görevler bu oturumda saklanır.":"Persistent storage is unavailable. Tasks are saved for this session only.","Görev ekle":"Add task","Görev Ekle":"Add Task","Görevi Düzenle":"Edit Task","Başlık":"Title","Görev başlığı":"Task title","Öncelik":"Priority","Yüksek":"High","Orta":"Medium","Düşük":"Low","Bir görev başlığı yaz.":"Enter a task title.","Sil":"Delete","İptal":"Cancel","Ekle":"Add","Kaydet":"Save","Henüz görev yok":"No tasks yet","Sağ alttaki + butonuyla görev ekle.":"Tap the + button below to add a task.","Tüm görevler tamamlandı!":"All tasks completed!","Görevi düzenle":"Edit task","Görev güncellendi":"Task updated","Notunuz eklendi":"Task added","Görev bu oturuma eklendi":"Task saved for this session","Görev silindi":"Task deleted","Görev bu oturumda güncellendi":"Task updated for this session","Görev bu oturumda silindi":"Task deleted for this session"});
+function initialLanguage(){
+ try{var explicit=new URLSearchParams(location.search).get('lang');if(explicit==='tr'||explicit==='en')return explicit;}catch(e){}
+ try{var parentLang=window.parent!==window&&window.parent.IYALanguage&&window.parent.IYALanguage.get();if(parentLang==='tr'||parentLang==='en')return parentLang;}catch(e){}
+ try{var saved=localStorage.getItem(languageKey);if(saved==='tr'||saved==='en')return saved;}catch(e){}
+ return /^en(?:-|$)/i.test(navigator.language||'')?'en':'tr';
+}
+language=initialLanguage();
+function t(text){return language==='en'&&Object.prototype.hasOwnProperty.call(translations,text)?translations[text]:text;}
+function translationsForEdit(){return t('Görevi düzenle');}
+function taskAction(task){return language==='en'?(task.done?'Mark incomplete: ':'Complete task: ')+task.title:task.title+' görevini '+(task.done?'geri al':'tamamla');}
+function dialogLanguage(){el('dialogText').textContent=t(editing?'Görevi Düzenle':'Görev Ekle');el('save').textContent=t(editing?'Kaydet':'Ekle');}
+function staticLanguage(){
+ document.documentElement.lang=language;
+ document.title=t('Yapılacaklar')+' | İyi Yol Akademi';
+ el('back').lastChild.nodeValue=t('Geri');
+ el('today').textContent=t('Bugün');
+ el('progress').setAttribute('aria-label',t('Görev ilerlemesi'));
+ el('warning').textContent=t('Kalıcı kayıt kullanılamıyor. Görevler bu oturumda saklanır.');
+ el('add').setAttribute('aria-label',t('Görev ekle'));
+ el('taskName').placeholder=t('Başlık');el('taskName').setAttribute('aria-label',t('Görev başlığı'));
+ var group=document.querySelector('.priority');group.setAttribute('aria-label',t('Öncelik'));group.querySelector('span').textContent=t('Öncelik');
+ var priorityNames={high:'Yüksek',medium:'Orta',low:'Düşük'};
+ document.querySelectorAll('[data-priority]').forEach(function(b){b.setAttribute('aria-label',t(priorityNames[b.dataset.priority]));b.title=t(priorityNames[b.dataset.priority]);});
+ el('error').textContent=t('Bir görev başlığı yaz.');
+ el('remove').textContent=t('Sil');el('cancel').textContent=t('İptal');
+ dialogLanguage();syncSound();
+ if(lastToast&&!el('toast').hidden)el('toast').textContent=t(lastToast);
+}
+function changeLanguage(code){
+ if((code!=='tr'&&code!=='en')||code===language)return;
+ var c=el('content'),scroll=c.scrollTop;
+ language=code;staticLanguage();render();c.scrollTop=scroll;
+}
+window.addEventListener('iya-language-change',function(e){changeLanguage(e.detail&&e.detail.language);});
+window.addEventListener('storage',function(e){if(e.key===languageKey)changeLanguage(e.newValue);});
+window.addEventListener('pageshow',function(){try{var p=window.parent!==window&&window.parent.IYALanguage;if(p)changeLanguage(p.get());}catch(e){}});
+
 function today(){return days[(new Date().getDay()+6)%7];}
 function make(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;if(tag==='button')n.type='button';return n;}
 days.forEach(function(d){tasks[d]=[];});
@@ -37,7 +77,7 @@ function saveStorage(){try{localStorage.setItem(key,JSON.stringify(tasks));retur
 // Original short synthesized UI sounds, with no external audio requests.
 var soundKey='iya-todo-sounds-v1',soundEnabled=true,audioContext=null,voices=[],soundSequence=0;
 try{soundEnabled=localStorage.getItem(soundKey)!=='off';}catch(e){}
-function syncSound(){var b=el('sound');b.setAttribute('aria-pressed',String(soundEnabled));var t=soundEnabled?'Görev seslerini kapat':'Görev seslerini aç';b.setAttribute('aria-label',t);b.title=t;}
+function syncSound(){var b=el('sound');b.setAttribute('aria-pressed',String(soundEnabled));var label=t(soundEnabled?'Görev seslerini kapat':'Görev seslerini aç');b.setAttribute('aria-label',label);b.title=label;}
 function stopSounds(){soundSequence++;voices.slice().forEach(function(v){try{v.stop();}catch(e){}});voices=[];}
 function playSound(kind){
  if(!soundEnabled||document.hidden)return;
@@ -53,7 +93,7 @@ function playSound(kind){
 el('sound').addEventListener('click',function(){soundEnabled=!soundEnabled;try{localStorage.setItem(soundKey,soundEnabled?'on':'off');}catch(e){}syncSound();if(soundEnabled)playSound('added');else stopSounds();});
 document.addEventListener('visibilitychange',function(){if(document.hidden)stopSounds();});window.addEventListener('pagehide',stopSounds);
 syncSound();
-function notify(msg){clearTimeout(timer);el('toast').textContent=msg;el('toast').hidden=false;timer=setTimeout(function(){el('toast').hidden=true;},1700);}
+function notify(msg){clearTimeout(timer);lastToast=msg;el('toast').textContent=t(msg);el('toast').hidden=false;timer=setTimeout(function(){el('toast').hidden=true;},1700);}
 function reduced(){return window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;}
 function progress(){
  var total=day?tasks[day].length:0, done=day?tasks[day].filter(function(t){return t.done;}).length:0,pct=total?Math.round(done/total*100):0;
@@ -79,29 +119,29 @@ function reorder(){
  rows.forEach(function(n,i){var delta=before[i]-n.getBoundingClientRect().top;if(delta&&typeof n.animate==='function')n.animate([{transform:'translateY('+delta+'px)'},{transform:'translateY(0)'}],{duration:280,easing:'cubic-bezier(.2,.75,.25,1)'});});
 }
 function render(addedId){
- var c=el('content');c.textContent='';el('title').textContent=day||'Yapılacaklar';el('back').hidden=!day;el('today').hidden=!!day;progress();
- if(!day){days.forEach(function(d){var b=make('button','day'),count=tasks[d].filter(function(t){return t.done;}).length;b.appendChild(make('strong','',d));b.appendChild(make('span','count',tasks[d].length?count+'/'+tasks[d].length:d===today()?'Bugün':''));b.appendChild(make('span','arrow','›'));b.addEventListener('click',function(){openDay(d);});c.appendChild(b);});return;}
- if(!tasks[day].length){var e=make('div','empty');e.appendChild(make('b','','Henüz görev yok'));e.appendChild(make('span','','Sağ alttaki + butonuyla görev ekle.'));c.appendChild(e);return;}
- tasks[day].filter(function(t){return !t.done;}).concat(tasks[day].filter(function(t){return t.done;})).forEach(function(t){var row=make('div','task '+t.priority+(t.done?' done':'')),check=make('button','task-check'),label=make('button','label'),more=make('button','more','⋯');label.appendChild(make('span','label-text',t.title));row.dataset.taskId=t.id;if(t.id===addedId)row.classList.add('enter');check.setAttribute('aria-pressed',String(t.done));check.setAttribute('aria-label',t.title+' görevini '+(t.done?'geri al':'tamamla'));check.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>';var pressTimer,pressStart,pressed=false;
- function toggle(){if(pressed){pressed=false;return;}if(!el('overlay').hidden)return;var rect=check.getBoundingClientRect();t.done=!t.done;saveStorage();row.classList.toggle('done',t.done);check.setAttribute('aria-pressed',String(t.done));check.setAttribute('aria-label',t.title+' görevini '+(t.done?'geri al':'tamamla'));progress();if(t.done){motion(row,'pop');var all=tasks[day].every(function(x){return x.done;});playSound(all?'all':'completed');particles(rect,all);if(all)notify('Tüm görevler tamamlandı!');}reorder();}
+ var c=el('content');c.textContent='';el('title').textContent=t(day||'Yapılacaklar');el('back').hidden=!day;el('today').hidden=!!day;progress();
+ if(!day){days.forEach(function(d){var b=make('button','day'),count=tasks[d].filter(function(t){return t.done;}).length;b.appendChild(make('strong','',t(d)));b.appendChild(make('span','count',tasks[d].length?count+'/'+tasks[d].length:d===today()?t('Bugün'):''));b.appendChild(make('span','arrow','›'));b.addEventListener('click',function(){openDay(d);});c.appendChild(b);});return;}
+ if(!tasks[day].length){var e=make('div','empty');e.appendChild(make('b','',t('Henüz görev yok')));e.appendChild(make('span','',t('Sağ alttaki + butonuyla görev ekle.')));c.appendChild(e);return;}
+ tasks[day].filter(function(t){return !t.done;}).concat(tasks[day].filter(function(t){return t.done;})).forEach(function(t){var row=make('div','task '+t.priority+(t.done?' done':'')),check=make('button','task-check'),label=make('button','label'),more=make('button','more','⋯');label.appendChild(make('span','label-text',t.title));row.dataset.taskId=t.id;if(t.id===addedId)row.classList.add('enter');check.setAttribute('aria-pressed',String(t.done));check.setAttribute('aria-label',taskAction(t));check.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 6"/></svg>';var pressTimer,pressStart,pressed=false;
+ function toggle(){if(pressed){pressed=false;return;}if(!el('overlay').hidden)return;var rect=check.getBoundingClientRect();t.done=!t.done;saveStorage();row.classList.toggle('done',t.done);check.setAttribute('aria-pressed',String(t.done));check.setAttribute('aria-label',taskAction(t));progress();if(t.done){motion(row,'pop');var all=tasks[day].every(function(x){return x.done;});playSound(all?'all':'completed');particles(rect,all);if(all)notify('Tüm görevler tamamlandı!');}reorder();}
  function clearPress(){clearTimeout(pressTimer);}
  label.addEventListener('pointerdown',function(e){if(e.button!==0)return;pressed=false;pressStart={x:e.clientX,y:e.clientY};pressTimer=setTimeout(function(){pressed=true;openDialog(t);},500);});
  label.addEventListener('pointermove',function(e){if(pressStart&&(Math.abs(e.clientX-pressStart.x)>9||Math.abs(e.clientY-pressStart.y)>9))clearPress();});
  ['pointerup','pointercancel','pointerleave'].forEach(function(name){label.addEventListener(name,clearPress);});
  label.addEventListener('contextmenu',function(e){e.preventDefault();clearPress();pressed=true;openDialog(t);});
- check.addEventListener('click',toggle);label.addEventListener('click',toggle);more.setAttribute('aria-label','Görevi düzenle');more.addEventListener('click',function(){openDialog(t);});row.appendChild(check);row.appendChild(label);row.appendChild(more);c.appendChild(row);});
+ check.addEventListener('click',toggle);label.addEventListener('click',toggle);more.setAttribute('aria-label',translationsForEdit());more.addEventListener('click',function(){openDialog(t);});row.appendChild(check);row.appendChild(label);row.appendChild(more);c.appendChild(row);});
 }
 function openDay(d){day=d;render();el('content').scrollTop=0;motion(el('content'),'page-forward');}
 function choose(p){priority=p;Array.prototype.forEach.call(document.querySelectorAll('[data-priority]'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-priority')===p));});}
-function openDialog(t){if(!day)openDay(today());focusBefore=document.activeElement;editing=t?t.id:null;el('dialogText').textContent=t?'Görevi Düzenle':'Görev Ekle';el('taskName').value=t?t.title:'';choose(t?t.priority:'medium');el('save').textContent=t?'Kaydet':'Ekle';el('remove').hidden=!t;el('error').hidden=true;el('overlay').hidden=false;el('taskName').focus();}
-function closeDialog(){el('taskName').blur();el('overlay').hidden=true;editing=null;if(focusBefore&&document.documentElement.contains(focusBefore))focusBefore.focus();}
+function openDialog(t){if(!day)openDay(today());focusBefore=document.activeElement;editing=t?t.id:null;dialogLanguage();el('taskName').value=t?t.title:'';choose(t?t.priority:'medium');el('remove').hidden=!t;el('error').hidden=true;el('overlay').hidden=false;el('taskName').focus();}
+function closeDialog(){el('taskName').blur();el('overlay').hidden=true;editing=null;if(focusBefore&&document.documentElement.contains(focusBefore))focusBefore.focus();else el('add').focus();}
 function submit(){
  if(el('overlay').hidden)return;
  var title=el('taskName').value.trim();if(!title){el('error').hidden=false;el('taskName').focus();return;}
  if(!day)day=today();
  var wasEdit=!!editing,addedId=null;
  if(wasEdit){var task=tasks[day].filter(function(t){return t.id===editing;})[0];if(!task)return;task.title=title;task.priority=priority;}else{addedId=Date.now().toString(36)+Math.random().toString(36).slice(2);tasks[day].push({id:addedId,title:title,priority:priority,done:false});}
- var persisted=saveStorage();if(!wasEdit)playSound('added');closeDialog();render(addedId);notify(persisted?(wasEdit?'Görev güncellendi':'Notunuz eklendi'):'Görev bu oturuma eklendi');
+ var persisted=saveStorage();if(!wasEdit)playSound('added');closeDialog();render(addedId);notify(persisted?(wasEdit?'Görev güncellendi':'Notunuz eklendi'):(wasEdit?'Görev bu oturumda güncellendi':'Görev bu oturuma eklendi'));
 }
 el('back').addEventListener('click',function(){day=null;render();el('content').scrollTop=0;motion(el('content'),'page-back');});
 el('today').addEventListener('click',function(){openDay(today());});
@@ -111,9 +151,9 @@ el('save').addEventListener('click',submit);
 el('taskName').addEventListener('input',function(){el('error').hidden=true;});
 el('taskName').addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.isComposing){e.preventDefault();submit();}});
 Array.prototype.forEach.call(document.querySelectorAll('[data-priority]'),function(b){b.addEventListener('click',function(){choose(b.getAttribute('data-priority'));});});
-el('remove').addEventListener('click',function(){if(!editing||!day)return;var id=editing,d=day,row=Array.prototype.slice.call(el('content').querySelectorAll('.task')).filter(function(n){return n.dataset.taskId===id;})[0];tasks[d]=tasks[d].filter(function(t){return t.id!==id;});saveStorage();closeDialog();if(row&&!reduced()){row.classList.add('removing');setTimeout(function(){if(day===d&&row.isConnected){row.remove();if(!tasks[d].length)render();else progress();}},230);}else render();progress();notify('Görev silindi');});
+el('remove').addEventListener('click',function(){if(!editing||!day)return;var id=editing,d=day,row=Array.prototype.slice.call(el('content').querySelectorAll('.task')).filter(function(n){return n.dataset.taskId===id;})[0];tasks[d]=tasks[d].filter(function(t){return t.id!==id;});var persisted=saveStorage();closeDialog();if(row&&!reduced()){row.classList.add('removing');setTimeout(function(){if(day===d&&row.isConnected){row.remove();if(!tasks[d].length)render();else progress();}},230);}else render();progress();notify(persisted?'Görev silindi':'Görev bu oturumda silindi');});
 el('overlay').addEventListener('click',function(e){if(e.target===el('overlay'))closeDialog();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!el('overlay').hidden)closeDialog();});
-render();
+staticLanguage();render();
 })();
 </script></body></html>
