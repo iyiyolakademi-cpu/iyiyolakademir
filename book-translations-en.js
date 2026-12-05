@@ -3581,5 +3581,281 @@ window.IYABookEnglish = {
       "Treat yourself kindly when evaluating criticism.",
       "Practice accepting minor setbacks that you cannot control."
     ]
+  },
+  "insan-dogasinin-yasalari": {
+    "title": "The Laws of Human Nature",
+    "genre": "Human behavior and personal development",
+    "intro": "Robert Greene’s perspectives on human behavior, emotions, self-awareness and relationships. This summary presents selected themes from the book.",
+    "body": "<p>Understanding other people is an important part of understanding life.<br>Many difficulties in business, relationships, friendships and family life involve misunderstandings about human behavior.</p>\n<p>In <em>The Laws of Human Nature</em>, Robert Greene examines recurring patterns that influence human conduct.<br>His observations invite readers to consider a central idea:</p>\n<p><strong>Understanding people need not be about controlling them; it can help us protect ourselves and develop more thoughtful relationships.</strong></p>\n<p>Greene proposes a series of broad patterns in human nature.<br>Recognizing these patterns may help people identify manipulative behavior and make more considered decisions in their relationships.</p>\n<p>Emotions often influence decisions more than we realize.<br>Even apparently rational choices may be shaped by anger, envy, pride or fear.<br>These feelings can become powerful motivations behind human behavior.</p>\n<p>Greene encourages readers to observe emotional and behavioral cues alongside spoken words.<br>Facial expressions, tone and conduct may provide useful context, but none reliably reveals hidden intentions on its own.</p>\n<p>People often consider their own interests when making decisions.<br>Apparently generous actions may involve a mixture of personal motivations and genuine concern for others.</p>\n<p>Recognizing this possibility does not mean distrusting everyone.<br>It means approaching relationships realistically and trying to understand people as they are rather than as we wish them to be.</p>\n<p>People sometimes present a carefully managed image of themselves to gain social acceptance.<br>Polite language, smiles and apparent modesty can serve different purposes depending on the situation.</p>\n<p>Observing someone over time may help reveal inconsistencies between their words and actions.<br>Greene advises against relying entirely on first impressions.</p>\n<p>Envy is one of the emotions Greene examines closely.<br>People may find it difficult to acknowledge their envy, even when it influences their behavior.</p>\n<p>Mockery, dismissive remarks and passive-aggressive behavior can sometimes accompany envy, although they may have other explanations.</p>\n<p>Greene recommends caution around patterns of persistent resentment or hostility.<br>Envy can damage relationships when it develops into harmful behavior.</p>\n<p>Success can influence a person’s sense of importance.<br>Someone who becomes excessively proud may stop recognizing mistakes or listening to feedback, increasing the likelihood of setbacks.</p>\n<p>Greene identifies grandiosity as a significant danger.<br>More sustainable confidence can develop through <strong>humility and a willingness to keep learning.</strong></p>\n<p>Understanding people should support honest communication rather than manipulation.<br>Instead of imposing your views, try to understand the other person’s perspective.</p>\n<p><strong>Taking another person’s feelings and concerns seriously can help establish genuine understanding.</strong></p>\n<p>Throughout the book, Greene also examines difficult aspects of human nature.</p>\n<p><strong>Self-absorption, greed, envy and fear</strong> may appear to varying degrees in human behavior.<br>Recognizing such tendencies can help us respond thoughtfully and maintain healthy boundaries.</p>\n<p>Greene’s purpose is not to encourage permanent suspicion or pessimism.<br>He presents awareness as a way to understand human conduct more clearly.</p>\n<p>The book also offers several lessons for personal development:</p>\n<p>Observe patterns of behavior rather than relying only on impressions.</p>\n<p>Allow trust to develop through experience without becoming excessively suspicious.</p>\n<p>Recognize your own vulnerabilities before judging those of others.</p>\n<p>Let success make you more thoughtful rather than more arrogant.</p>\n<p>Understanding human nature is not exclusively about other people.<br>We may also experience envy, anger, pride, fear and self-interest ourselves.</p>\n<p>Acknowledging our own tendencies can help us regulate them and understand other people with greater empathy.</p>\n<p>The book ultimately invites readers to consider:</p>\n<p>Human behavior contains recurring patterns, although individuals and circumstances differ.<br>Recognizing these patterns can encourage more conscious choices.</p>\n<p>Understanding people need not be an exercise in controlling them.<br>It can support self-protection, sound judgment and <strong>healthy, mutually respectful relationships.</strong></p>\n<p>Wisdom involves observing human behavior carefully, questioning assumptions and choosing how to respond.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "Selected Theme 1: The Power of Emotions"
+      ],
+      [
+        6,
+        "Selected Theme 2: Self-Interest"
+      ],
+      [
+        8,
+        "Selected Theme 3: Social Masks"
+      ],
+      [
+        10,
+        "Selected Theme 4: Envy"
+      ],
+      [
+        13,
+        "Selected Theme 5: Pride and Grandiosity"
+      ],
+      [
+        15,
+        "Selected Theme 6: Persuasion and Communication"
+      ],
+      [
+        17,
+        "The Darker Aspects of Human Nature"
+      ],
+      [
+        20,
+        "Personal Development and Self-Awareness"
+      ]
+    ],
+    "ideas": [
+      [
+        "Emotions",
+        "Notice the emotions that may influence decisions."
+      ],
+      [
+        "Self-interest and masks",
+        "Evaluate people’s behavior in context."
+      ],
+      [
+        "Pride",
+        "Remain open to learning and feedback."
+      ],
+      [
+        "Communication",
+        "Try to understand the other person’s perspective."
+      ]
+    ],
+    "lessons": [
+      "Examine your own behavior as well.",
+      "Avoid making definitive assumptions about other people’s intentions.",
+      "Maintain honesty and mutual respect in relationships."
+    ]
+  },
+  "hayat-icin-12-kural": {
+    "title": "12 Rules for Life: An Antidote to Chaos",
+    "genre": "Life and responsibility",
+    "intro": "A summary of the author’s twelve principles concerning order, responsibility, honesty and the search for meaning.",
+    "body": "<p>Life often appears complicated, uncertain and beyond our control.<br>We move between order and chaos, facing difficulties, suffering and responsibilities that can leave us exhausted.</p>\n<p>In <em>12 Rules for Life</em>, Jordan B. Peterson offers a guide for navigating this complexity.</p>\n<p>Peterson argues that people can benefit from establishing order, pursuing meaningful goals and taking responsibility amid uncertainty.<br>He presents twelve principles intended to support this process.</p>\n<p>In the first rule, Peterson discusses posture and the attitude with which we confront life.<br>Standing upright can communicate confidence and readiness, both to ourselves and to others.</p>\n<p>He uses the behavior of lobsters as an analogy for status and posture.<br>The comparison illustrates his argument, rather than establishing that posture alone determines human strength or social success.</p>\n<p>People sometimes take better care of others than they do of themselves.<br>Peterson encourages readers to extend to themselves the same care and consideration they would offer someone for whom they feel responsible.</p>\n<p>The people around us influence our experiences.<br>Relationships characterized by persistent hostility may undermine well-being, while supportive friendships can encourage constructive development.</p>\n<p>Constant comparison with others can contribute to dissatisfaction.<br>Peterson proposes using your own past progress as a more meaningful reference point, noticing gradual improvements rather than trying to surpass everyone else.</p>\n<p>Children benefit from affection alongside consistent, age-appropriate boundaries.<br>Peterson discusses parental responsibility for guiding behavior and helping children develop social skills, without suggesting that discipline requires harsh punishment.</p>\n<p>Criticizing others can be easier than examining our own habits.<br>Peterson urges readers to address problems within their influence before assuming they know how to resolve every problem in the wider world.</p>\n<p>Life should involve more than immediate convenience or gratification.<br>Peterson emphasizes the pursuit of meaningful commitments, which may provide direction even when circumstances become difficult.</p>\n<p>Dishonesty can undermine trust and create contradictions in our lives.<br>Peterson argues that speaking truthfully, even when uncomfortable, can help establish a more dependable foundation for relationships and decisions.</p>\n<p>Listening creates opportunities to learn.<br>Other people may possess knowledge or experience we lack, so remaining open to their perspectives is more useful than assuming we already understand everything.</p>\n<p>Vague communication can contribute to confusion and unresolved problems.<br>Expressing yourself precisely can clarify your thoughts, communicate needs and make disagreements easier to address.</p>\n<p>Peterson uses skateboarding to discuss the importance of allowing children to explore, practice skills and encounter manageable challenges.<br>Age-appropriate independence and reasonable safety precautions can coexist.</p>\n<p>This rule addresses hardship, loss and suffering.<br>Small moments of pleasure or connection, such as spending time with an animal, can offer comfort amid difficult experiences.</p>\n<p>Taken together, Peterson’s twelve rules propose ways of establishing order amid uncertainty.</p>\n<p>They emphasize responsibility, honest communication, meaningful pursuits and the effort to respond constructively to challenges.</p>\n<p>The book presents order as a useful foundation for navigating the complexity of modern life.</p>\n<p>At the same time, Peterson describes uncertainty as a possible source of creativity and discovery.<br>His wider argument emphasizes finding a workable balance between stability and the unknown.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "1. Stand upright with confidence"
+      ],
+      [
+        5,
+        "2. Care for yourself as you would care for someone entrusted to you"
+      ],
+      [
+        6,
+        "3. Choose friends who support your well-being"
+      ],
+      [
+        7,
+        "4. Measure your progress against your own past"
+      ],
+      [
+        8,
+        "5. Guide children with care and appropriate boundaries"
+      ],
+      [
+        9,
+        "6. Address your own problems before criticizing the world"
+      ],
+      [
+        10,
+        "7. Pursue meaning rather than immediate convenience"
+      ],
+      [
+        11,
+        "8. Speak honestly and avoid deception"
+      ],
+      [
+        12,
+        "9. Listen as though others may know something you do not"
+      ],
+      [
+        13,
+        "10. Communicate precisely"
+      ],
+      [
+        14,
+        "11. Allow children to explore manageable challenges"
+      ],
+      [
+        15,
+        "12. Appreciate small moments of comfort"
+      ],
+      [
+        16,
+        "Balancing Order and Chaos"
+      ]
+    ],
+    "ideas": [
+      [
+        "Responsibility",
+        "Focus on aspects of your life that you can influence."
+      ],
+      [
+        "Growth",
+        "Compare your progress with your own past."
+      ],
+      [
+        "Meaning",
+        "Choose according to your values rather than short-term convenience."
+      ],
+      [
+        "Listening",
+        "Remain open to learning from other people’s experiences."
+      ]
+    ],
+    "lessons": [
+      "Take care of yourself.",
+      "Communicate honestly and clearly.",
+      "Appreciate small moments of happiness."
+    ]
+  },
+  "seneca-ile-kahvalti": {
+    "title": "Breakfast with Seneca: A Stoic Guide to the Art of Living",
+    "genre": "Stoic philosophy",
+    "intro": "A guide to applying Stoic philosophy to daily life, valuing time, cultivating calm and living consciously.",
+    "body": "<p>How do you begin your mornings?<br>Do you struggle to get out of bed, or do you find something to appreciate about the new day?<br>Are you living deliberately, or simply being carried along by your routine?</p>\n<p>David Fideler’s <em>Breakfast with Seneca</em> introduces the practical relevance of Stoic philosophy to people navigating the pace of modern life.</p>\n<p>It does so through an accessible yet thoughtful approach, rather like a quiet morning coffee accompanied by a meaningful conversation.</p>\n<p>The book is more than a lesson in philosophy.<br>It invites readers to reconsider how they relate to everyday life.</p>\n<p>The way we begin a day can be an opportunity to examine our habits and intentions.</p>\n<p>– Repeatedly postponing the start of a task may reveal a habit worth examining, although fatigue and other circumstances also matter.<br>– Beginning the day with gratitude can be a conscious practice.</p>\n<p><strong>Each morning offers an opportunity to consider how you want to spend the day ahead.</strong></p>\n<p>This approach recalls a central observation from Seneca:</p>\n<p><strong>Life need not be experienced as short if we make thoughtful use of the time available to us.</strong></p>\n<p>Modern life can confront us with competing demands as soon as we wake:<br>– Notifications<br>– Unfinished work<br>– Worries about being late<br>– Comparisons on social media</p>\n<p>The book suggests meeting such pressures with a Stoic perspective:</p>\n<p>– Prepare yourself mentally for the day.<br>– Identify what genuinely matters.<br>– Recognize that difficulties may arise, and consider how you can respond.</p>\n<p><strong>Even when external circumstances are unsettled, we can practice responding with greater composure.</strong></p>\n<p>The book centers on Seneca’s writings and presents Stoic insights, including ideas associated with Marcus Aurelius and Epictetus, in the context of contemporary life.</p>\n<p>These principles can be illustrated through ordinary situations:</p>\n<p><strong>Distinguish what you can influence.</strong><br>→ You may not control your manager’s conduct, but you can consider your own response and available options.</p>\n<p><strong>Use your time consciously.</strong><br>→ Examine whether your time on digital devices reflects your priorities.</p>\n<p><strong>Approach people with understanding rather than immediate judgment.</strong><br>→ Others may be facing difficulties that are not visible to you.</p>\n<p><strong>Remember that life is finite.</strong><br>→ Memento mori encourages appreciation of the present and thoughtful use of time.</p>\n<p>Stoic practice can extend beyond abstract reflection to the everyday habits through which we care for ourselves and express our values.</p>\n<p>– Eat breakfast attentively, when your circumstances allow.<br>– Make room for gratitude and quiet reflection.<br>– Begin the day with an intention rather than unnecessary haste.</p>\n<p><strong>Ordinary routines can become opportunities to practice awareness.</strong></p>\n<p>Stoicism can be approached not merely as a theoretical philosophy but as a collection of practical everyday exercises:</p>\n<p>– When a remark upsets you, pause before responding.<br>– When angry, consider writing down your thoughts privately before speaking.<br>– When anxious, identify the next manageable action.<br>– When comparing yourself with others online, remember that curated images do not tell the whole story.</p>\n<p><strong>Self-discipline involves choosing how to act rather than automatically following every impulse.</strong></p>\n<p>One of the central themes of the book is <strong>the irreversibility of time.</strong></p>\n<p>Minutes spent shopping, commuting or looking at screens are part of our finite lives.<br>Not every routine activity is wasted time, but it is worth noticing whether our habits serve what we value.</p>\n<p>Seneca’s reflections on time repeatedly return to this concern:</p>\n<p><strong>Time is a resource we cannot recover once it has passed, so it deserves deliberate attention.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "Every Morning Offers a Choice"
+      ],
+      [
+        9,
+        "Remaining Calm Amid Everyday Chaos"
+      ],
+      [
+        13,
+        "Living by Practical Stoic Principles"
+      ],
+      [
+        19,
+        "Wisdom at the Breakfast Table"
+      ],
+      [
+        22,
+        "Small Stoic Practices Throughout the Day"
+      ],
+      [
+        25,
+        "Time: A Precious Resource"
+      ]
+    ],
+    "ideas": [
+      [
+        "Beginning the day",
+        "Identify your priorities consciously."
+      ],
+      [
+        "Composure",
+        "Reflect on how you respond to difficulties."
+      ],
+      [
+        "Daily practice",
+        "Bring philosophy into everyday life through small actions."
+      ],
+      [
+        "Time",
+        "Devote your time to what you value."
+      ]
+    ],
+    "lessons": [
+      "Focus on actions you can influence.",
+      "Approach people with understanding.",
+      "Make room for awareness in your everyday habits."
+    ]
+  },
+  "hayvan-ciftligi": {
+    "title": "Animal Farm",
+    "genre": "Political allegory",
+    "intro": "A political allegory in which a rebellion inspired by equality gradually develops into a new system of oppression.",
+    "body": "<p><strong>A revolution…</strong><br>It begins with promises of freedom and grows through hope, only to return to a form of the oppression it opposed.<br>The animals reject human domination, yet their new rulers eventually adopt the very practices they once condemned.</p>\n<p>George Orwell’s <em>Animal Farm</em> is more than a fable.<br>It is a political allegory about leadership, institutions, propaganda and the concentration of power.<br>It asks why replacing rulers does not necessarily produce justice.</p>\n<p>The animals no longer want to labor under the control of the farmer.<br>Inspired by the possibility of a fairer existence, they rebel against human rule and establish their own community, Animal Farm.</p>\n<p>Their original principles emphasize:<br>– Equality among animals<br>– Opposition to human domination<br>– Solidarity among the farm’s inhabitants</p>\n<p>Over time, however, these principles are increasingly undermined.</p>\n<p>The contradiction is ultimately captured in the famous revised commandment: <strong>All animals are equal, but some animals are more equal than others.</strong></p>\n<p>The pigs, regarded as the farm’s most intellectually capable animals, assume leadership.<br>Under Napoleon, their authority becomes increasingly concentrated, and privileges reserved for the leadership replace the original commitment to equality.</p>\n<p><strong>The novel illustrates how promises of equality can be undermined when leaders use fear, propaganda and unchecked power to maintain control.</strong></p>\n<p><strong>Boxer,</strong> the loyal and hardworking horse, embodies the dedication of the farm’s laborers.<br>He responds to difficulties by promising to work harder.</p>\n<p>His devotion ultimately benefits a system that exploits him.<br>He rarely questions the leadership’s claims, and his loyalty is eventually betrayed.</p>\n<p>The novel examines how trust, limited information and persistent propaganda can make it difficult for people to recognize exploitation.</p>\n<p>The pigs alter written commandments, reinterpret rules and manipulate language.<br>As shared memory becomes less reliable, the leadership’s version of events increasingly replaces the original record.</p>\n<p>– Former enemies can become allies.<br>– Earlier events are reinterpreted to suit current political needs.<br>– Official claims are presented as unquestionable truths.</p>\n<p>This manipulation of language can be compared with the contradictory political slogans in Orwell’s <em>Nineteen Eighty-Four</em>, which similarly depict attempts to control independent thought.</p>\n<p><strong>Reader’s note:</strong> The three-part slogan about war, freedom and ignorance belongs to <em>Nineteen Eighty-Four</em>, not <em>Animal Farm</em>. The comparison concerns the theme of propaganda.</p>\n<p>At the end of the book, the animals can no longer distinguish the pigs from the human beings they once opposed.<br>The image exposes the corruption, privilege and repression that have overtaken their revolutionary ideals.</p>\n<p>The animals began by rebelling against exploitation.<br>Instead, they find themselves living under another authoritarian order, despite the change in leadership.</p>\n<p>Orwell also draws attention to the sheep, whose repeated slogans replace independent reflection.<br>Their unquestioning repetition makes it easier for the leadership to silence disagreement.</p>\n<p>The danger lies not only in authoritarian rulers but also in the social conditions that allow propaganda, unquestioned obedience and the suppression of criticism to flourish.</p>\n<p>The book resembles a simple fable while presenting a disturbing political warning.<br>When societies lose access to reliable accounts of their past, they become more vulnerable to repeated deception and renewed oppression.</p>\n<p><strong>Freedom and equality require more than promises; they require institutions, accountability and the ability to question authority.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "A Rebellion Inspired by Equality"
+      ],
+      [
+        6,
+        "Power, Privilege and Corruption"
+      ],
+      [
+        8,
+        "Boxer: Loyalty and Exploitation"
+      ],
+      [
+        11,
+        "Language as an Instrument of Propaganda"
+      ],
+      [
+        15,
+        "Pigs and Humans: The Final Transformation"
+      ],
+      [
+        17,
+        "The Danger of Unquestioning Obedience"
+      ],
+      [
+        19,
+        "Orwell’s Warning: Preserve Historical Memory"
+      ]
+    ],
+    "ideas": [
+      [
+        "Rebellion",
+        "The animals revolt in pursuit of a more equal society."
+      ],
+      [
+        "Power",
+        "Unchecked concentration of power undermines equality."
+      ],
+      [
+        "Propaganda",
+        "Changes to rules and language help distort reality."
+      ],
+      [
+        "Critical thinking",
+        "The novel criticizes unquestioning obedience and the loss of historical memory."
+      ]
+    ],
+    "lessons": [
+      "Question claims and examine their sources.",
+      "Value the accountability of those who hold power.",
+      "Uphold the principles of equality and justice."
+    ]
   }
 };
