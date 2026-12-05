@@ -1257,5 +1257,277 @@ window.IYABookEnglish = {
       "Respect boundaries in relationships.",
       "Approach yourself and others with understanding."
     ]
+  },
+  "bilincaltinin-gucu": {
+    "title": "The Power of Your Subconscious Mind",
+    "genre": "Belief and autosuggestion",
+    "intro": "Murphy's personal development approach to the subconscious, belief, prayer and autosuggestion.",
+    "body": "<p>What if, instead of fate alone, <strong>the messages you send to your subconscious mind influence the direction of your life?</strong><br>Why do you struggle to achieve the things you dream of?<br>Why do the same experiences seem to recur?</p>\n<p>In <em>The Power of Your Subconscious Mind</em>, Dr. Joseph Murphy argues that a person's destiny takes shape in their inner world. His perspective can be summarized as follows:</p>\n<p><strong>Life, in Murphy's view, reflects the subconscious mind.</strong><br>He suggests that it is not merely what you think, but what you deeply believe that shapes your experience.</p>\n<p>The book explores ways of transforming life through <strong>belief, prayer, autosuggestion, awareness and inner dialogue.</strong> It presents itself not merely as motivation, but as a method of training the mind.</p>\n<p>Murphy divides the mind into two principal parts:</p>\n<p><strong>Conscious mind:</strong> reasoning, analysis, decision-making and will.</p>\n<p><strong>Subconscious mind:</strong> beliefs, habits, automatic behavior and emotional reactions.</p>\n<p>In his metaphor, <strong>the conscious mind plants seeds in a garden.</strong><br>The subconscious accepts those seeds and nurtures them.<br>Whether the seeds are positive or negative, he believes that what you plant influences what grows.</p>\n<p>If you continually tell yourself <strong>“I can't succeed,” “I'm unlucky,” or “Nobody loves me,”</strong> Murphy believes that these messages can shape subconscious expectations and behavior. He portrays the subconscious as accepting rather than critically evaluating such messages.</p>\n<p>One of Murphy's strongest claims is that <strong>belief can turn thought into reality.</strong></p>\n<p>He regards belief not only as a religious concept but also as a mental force.</p>\n<p>He proposes that belief in health can encourage recovery.</p>\n<p>He suggests that belief in your ability to succeed can help you recognize possible paths forward.</p>\n<p>He associates a mindset of abundance with noticing more opportunities.</p>\n<p>He also argues that persistent beliefs centered on fear, scarcity or worthlessness can reinforce negative expectations. These claims should not be taken to mean that thoughts alone cause external misfortune.</p>\n<p>Murphy believes that the subconscious accepts repeated thoughts as true.<br>For this reason, he recommends <strong>autosuggestion</strong> as a means of directing it.<br>Autosuggestions are messages deliberately repeated to oneself.</p>\n<p>“I have value.”</p>\n<p>“I welcome positive experiences in life.”</p>\n<p>“I care for my mind and body.”</p>\n<p>“I welcome prosperity and believe I deserve opportunities.”</p>\n<p>He compares these statements to instructions sent to the subconscious mind.</p>\n<p>Murphy considers the moments of waking in the morning and falling asleep at night particularly suitable for autosuggestion, describing them as transitions between conscious and subconscious activity.</p>\n<p>He views <strong>prayer</strong> not only as a religious ritual, but also as a way of communicating with the subconscious.</p>\n<p><strong>Effective prayer, according to Murphy:</strong></p>\n<p>Involves belief.</p>\n<p>Expresses gratitude, as though the desired outcome has already occurred.</p>\n<p>Leaves no room for doubt, in the author's formulation.</p>\n<p>Examples of his suggested affirmations include:<br>“I am healing.<br>I have found prosperity.<br>I have inner peace.”</p>\n<p>Murphy argues that imagining the desired condition as already real encourages the subconscious to process it in that way. He believes that a mental seed can then produce a physical result. This is his spiritual theory, not an established mechanism of healing.</p>\n<p>Murphy describes continually repeated fears as a form of negative prayer.</p>\n<p>“What if I embarrass myself?”</p>\n<p>“What if I become ill?”</p>\n<p>“What if I go bankrupt?”</p>\n<p>He compares these fears to instructions sent to the subconscious and suggests that they may influence expectations and actions. Fear itself does not make a feared event happen.</p>\n<p>In Murphy's worldview, beliefs and fears influence the direction of life, and energy follows the focus of attention. These ideas are best understood as the author's philosophy rather than a law governing external events.</p>\n<p>Murphy recommends the following practices for retraining the subconscious:</p>\n<p><strong>Positive affirmations:</strong> repeat them at least twice a day, as he recommends.</p>\n<p><strong>Imagination:</strong> visualize the situation you would like to experience.</p>\n<p><strong>Gratitude:</strong> cultivate appreciation even while working toward future goals.</p>\n<p><strong>Reconsider negative language:</strong> notice absolute statements such as “never,” “impossible” or “I'm unlucky.”</p>\n<p><strong>Evening autosuggestion:</strong> repeat a clear, constructive statement before sleeping.</p>\n<p>Murphy's guiding idea is that repeated thoughts can become increasingly influential in one's experience of life.</p>\n<p>According to Murphy, a person who uses the power of the subconscious may be able to:</p>\n<p>Experience improved health, in the author's theory.</p>\n<p>Develop financial prosperity.</p>\n<p>Improve relationships.</p>\n<p>Change their relationship to emotions such as fear, anger and envy.</p>\n<p>He sees the inner world as the starting point of change and compares life to a screen reflecting the mind's thoughts. In his framework, subconscious beliefs shape the way people experience the world.</p>\n<p>A central message repeated throughout the book is that <strong>change begins within rather than outside oneself.</strong></p>\n<p>By training your mental habits, Murphy suggests, you can exercise more influence over your thinking and take a more intentional role in shaping your future.</p>\n<p><em>Editor's note: This summary describes the author's views on belief and autosuggestion. It has not been scientifically established that positive thinking cures diseases or independently determines external events. It is not a substitute for medical treatment.</em></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "The conscious and subconscious mind"
+      ],
+      [
+        9,
+        "Belief and reality"
+      ],
+      [
+        15,
+        "The power of autosuggestion"
+      ],
+      [
+        22,
+        "Prayer as a means of focusing the subconscious"
+      ],
+      [
+        29,
+        "Fear as negative prayer"
+      ],
+      [
+        35,
+        "Steps for retraining the subconscious"
+      ],
+      [
+        42,
+        "Health, prosperity and relationships in Murphy's theory"
+      ],
+      [
+        48,
+        "Changing mental habits and changing your life"
+      ]
+    ],
+    "ideas": [
+      [
+        "Inner dialogue",
+        "Notice the things you tell yourself."
+      ],
+      [
+        "Autosuggestion",
+        "Examine the author's approach to positive repetition."
+      ],
+      [
+        "Mental habits",
+        "Observe recurring thoughts and behaviors."
+      ],
+      [
+        "Critical evaluation",
+        "Do not confuse claims about belief and autosuggestion with scientific evidence."
+      ]
+    ],
+    "lessons": [
+      "Use more balanced language in your inner dialogue.",
+      "Support your goals with concrete actions.",
+      "Do not neglect medical evaluation when you have health concerns."
+    ]
+  },
+  "korluk": {
+    "title": "Blindness",
+    "genre": "Dystopian fiction",
+    "intro": "A novel that questions human nature, social order and solidarity through an epidemic of white blindness.",
+    "body": "<p>In a city, people begin to <strong>lose their sight one by one.</strong> No diagnosis can be made and no treatment can be found. The first man to go blind is followed by the person who helps him, the ophthalmologist, his patients and the police. It is not darkness but a brilliant white blindness: everyone loses their sight in a world of light.</p>\n<p>José Saramago's <strong><em>Blindness</em></strong> is more than a disaster story. It is a disturbing allegory of how humanity reveals its underlying nature when its eyes are closed. It questions the difference between seeing and refusing to see, and shows how fragile the foundations of civilization can be.</p>\n<p>The novel begins in a city in an unnamed country.<br>A man sitting in his car suddenly goes blind. Panic, helplessness and cries for assistance follow.</p>\n<p>Instead of darkness, the blindness is described as a milky white void.<br>And this whiteness rapidly spreads.<br>– The man who helps the first victim goes blind.<br>– The doctor who examines him goes blind.<br>– The doctor's patients go blind.<br>The epidemic begins.<br>The authorities are helpless, and science cannot offer an immediate answer.</p>\n<p>Those who lose their sight are confined in a former psychiatric hospital.<br>The ordinary rules of society begin to disintegrate.<br>Reliable electricity, water and security disappear.<br>Instincts, fear, hunger and the raw realities of human behavior remain.</p>\n<p>At first people cooperate, form queues and share what they have. Before long, however, a group takes control of the food supply. They demand valuables in exchange for food and subsequently subject women to sexual exploitation. With the inhabitants unable to see, the cruelty is hidden from view.</p>\n<p>Here Saramago raises a fundamental question:</p>\n<p><strong>Is the ability to see enough to make us moral?<br>Or were we already blind in another sense?</strong></p>\n<p>While others lose their sight, one person, <strong>the doctor's wife</strong>, can still see.<br>She conceals this fact because revealing it could disturb the fragile order around her.<br>She becomes a witness both to life inside the institution and to the world outside, recognizing that what is happening extends far beyond physical blindness.</p>\n<p>Although people cannot see, they continue to make decisions.<br>Those decisions expose disturbing aspects of human behavior:<br>– Selfishness.<br>– Violence.<br>– Abuse.<br>– Greed.<br>– Indifference.</p>\n<p>In this sense, the novel brings <strong>moral blindness</strong> into striking focus.</p>\n<p>As the epidemic spreads across the city, the institutions of the state collapse.<br>– Police disappear.<br>– Hospitals close.<br>– Homes are abandoned.<br>– Bodies lie in the streets.</p>\n<p>Blindness now extends beyond people's eyes to the spirit, structures and laws of society.<br>People begin to mistreat one another and abandon the restraints of civilized conduct.</p>\n<p>At this point, the novel seems to whisper another question:</p>\n<p><strong>Did civilization truly exist?<br>Or was it merely an illusion maintained by eyes that could see?</strong></p>\n<p><strong>The doctor's wife, the only person who can still see,</strong> witnesses and bears the burden of this destruction.<br>Others may not see what is happening, but she sees the suffering, brutality and despair around her.</p>\n<p>Carrying this immense responsibility, she helps the group survive.<br>She finds food, guides them and helps keep them safe.<br>Yet inwardly she feels that everything is losing its meaning.<br>Being able to see makes her experience the cruelty of this world even more intensely.</p>\n<p>Throughout the novel, her presence silently asks the reader:</p>\n<p><strong>Is being able to see a blessing or a curse?</strong></p>\n<p>Toward the end of the novel, people who went blind suddenly begin to regain their sight.<br>Everything appears to return to normal.<br>Yet nothing is quite the same, because everyone has encountered a form of blindness within themselves.</p>\n<p>The novel's most striking underlying suggestion is this:<br>people did not necessarily become cruel because they lost their sight; the crisis exposed tendencies that were already present within them.</p>\n<p>The form of the novel is as unsettling as its message:<br>– Paragraphs appear in enormous blocks.<br>– Dialogue is presented without conventional quotation marks and speaker labels.<br>– Characters remain unnamed, identified instead by descriptions such as the doctor, his wife and the first blind man.</p>\n<p>By removing names, Saramago creates a sense of universality.<br>These people could live in your neighborhood.<br>This city could be your city.<br>This blindness could represent something within you.</p>\n<p>Blindness, as a metaphor, means much more than closing one's eyes:<br>– Failing to recognize the demands of conscience.<br>– Failing to acknowledge other people's suffering.<br>– Failing to notice one's own moral deterioration.</p>\n<p>Saramago's <strong><em>Blindness</em></strong> is more than a dystopian disaster novel; it is a mirror.<br>And what you encounter in that mirror is human nature.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "The epidemic of white blindness"
+      ],
+      [
+        4,
+        "Humanity in quarantine: civilization's mask falls"
+      ],
+      [
+        8,
+        "What matters is what those who see choose to do"
+      ],
+      [
+        11,
+        "Social collapse and humanity starting over"
+      ],
+      [
+        15,
+        "Between hope and destruction: the woman who can see"
+      ],
+      [
+        19,
+        "Sight returns: what has changed?"
+      ],
+      [
+        21,
+        "Saramago's language: unity within chaos"
+      ],
+      [
+        23,
+        "Blindness as a mirror"
+      ]
+    ],
+    "ideas": [
+      [
+        "White blindness",
+        "A mysterious epidemic disrupts social order."
+      ],
+      [
+        "Moral blindness",
+        "A crisis reveals the choices people make."
+      ],
+      [
+        "The doctor's wife",
+        "The woman who retains her sight leads the group's efforts to support one another."
+      ],
+      [
+        "Social responsibility",
+        "The novel questions the difference between seeing and truly noticing."
+      ]
+    ],
+    "lessons": [
+      "Remember the value of solidarity in difficult circumstances.",
+      "Respect human dignity and responsibility.",
+      "Question social problems rather than accepting only what is immediately visible."
+    ]
+  },
+  "denemeler": {
+    "title": "Essays",
+    "genre": "Philosophical essays",
+    "intro": "Essays on self-knowledge, skepticism, friendship, education and the nature of being human.",
+    "body": "<p>Whatever else a person may be taught, <strong>growth begins in large part with knowing oneself.</strong><br>Michel de Montaigne's <em>Essays</em> places human beings, their inner lives, thoughts and weaknesses at its center rather than focusing solely on the outside world.<br>It is neither a doctrine, a collection of instructions nor a dry philosophical thesis.</p>\n<p>Montaigne's approach is to discover what he knows through examining his own experience.</p>\n<p><em>Essays</em> consists of reflective writings on individual subjects that share a common concern: <strong>understanding human beings.</strong><br>As Montaigne describes himself, he creates a journey of thought in which others can recognize themselves.<br>His fundamental question is: <strong>what does it mean to be human?</strong></p>\n<p><strong>Reflecting on yourself: the first step toward wisdom</strong></p>\n<p>Montaigne's central method is to observe himself and express those observations honestly.<br>– He does not deny his weaknesses.<br>– He does not conceal what he does not know.<br>– He does not simply defend his mistakes.<br>By revealing himself, he becomes a mirror in which others can reflect on their own lives.</p>\n<p>Someone who never examines themselves may struggle to understand the world.<br>For Montaigne, genuine wisdom develops through looking inward as well as observing others.</p>\n<p><strong>Knowing and not knowing: the honesty of doubt</strong></p>\n<p>At the foundation of Montaigne's thinking lies a philosophical attitude expressed in his famous question:</p>\n<p><strong>“What do I know?” (Que sais-je?)</strong></p>\n<p>Knowledge can be questioned and convictions can be revised.<br>Rather than claiming absolute certainty, he recommends the intellectual humility of doubt.<br>For him, thinking well matters more than merely accumulating knowledge.</p>\n<p>– He criticizes education based on memorization.<br>– He questions knowledge repeated without understanding.<br>– Genuine learning begins with personal inquiry.</p>\n<p>There is therefore no single, definitive path prescribed throughout Montaigne's writings.<br>He seeks to demonstrate how to think rather than dictate what to think.</p>\n<p><strong>Fear of death: a shadow over life</strong></p>\n<p>Montaigne considers fear of death one of the constraints of the human mind.<br>To live constantly in fear of mortality, in his view, is to miss much of the enjoyment of living.</p>\n<p>Learning to live also involves learning to face mortality.</p>\n<p>If death is inevitable, Montaigne suggests becoming familiar with the thought rather than living in constant fear of it.<br>Coming to terms with mortality may help a person live more fully.<br>The aim is not necessarily to eliminate fear, but to learn to live consciously alongside it.</p>\n<p><strong>Humility and imperfections: the nature of being human</strong></p>\n<p>Montaigne praises naturalness rather than perfection.<br>Human beings make mistakes, experience fear, change and contradict themselves.<br>His willingness to write openly about his own contradictions is part of what gives his work lasting relevance.</p>\n<p>He makes himself the subject of his writing because his own experience is the material he knows most intimately.</p>\n<p>That is why <em>Essays</em> feels humane rather than narrowly moralizing.<br>Its sentences carry a desire for self-knowledge, along with the simplicity and depth that come from honesty.</p>\n<p><strong>Friendship: a meeting of souls</strong></p>\n<p>For Montaigne, friendship is one of life's most valuable emotional bonds.<br>Yet he distinguishes profound friendship from more ordinary associations.</p>\n<p>He portrays genuine friendship as a meeting of souls.</p>\n<p><strong>True friendship:</strong><br>– Is not based on self-interest.<br>– Does not demand constant approval.<br>– Remains meaningful even in silence.</p>\n<p>The clearest example is his close friend Étienne de La Boétie, who died at a young age.<br>The depth of their bond inspired his reflections on friendship.<br>Through this relationship, Montaigne explores the philosophical significance of emotions.</p>\n<p><strong>Education and raising children: develop judgment rather than memorization</strong></p>\n<p>One of Montaigne's most enduring ideas is his criticism of education.<br>He questions lessons that become mere collections of information, mechanical memorization and approaches that ignore the student's individuality.</p>\n<p>– Students should learn how to think rather than simply what to think.<br>– Memorizing without understanding limits the development of judgment.<br>– Books should serve intellectual freedom rather than unquestioning obedience.</p>\n<p>These ideas continue to resonate with important principles in educational philosophy today.</p>\n<p><strong>Body and mind: an inseparable unity</strong></p>\n<p>Montaigne resists approaches that treat the mind and body as entirely separate.<br>A human being is both physical and mental.<br>– Physical well-being can influence one's emotional life.<br>– Emotional distress can also affect the body.</p>\n<p>Genuine balance involves cultivating harmony between these dimensions.<br>Neither withdrawing exclusively into the inner world nor pursuing physical pleasure alone is sufficient.<br>Living with awareness of both can make life more humane.</p>\n<p><strong>Harmony with nature: moving beyond artificiality</strong></p>\n<p>Montaigne sees nature as both a teacher and a source of simplicity.<br>Social conventions and displays of status can distance people from their natural selves.<br>He finds balance in coming to terms with the rhythms of nature.<br>He therefore criticizes artificiality and praises sincerity, simplicity and naturalness.</p>\n<p><strong>No final conclusion, no definitive answer — but a direction</strong></p>\n<p>Montaigne does not hand us ready-made answers.<br>Each essay is a walk through his thoughts.<br>He often begins with one subject, moves to another and eventually returns to the first.</p>\n<p>He is not primarily seeking certainty, but trying to understand.<br>For this reason, <em>Essays</em>, read across centuries, remains a remarkably candid work in which one human being seeks to explain human life to another.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Reflecting on yourself: the first step toward wisdom"
+      ],
+      [
+        6,
+        "Knowing and not knowing: the honesty of doubt"
+      ],
+      [
+        12,
+        "Fear of death: a shadow over life"
+      ],
+      [
+        16,
+        "Humility and imperfections"
+      ],
+      [
+        20,
+        "Friendship: a meeting of souls"
+      ],
+      [
+        25,
+        "Education: develop judgment rather than memorization"
+      ],
+      [
+        29,
+        "Body and mind: an inseparable unity"
+      ],
+      [
+        32,
+        "Harmony with nature"
+      ],
+      [
+        34,
+        "No definitive answer, but a direction"
+      ]
+    ],
+    "ideas": [
+      [
+        "Know yourself",
+        "Observe your thoughts and contradictions honestly."
+      ],
+      [
+        "What do I know?",
+        "Remain open to questioning what you know."
+      ],
+      [
+        "Friendship",
+        "Consider the value of human bonds that are not based on self-interest."
+      ],
+      [
+        "Education",
+        "Value understanding and independent thought more than rote memorization."
+      ]
+    ],
+    "lessons": [
+      "Do not be afraid to acknowledge what you do not know.",
+      "Learn from your own experiences.",
+      "Recognize your imperfections as part of being human."
+    ]
+  },
+  "irade-terbiyesi": {
+    "title": "The Education of the Will",
+    "genre": "Willpower and discipline",
+    "intro": "Payot's approach to willpower, attention, disciplined work and character development.",
+    "body": "<p>In life, possessing knowledge is not enough.<br>Intelligence alone is not the answer either.<br>Jules Payot argues that meaningful achievement and inner transformation require the cultivation of willpower.</p>\n<p>In <em>The Education of the Will</em>, Jules Payot presents the will as one of the most fundamental forces shaping human character.</p>\n<p>His central idea is that willpower lies at the heart of character.<br>Whatever your intelligence, without the ability to act consistently, much of your potential may remain unrealized.</p>\n<p>The book explains how people can develop self-control and address idleness, distraction and indecision through psychological and moral discipline.<br>Willpower is portrayed not simply as an innate quality, but as a capacity developed through practice.</p>\n<p>Payot's understanding of the will can be expressed as follows:</p>\n<p><strong>Willpower is the capacity to direct oneself toward a goal and resist impulses that conflict with it.</strong></p>\n<p>The will involves more than enduring difficulties. It also involves making deliberate choices in the small moments of everyday life.</p>\n<p>For example:<br>– Should you stay in bed a little longer, or get up and begin your planned work, provided you have rested sufficiently?<br>– Should you choose the easier option or the one that benefits you in the long term?</p>\n<p>Willpower is tested in small moments every day.<br>Each small success can become another brick in the building of character.</p>\n<p>Payot argues that society often gives too much importance to intelligence and too little to determination.<br>Yet people who make lasting contributions often demonstrate consistency and perseverance alongside their abilities.</p>\n<p><strong>Intelligence may flash like lightning,<br>while willpower works like an engine day after day.</strong></p>\n<p>– An intelligent but indecisive person may generate many ideas without implementing them.<br>– A determined person with fewer ideas may accomplish a great deal by acting consistently.</p>\n<p>In Payot's framework, willpower guides intelligence,<br>supports moral conduct,<br>and helps sustain achievement over time.</p>\n<p>Without developing the will, a person may find it difficult to focus attention.<br>Payot likens a scattered mind to a wind constantly changing direction.<br>For this reason, training attention is a central aspect of educating the will.</p>\n<p>– Focus your mind on a specific subject.<br>– Reduce unnecessary distractions.<br>– Make working at consistent times a habit.</p>\n<p>Disciplined work can build self-respect and a sense of balance not only in study, but also in other areas of life.</p>\n<p>Payot views idleness not merely as physical inactivity, but as a tendency for the mind to wander away from its intended task.<br>In modern terms, this can mean checking your phone when you have responsibilities, making excuses instead of pursuing a goal, or postponing work that needs attention.</p>\n<p>This suggests that some of the barriers to progress lie within our own habits, not exclusively in external circumstances.</p>\n<p>To address procrastination:<br>– Define the goal clearly.<br>– Simplify your schedule.<br>– Reduce unnecessary mental noise.<br>– Begin with small, sustainable actions.</p>\n<p>People naturally tend to seek easier options.<br>Choosing a difficult but worthwhile path often requires more than reasoning alone; it also requires the ability to follow through.</p>\n<p>Payot warns that an excessive pursuit of pleasure can undermine the will.<br>– Immediate gratification can conflict with long-term achievement.<br>– Prioritizing instant enjoyment at every moment may interrupt sustained effort.</p>\n<p>Educating the will, therefore, need not mean rejecting all pleasure.<br>It means learning to make room for meaningful pursuits rather than allowing immediate gratification to determine every decision.</p>\n<p>Payot emphasizes the long-term influence of habits formed at a young age.<br>Patterns of self-regulation that are not cultivated early may become more difficult to change later, although improvement remains possible throughout life.</p>\n<p>During youth:<br>– The mind is still developing.<br>– New habits can be acquired through practice.<br>– Mistakes can become opportunities for learning and adjustment.</p>\n<p>Payot therefore encourages young people to:<br>– Establish clear goals.<br>– Work with consistent discipline each day.<br>– Balance recreation and responsibility.<br>– Learn patience and delayed gratification.</p>\n<p>Willpower cultivated in youth can become a lasting source of strength throughout life.</p>\n<p>Payot's understanding of the will is directed not only toward achievement, but toward character.<br>Without self-regulation, it may be harder to keep promises, manage habits or resist impulses.</p>\n<p>For this reason, he treats willpower as a foundation of moral conduct.<br>Character involves not simply knowing what ought to be done, but also developing the capacity to act in accordance with one's principles.</p>\n<p>Payot compares the will to a muscle that can be strengthened through practice.</p>\n<p>In his model, willpower develops through repeated, manageable challenges.<br>Begin with small tasks:<br>– Wake at a consistent time while maintaining sufficient sleep.<br>– Practice focused work for thirty minutes.<br>– Make decisions and follow through.<br>– Reduce unnecessary distractions.</p>\n<p>Over time, these practices can develop into a discipline that influences one's character.</p>\n<p><strong>The Education of the Will</strong> is presented as more than a book; it is a guide to practical, step-by-step development.<br>Payot's aim is not merely to motivate readers, but to help them become people who can direct their own actions with greater awareness and consistency.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "What is willpower, and why does it matter?"
+      ],
+      [
+        9,
+        "Why intelligence alone is insufficient"
+      ],
+      [
+        13,
+        "Attention and disciplined work: training the will"
+      ],
+      [
+        16,
+        "The psychology of procrastination"
+      ],
+      [
+        19,
+        "Reason and patience alongside the pursuit of pleasure"
+      ],
+      [
+        22,
+        "Why cultivating the will in youth matters"
+      ],
+      [
+        26,
+        "Strength of character: will, ethics and well-being"
+      ],
+      [
+        28,
+        "Willpower as a capacity that develops with practice"
+      ]
+    ],
+    "ideas": [
+      [
+        "Willpower",
+        "Consider your long-term purposes when making daily choices."
+      ],
+      [
+        "Attention",
+        "Reduce unnecessary distractions and establish a working routine."
+      ],
+      [
+        "Discipline",
+        "Make progress through small, sustainable actions."
+      ],
+      [
+        "Character",
+        "Translate knowledge into behavior."
+      ]
+    ],
+    "lessons": [
+      "Clarify your goals.",
+      "Establish regular working habits.",
+      "Maintain a balance between rest and responsibilities."
+    ]
   }
 };
