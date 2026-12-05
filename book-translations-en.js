@@ -3065,5 +3065,265 @@ window.IYABookEnglish = {
       "Prioritize regular movement and rest.",
       "Strengthen your social connections."
     ]
+  },
+  "incognito": {
+    "title": "Incognito: The Secret Lives of the Brain",
+    "genre": "Popular science and neuroscience",
+    "intro": "An exploration of how unconscious processes influence behavior, decisions and responsibility, illustrated through everyday examples.",
+    "body": "<p>You may imagine that your conscious self is always at the wheel of your mind.<br>Yet the self you experience is <strong>only the visible tip of an iceberg.</strong></p>\n<p><em>Incognito</em> reveals how complex the mind is, how much of its activity occurs outside awareness, and how many processes operate without conscious direction.</p>\n<p>David Eagleman opens doors into the less familiar regions of neuroscience.<br>Rather than relying exclusively on technical terminology, he uses stories, experiments and examples from ordinary life.<br>The book feels like <strong>a guided journey through your own mind.</strong></p>\n<p>Why do you follow the same routine every morning?<br>When you make a decision, how much of it is conscious?<br>How much control do you have over feelings of love or dislike?</p>\n<p>Eagleman emphasizes that much of the brain’s activity occurs before we become aware of it.<br>Conscious explanations can sometimes be constructed after underlying processes have already influenced a decision.</p>\n<p>Throughout the book, readers encounter a central insight:</p>\n<p><strong>The brain is much more than conscious experience.</strong></p>\n<p>Numerous systems work without your deliberate attention.<br>Heart-rate regulation, pupil responses, reflexes and many automatic behaviors operate largely outside awareness.<br>Much of everyday life depends on these mechanisms.</p>\n<p>Eagleman compares the brain to a system of competing teams.<br>Different networks may pursue different priorities, and consciousness has only limited access to their ongoing activity.</p>\n<p>For example, you might decide to follow a particular eating plan, only to find yourself looking for a snack at midnight.</p>\n<p>One set of motivations favors long-term health, while another favors immediate pleasure.<br>The immediate reward may sometimes prevail.</p>\n<p>Eagleman’s discussion suggests a useful way of thinking about these conflicts:</p>\n<p><strong>The mind is not a single, perfectly unified decision-maker; it contains competing motivations.</strong></p>\n<p>Then comes a difficult question: who is responsible?</p>\n<p>One of the book’s most thought-provoking discussions concerns <strong>responsibility.</strong></p>\n<p>Eagleman examines examples from the justice system, including cases in which neurological abnormalities may have influenced serious criminal behavior.<br>How should the law weigh an individual’s actions alongside relevant neurological conditions?</p>\n<p>The influence of unconscious and neurological processes raises difficult questions about moral and legal responsibility, without necessarily removing accountability.</p>\n<p>These questions extend beyond courtrooms into everyday life.</p>\n<p>– Why do you repeat certain mistakes?<br>– Why do you sometimes judge people immediately?<br>– Why do emotional reactions occasionally outweigh careful deliberation?</p>\n<p>Behind many actions are processes that remain outside awareness.<br>They may reflect genetics, past experiences, learned habits and circumstances.</p>\n<p><em>Incognito</em> is not intended merely to unsettle you.<br>Understanding how your brain operates may help you become a more reflective person.</p>\n<p><strong>Recognizing a pattern can be a first step toward changing it.</strong></p>\n<p>Eagleman seeks to illuminate the hidden processes of the mind.<br>These processes are not inherently negative; they are simply aspects of mental activity that we do not ordinarily notice.</p>\n<p>As you read, you may learn to observe your own behavior from a different perspective, replacing some self-judgment with curiosity and understanding.</p>\n<p>Another striking theme is that consciousness is not an all-powerful ruler.<br><strong>It sometimes resembles a spokesperson for processes it does not fully observe.</strong></p>\n<p>We may make a choice and subsequently develop reasons that explain or justify it.</p>\n<p>In some situations, emotional responses arise before deliberate reflection.</p>\n<p>You might feel drawn to someone and later articulate reasons for that attraction.<br>Some influences, such as familiar vocal qualities or associations from earlier experiences, may remain outside your awareness.</p>\n<p>Reason and emotion interact in complex ways.<br>The possibility that some explanations follow emotional reactions is not necessarily a flaw, but something worth recognizing.</p>\n<p>Greater self-understanding involves being willing to examine the explanations we give ourselves.</p>\n<p><em>Incognito</em> acts like a flashlight during this process of honest self-examination.</p>\n<p>Eagleman makes neuroscience accessible by illustrating its concepts through vivid examples:</p>\n<p>– How do unconscious processes influence choices?<br>– How can advertising affect attention and behavior?<br>– How might trauma influence thinking?<br>– What role does the brain play in romantic attachment?<br>– What do we mean by free will?</p>\n<p>These questions are relevant not only to neuroscientists but to anyone curious about human behavior.</p>\n<p>The brain is central to your experience of life.<br>Understanding more about it can provide a richer perspective on yourself.</p>\n<p>Eagleman writes with the curiosity and accessibility of an engaging guide, inviting readers to discover unfamiliar aspects of their own minds.</p>\n<p>Perhaps one of the most valuable outcomes is learning to respond to yourself with less unnecessary anger.</p>\n<p>As you understand more about the possible origins of your behavior, you may become less inclined to blame yourself reflexively and more inclined to observe your patterns.</p>\n<p>This awareness can support meaningful change.</p>\n<p><em>Incognito</em> presents the brain as a mysterious, multilayered system while inviting you to reconsider your understanding of yourself.</p>\n<p>The question of who you are becomes more complex.<br>Your sense of self incorporates competing desires, past experiences, cultural influences and much more.</p>\n<p>Recognizing this complexity can encourage more deliberate reflection.</p>\n<p>Rather than simply repeating automatic habits, you can practice noticing them and considering different responses.</p>\n<p>Ultimately, the book leaves readers with an insight:</p>\n<p><strong>You are more complex than you may realize.</strong><br>That complexity does not diminish your humanity; it is part of it.</p>\n<p>Understanding your mind can help you make more informed choices about the direction of your life.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        7,
+        "Unconscious Mechanisms"
+      ],
+      [
+        13,
+        "Responsibility and Behavior"
+      ],
+      [
+        20,
+        "Understanding Yourself"
+      ],
+      [
+        24,
+        "Consciousness and Decisions"
+      ],
+      [
+        30,
+        "The Brain in Everyday Life"
+      ],
+      [
+        38,
+        "Awareness and Change"
+      ]
+    ],
+    "ideas": [
+      [
+        "Unconscious processes",
+        "Many brain functions take place outside conscious awareness."
+      ],
+      [
+        "Competing systems",
+        "Immediate desires and long-term goals can generate different motivations."
+      ],
+      [
+        "Responsibility",
+        "The book explores the relationship between neurological conditions, behavior and justice."
+      ],
+      [
+        "Awareness",
+        "We can observe our decisions and habits more carefully."
+      ]
+    ],
+    "lessons": [
+      "Observe your automatic habits.",
+      "Question the assumptions behind your decisions.",
+      "Consider context when evaluating yourself and others."
+    ]
+  },
+  "ted-gibi-konus": {
+    "title": "Talk Like TED",
+    "genre": "Communication and public speaking",
+    "intro": "A communication guide to connecting with audiences through storytelling, passion, clear presentations, body language and rehearsal.",
+    "body": "<p>Thousands of presentations are delivered every day in business, education and social media. Many people speak, but relatively few leave a lasting impression. Carmine Gallo examines successful TED talks to understand the difference.<br><strong>What turns a good talk into a great one?</strong></p>\n<p>The book is intended not only for people preparing to step onto a stage, but for anyone who wants to communicate ideas effectively. Having knowledge is valuable; presenting it in a way that resonates with others is another important skill.</p>\n<p><strong>Storytelling</strong> lies at the heart of an engaging presentation. In examining numerous TED speakers, Gallo identifies the importance of making an emotional connection while communicating an idea.</p>\n<p>Statistics, arguments and evidence matter. Stories and personal examples can give information a meaningful context and make a presentation more memorable.</p>\n<p>A chief executive might describe a company’s growth figures, but an audience may remember a personal story about overcoming an early setback. Meaningful stories can make abstract information easier to connect with.</p>\n<p>Gallo identifies <strong>passion</strong> as an important feature of successful talks. Genuine enthusiasm for a subject can help a speaker communicate its significance.</p>\n<p>If a speaker appears uninterested, even carefully written sentences may fall flat. Before preparing a talk, ask yourself:</p>\n<p><strong>What do I genuinely believe in?</strong></p>\n<p><strong>What am I excited to share with other people?</strong></p>\n<p>Gallo suggests that passion becomes visible through the alignment of voice, gestures and genuine conviction. An enthusiastic speaker need not be technically flawless to connect with an audience.</p>\n<p>TED talks are generally designed to be concise, traditionally around eighteen minutes or less. A focused time limit can encourage speakers to prioritize their message, although attention spans vary by person and context.</p>\n<p>The book therefore emphasizes a practical principle: <strong>be concise, clear and memorable.</strong></p>\n<p>An idea does not always require a lengthy explanation. Sometimes one well-chosen sentence captures the central message.<br>Steve Jobs’s presentations, for example, often distilled ambitious ideas into simple language.<br>Such phrasing can be easier to remember and share.</p>\n<p>A presentation is more than transferring information; it is an opportunity to establish a connection. Listeners want to feel that their interests and needs matter.</p>\n<p>Gallo highlights three practices that can help:</p>\n<p><strong>Make appropriate eye contact.</strong></p>\n<p><strong>Use natural, sincere language.</strong></p>\n<p><strong>Keep the audience at the center of the presentation.</strong></p>\n<p>A speaker who focuses exclusively on personal achievements may lose the audience’s interest. Showing listeners how an idea relates to their own lives can help them feel involved.</p>\n<p><strong>Body language communicates alongside words.</strong> Gestures, posture, facial expressions and movement can reinforce a message when they are consistent with it.</p>\n<p>Gallo examines the stage presence, gestures and pauses of speakers such as Steve Jobs. Well-placed silence can give listeners time to absorb an important point.</p>\n<p>Vocal tone, rhythm and emphasis also matter. A monotonous delivery may make a compelling idea harder to follow, while purposeful variations can maintain interest.</p>\n<p>Presentation visuals are another important topic in the book.<br><strong>Visuals should support the message rather than distract from it.</strong></p>\n<p>Overcrowded text and complicated graphics can overwhelm an audience. A carefully selected image or simple graphic may communicate an idea more effectively. Clear design reinforces the message.</p>\n<p>People sometimes assume that effective speakers are born with their abilities. Yet compelling presentations often require substantial preparation and practice.</p>\n<p>Gallo draws attention to rehearsals, notes and repeated refinement.<br><strong>Natural delivery is often the result of deliberate preparation.</strong></p>\n<p><em>Talk Like TED</em> is not only about presentation techniques. It also invites a personal question:<br><strong>What do you have to share?</strong></p>\n<p>Everyone has experiences and ideas worth exploring. The challenge is to communicate them sincerely, enthusiastically and clearly.</p>\n<p>The book treats public speaking as an opportunity to build connections rather than manipulate listeners.<br><strong>Meaningful influence begins with an authentic message and respect for the audience.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "Storytelling: The Heart of an Effective Talk"
+      ],
+      [
+        5,
+        "Passion Can Be Contagious"
+      ],
+      [
+        10,
+        "Being Concise, Clear and Memorable"
+      ],
+      [
+        13,
+        "Connecting with Your Audience"
+      ],
+      [
+        19,
+        "Body Language and Vocal Delivery"
+      ],
+      [
+        22,
+        "Visuals: Less but Better"
+      ],
+      [
+        24,
+        "Preparation: The Work Behind Natural Delivery"
+      ],
+      [
+        26,
+        "A Personal Journey"
+      ]
+    ],
+    "ideas": [
+      [
+        "Storytelling",
+        "Support information with meaningful, real examples."
+      ],
+      [
+        "Passion",
+        "Express your genuine interest in the subject."
+      ],
+      [
+        "Simplicity",
+        "Identify the central message and remove unnecessary detail."
+      ],
+      [
+        "Preparation",
+        "Pay attention to rehearsal, body language and vocal delivery."
+      ]
+    ],
+    "lessons": [
+      "Summarize the main idea of your presentation in one sentence.",
+      "Prioritize your audience’s needs.",
+      "Rehearse your talk and seek feedback."
+    ]
+  },
+  "kendime-dusunceler": {
+    "title": "Meditations",
+    "genre": "Stoic philosophy",
+    "intro": "Stoic reflections on impermanence, virtue, inner discipline, judgments and responsibility for one’s own conduct.",
+    "body": "<p>Life can feel unfair, people can disappoint us, and time keeps passing.<br>Can we maintain composure despite these difficulties?<br>Can we respond thoughtfully even when we feel distressed?</p>\n<p>Marcus Aurelius’s <em>Meditations</em> records a Roman emperor’s attempt to undertake a task greater than exercising political authority: <strong>cultivating discipline over his own inner life.</strong></p>\n<p>The work is not a conventional instructional manual.<br>It is a collection of personal reflections and reminders, revealing a man engaged in an ongoing conversation with himself.</p>\n<p>Marcus repeatedly reminds himself of a fundamental reality:</p>\n<p><strong>Human life is finite, and its end is uncertain.</strong></p>\n<p>The purpose of this reflection is not to cultivate fear of death, but to:<br>– Make meaningful use of the present.<br>– Avoid wasting energy on resentment and needless anger.<br>– Accept the impermanence of life.</p>\n<p><strong>Everything changes, including our own lives.</strong></p>\n<p>An important Stoic principle is that our judgments about events can influence our experience of them, even when the events themselves are beyond our control.</p>\n<p>– If someone insults you, consider how best to respond.<br>– If you encounter injustice, try to preserve your own integrity while addressing it appropriately.<br>– When you experience frustration, remember that feelings can change.</p>\n<p>Marcus repeatedly returns to the distinction between external events and our judgments:</p>\n<p><strong>Examine the interpretation you have formed about an event, and consider whether it can be reconsidered.</strong></p>\n<p>Marcus’s Stoicism places considerable emphasis on living in accordance with nature and recognizing the processes of change that shape the world.</p>\n<p>– Death is part of the natural course of life.<br>– Weather follows natural processes.<br>– Possessions and relationships can change or be lost.</p>\n<p>He seeks not passive surrender but a thoughtful acceptance of what cannot be changed, while remaining responsible for his own actions.</p>\n<p><strong>Like a branch bending in the wind, we can sometimes adapt to circumstances we cannot control.</strong></p>\n<p>For Marcus, the highest aim is <strong>to live virtuously.</strong></p>\n<p>– Act justly.<br>– Remain humble.<br>– Do not allow anger to govern your behavior.<br>– Do not imitate the wrongdoing of others.</p>\n<p><strong>Another person’s misconduct does not require you to abandon your own principles.</strong></p>\n<p>Maintaining integrity despite difficult external circumstances is, in this sense, a more meaningful form of self-mastery than possessing political power.</p>\n<p>Marcus was a Roman emperor with extraordinary power, wealth and public standing.<br>Nevertheless, his reflections repeatedly question the lasting value of these advantages.</p>\n<p><strong>Reputation, possessions and public praise are all temporary.</strong></p>\n<p>He emphasizes the impermanence of external riches and the importance of developing character and inner discipline.</p>\n<p>People make mistakes, often through ignorance or misunderstanding.<br>Recognizing this can encourage a more compassionate response instead of reflexive anger.</p>\n<p><strong>Expect human imperfection, and consider how to respond with justice, patience and understanding.</strong></p>\n<p>This approach can also encourage compassion toward yourself, without denying responsibility or the need for boundaries.</p>\n<p>Stoic philosophy gives particular importance to examining the judgments of the mind.<br>Marcus returns to this practice repeatedly:</p>\n<p>– If a circumstance cannot be changed, reconsider how you interpret it.<br>– A different perspective may help you cope with distress.<br>– Cultivate well-being through your values and actions, rather than relying exclusively on outside approval.</p>\n<p><strong>Inner freedom involves developing the ability to respond thoughtfully even when your circumstances are constrained.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Remember Mortality: Memento Mori"
+      ],
+      [
+        7,
+        "External Events and Our Responses"
+      ],
+      [
+        11,
+        "Living in Accordance with Nature"
+      ],
+      [
+        15,
+        "The Importance of Virtuous Conduct"
+      ],
+      [
+        19,
+        "The Impermanence of Fame, Wealth and Status"
+      ],
+      [
+        22,
+        "Compassion, Understanding and Forgiveness"
+      ],
+      [
+        25,
+        "Examining the Judgments of the Mind"
+      ]
+    ],
+    "ideas": [
+      [
+        "Impermanence",
+        "Remembering that time is limited may help you clarify your priorities."
+      ],
+      [
+        "Judgments",
+        "Distinguish events from the responses and interpretations you form."
+      ],
+      [
+        "Virtue",
+        "Value justice, moderation and understanding."
+      ],
+      [
+        "Inner discipline",
+        "Focus on the quality of your conduct rather than fame or wealth."
+      ]
+    ],
+    "lessons": [
+      "Focus on actions you can influence.",
+      "Reflect before acting in anger.",
+      "Make everyday decisions consistent with your values."
+    ]
+  },
+  "karamazov-kardesler": {
+    "title": "The Brothers Karamazov",
+    "genre": "Philosophical and psychological novel",
+    "intro": "A novel examining faith, morality, freedom, crime and conscience through the conflicts within the Karamazov family.",
+    "body": "<p>Imagine a family with a selfish, greedy and irresponsible father and three very different sons.<br>One is passionate and impulsive; another is faithful and gentle; the third is intellectual and troubled by doubt.<br>The tensions between them extend far beyond their family ties.</p>\n<p>Their story becomes a profound conflict between morality and faith, passion and reason, hatred and love.</p>\n<p><em>The Brothers Karamazov</em> is much more than a murder mystery.<br>Dostoevsky explores some of humanity’s deepest moral and existential questions: family, God, freedom, ethics, guilt, conscience and belief.</p>\n<p>The father, <strong>Fyodor Pavlovich Karamazov,</strong> is portrayed as greedy, self-indulgent and irresponsible toward his children.<br>His conduct remains at the center of the family’s conflicts until his death.</p>\n<p>But the novel asks a more complicated question:<br>How much responsibility belongs to the father, and how much of his destructive behavior is reflected in the sons who despise him?</p>\n<p><strong>Dmitri,</strong> the eldest brother, is passionate, impulsive and frequently angry.<br>His conflicts with his father over money and their romantic rivalry make him a principal suspect when his father is murdered.</p>\n<p>Dmitri, also known as Mitya, struggles with a fundamental contradiction:</p>\n<p>He is repeatedly overwhelmed by his desires while also wrestling with questions of justice, honor and conscience.</p>\n<p>His story dramatizes the conflict between destructive impulses and the aspiration to live honorably.</p>\n<p><strong>Alyosha,</strong> the youngest brother, is a novice at a monastery.<br>Compassionate, forgiving and deeply influenced by religious faith, he offers an important moral counterpoint to the family’s conflicts.</p>\n<p>Alyosha is more than a conventionally good character.<br>Dostoevsky tests his faith against the realities of suffering, doubt and human wrongdoing, asking what it means to preserve compassion in such circumstances.</p>\n<p><strong>Ivan,</strong> the middle brother, approaches life through reason and philosophical inquiry.<br>He struggles with religious belief, particularly with the question of how a just divine order could coexist with profound suffering.</p>\n<p>One of Ivan’s most unsettling arguments concerns the suffering of innocent children:</p>\n<p><strong>He rejects the idea that the suffering of even one innocent child can simply be justified by a promised universal harmony.</strong></p>\n<p>Ivan’s inner conflicts eventually take on the form of an imagined encounter with the devil.<br>Through his philosophical doubts and psychological distress, Dostoevsky explores the torment associated with guilt and moral uncertainty.</p>\n<p><strong>Smerdyakov</strong> is a servant widely understood to be Fyodor Pavlovich’s illegitimate son.<br>Raised in a subordinate position and treated with contempt, he appears quiet while harboring considerable resentment.</p>\n<p>Smerdyakov is one of the novel’s most disturbing characters.<br>He is the actual murderer, but the novel also examines the influence of Ivan’s ideas and the broader family environment without erasing Smerdyakov’s responsibility.</p>\n<p><strong>Can silence, encouragement or deliberate indifference create a form of moral complicity?</strong></p>\n<p>Fyodor Pavlovich is murdered.<br>What follows is not only a criminal investigation but an examination of competing ideas about morality and responsibility.</p>\n<p>The narrative examines:<br>– Who committed the crime<br>– The intellectual and emotional circumstances surrounding it<br>– The conscience, testimony and contradictions of those involved</p>\n<p>Dostoevsky exposes the limitations of legal proceedings in resolving the full complexity of a person’s inner life, while also portraying the serious consequences of judicial error.</p>\n<p>A recurring philosophical conflict runs throughout the novel:</p>\n<p><strong>Without belief in God, what grounds moral obligations?</strong></p>\n<p>– Is faith a source of virtue, and how should it confront doubt?<br>– Does morality depend on religion, or can it arise independently?<br>– How does freedom relate to personal responsibility for wrongdoing?</p>\n<p>Dostoevsky gives these questions multiple competing voices rather than reducing them to a simple formula.<br>Readers are invited to examine their own moral assumptions.</p>\n<p>Viewed from the outside, the plot involves:<br>– A father<br>– Three acknowledged brothers<br>– A murder<br>– A trial</p>\n<p>Viewed from within, the novel also concerns:<br>– Reason struggling with conscience<br>– Desire in conflict with love<br>– Faith confronting nihilism and doubt<br>– The individual facing responsibility for wrongdoing</p>\n<p>Dostoevsky enters the inner worlds of his characters instead of merely describing them from a distance. Readers are encouraged to understand their contradictions while remaining attentive to the consequences of their choices.</p>\n<p>The Karamazov brothers can be understood as literary expressions of different human tendencies:<br>– The impulsiveness of Dmitri<br>– The compassion and faith of Alyosha<br>– The intellectual doubts of Ivan<br>– The resentment and moral evasions of Smerdyakov</p>\n<p>And sometimes the greatest danger lies in failing to recognize these tendencies in ourselves.</p>\n<p><strong>Harmful attitudes and irresponsible choices can profoundly affect other lives, even when they never culminate in a crime.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Fyodor Pavlovich: A Portrait of Irresponsibility"
+      ],
+      [
+        5,
+        "Dmitri (Mitya): Passion and the Suspicion of Crime"
+      ],
+      [
+        9,
+        "Alyosha: Faith, Compassion and Hope"
+      ],
+      [
+        11,
+        "Ivan: Reason, God and Existential Questions"
+      ],
+      [
+        15,
+        "Smerdyakov: Resentment and Responsibility"
+      ],
+      [
+        18,
+        "Murder and the Meaning of Guilt"
+      ],
+      [
+        21,
+        "Faith, Morality and Freedom"
+      ],
+      [
+        25,
+        "The Deeper Layers of the Novel"
+      ],
+      [
+        28,
+        "The Karamazovs as Reflections of Human Nature"
+      ]
+    ],
+    "ideas": [
+      [
+        "Family",
+        "Conflicts within the Karamazov family shape the novel’s plot."
+      ],
+      [
+        "The brothers",
+        "Dmitri, Ivan and Alyosha represent different approaches to thought and life."
+      ],
+      [
+        "Crime and conscience",
+        "The murder raises questions about legal and moral responsibility."
+      ],
+      [
+        "Faith and freedom",
+        "The novel explores evil, free will and compassion."
+      ]
+    ],
+    "lessons": [
+      "Consider the consequences of your moral decisions.",
+      "Remain open to differences in belief and thought.",
+      "Reflect on the relationship between responsibility and compassion."
+    ]
   }
 };
