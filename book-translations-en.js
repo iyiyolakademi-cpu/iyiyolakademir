@@ -3857,5 +3857,282 @@ window.IYABookEnglish = {
       "Value the accountability of those who hold power.",
       "Uphold the principles of equality and justice."
     ]
+  },
+  "dort-anlasma": {
+    "title": "The Four Agreements",
+    "genre": "Life and self-awareness",
+    "intro": "A guide inspired by Toltec wisdom, presenting four agreements for more conscious relationships and inner freedom.",
+    "body": "<p><strong>Throughout your life, you form powerful, often unspoken agreements with yourself, other people and the world.</strong><br>Many of them develop without your awareness.<br>These agreements:<br>– Tell you who you are.<br>– Influence how you understand your worth.<br>– Suggest how you are supposed to behave.</p>\n<p>But the fundamental question is:</p>\n<p><strong>Are these agreements genuinely yours, or are they beliefs you have inherited without questioning?</strong></p>\n<p>Don Miguel Ruiz’s <em>The Four Agreements</em> proposes a way to reconsider how you live.<br>It is an accessible yet challenging guide to examining the beliefs that shape your experience.</p>\n<p>Drawing inspiration from Toltec wisdom, the author proposes <strong>four fundamental agreements</strong> intended to encourage greater personal freedom and reduce unnecessary emotional suffering.</p>\n<p>The first agreement concerns the power of language.<br>– Your words affect both yourself and others.<br>– Language can comfort or harm.<br>– Careless judgments, false accusations and persistent negativity can damage relationships.</p>\n<p>This applies not only to how you speak to other people.<br><strong>The words you use when speaking to yourself matter as well.</strong></p>\n<p>Repeatedly telling yourself that you are a failure, that nobody loves you or that you are incapable can reinforce painful and limiting beliefs.</p>\n<p>Ruiz describes the influence of language through a metaphor drawn from his spiritual framework:</p>\n<p><strong>Words can spread harm or encourage understanding.</strong></p>\n<p>Therefore:<br>– Speak truthfully.<br>– Practice kindness.<br>– Choose language that respects both yourself and others.</p>\n<p>The second agreement encourages you to avoid taking everything personally.</p>\n<p>– Other people’s remarks may reflect their own experiences and perspectives.<br>– Praise and criticism do not necessarily provide a complete picture of your worth.<br>– Treating every opinion as a personal judgment can create unnecessary distress.</p>\n<p>For example, if someone calls you inadequate, their remark may reflect their own assumptions or concerns.<br>If you allow their opinion to determine your entire sense of worth:</p>\n<p><strong>You risk making your self-image dependent on someone else’s judgment.</strong></p>\n<p>This agreement invites you to remember:</p>\n<p><strong>Our impressions of other people and their impressions of us are not automatically objective truths.</strong></p>\n<p>This perspective may help reduce unnecessary emotional reactivity while still allowing you to recognize useful feedback and respond to genuinely harmful behavior.</p>\n<p>The third agreement addresses a common source of misunderstandings:<br><strong>Making assumptions.</strong></p>\n<p>– We may believe we know how another person feels.<br>– We sometimes avoid asking for clarification.<br>– We then build expectations or conflicts on conclusions that may be mistaken.</p>\n<p>Yet in many situations:</p>\n<p><strong>There is a significant difference between what happened and what we imagine happened.</strong></p>\n<p>Therefore:<br>– Communicate openly.<br>– Ask questions when something is unclear.<br>– Discuss uncertainty instead of filling gaps with guesses.</p>\n<p>Assumptions are interpretations rather than established facts, and they can be influenced by our fears and expectations.</p>\n<p>The final agreement emphasizes balance:<br><strong>Make the best effort you reasonably can in your present circumstances.</strong></p>\n<p>– Doing less than you intend may lead to regret.<br>– Pushing yourself beyond your limits may contribute to exhaustion.<br>– Making a realistic effort can help you develop a healthier relationship with your responsibilities.</p>\n<p>This agreement encourages sincerity and responsibility rather than perfectionism.<br>– Your performance may vary when you are tired.<br>– Difficult emotions and changing circumstances can affect what you are able to do.<br>Remember what matters:</p>\n<p><strong>Be willing to make an appropriate effort without demanding the impossible of yourself.</strong></p>\n<p>This attitude can encourage greater compassion toward yourself and patience toward other people.</p>\n<p>The book does not ask you to become perfect.<br>It encourages you to reconsider the beliefs and habits that unnecessarily restrict your life.</p>\n<p>– Choosing your words carefully can support trust.<br>– Avoiding unnecessary personalization may reduce emotional distress.<br>– Asking rather than assuming can deepen communication.<br>– Making a realistic effort supports growth without demanding perfection.</p>\n<p>Together, the four agreements point toward a broader principle:</p>\n<p><strong>Live more deliberately by examining the beliefs, words and choices that are within your influence.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        5,
+        "1. Speak with Integrity"
+      ],
+      [
+        11,
+        "2. Avoid Taking Everything Personally"
+      ],
+      [
+        18,
+        "3. Question Assumptions"
+      ],
+      [
+        24,
+        "4. Make Your Best Realistic Effort"
+      ],
+      [
+        29,
+        "What Can These Four Agreements Change?"
+      ]
+    ],
+    "ideas": [
+      [
+        "The power of words",
+        "Choose consciously how you speak to yourself and others."
+      ],
+      [
+        "Avoiding personalization",
+        "Do not make other people’s judgments the sole measure of your worth."
+      ],
+      [
+        "Assumptions",
+        "Address uncertainty through open communication."
+      ],
+      [
+        "Doing your best",
+        "Make an effort suited to your circumstances rather than pursuing perfection."
+      ]
+    ],
+    "lessons": [
+      "Choose your words carefully when speaking to yourself and others.",
+      "Distinguish other people’s reactions from your own worth.",
+      "Ask questions instead of making assumptions.",
+      "Evaluate your effort in light of your circumstances."
+    ]
+  },
+  "sapiens": {
+    "title": "Sapiens: A Brief History of Humankind",
+    "genre": "History and anthropology",
+    "intro": "An exploration of humanity’s past, shared narratives, social transformations and questions about the future.",
+    "body": "<p><strong>Where did we come from?</strong><br>How did we become what we are today?<br>And, more importantly, what are we doing now?</p>\n<p>Yuval Noah Harari’s <em>Sapiens</em> seeks answers to these questions by examining the deeper patterns of human history.</p>\n<p>The book is not simply a chronological account of events.<br>It explores humanity and the ways people create and share stories about their existence.</p>\n<p>Humans are part of the animal kingdom. Our ancestors lacked many of the physical advantages of other species, yet developed remarkable capacities for communication, imagination and cooperation.</p>\n<p>Harari organizes the opening of his account around what he calls the <strong>Cognitive Revolution,</strong> beginning approximately 70,000 years ago. The precise timing and nature of these developments remain subjects of scientific debate.</p>\n<p>In Harari’s interpretation, humans developed increasingly sophisticated abilities to construct shared meanings.<br>Religions, nations, money, laws and social norms can depend on collective beliefs and institutions. Their social consequences are real even when their existence depends on human agreement.</p>\n<p>This leads to one of the book’s central arguments:</p>\n<p><strong>Shared narratives can allow large numbers of people to cooperate.</strong></p>\n<p>Empires, religious communities, states and trading networks have all relied in part on common institutions, expectations and beliefs.</p>\n<p>Human societies continued to develop new ways of obtaining resources, organizing populations and expanding cooperation.</p>\n<p>The <strong>Agricultural Revolution</strong> was another major turning point.<br>Harari controversially interprets it as a development that brought significant costs alongside its benefits.</p>\n<p>In his account, the transition from hunting and gathering to settled agriculture created demanding new relationships between people, crops, land and labor.</p>\n<p>Agriculture supported larger populations, but in many settings it was also associated with:<br>– Labor-intensive routines<br>– Population growth<br>– Increased exposure to certain diseases<br>– More pronounced social hierarchies</p>\n<p>This discussion invites a question:<br><strong>Does every improvement in material circumstances necessarily increase personal freedom?</strong></p>\n<p>Settled agriculture changed humanity’s relationship with the natural environment.<br>Ownership and control of land became increasingly important in many societies, creating new institutions and conflicts.</p>\n<p>Human communities also became increasingly interconnected.<br>These connections arose through exchange, cooperation and, frequently, conquest or coercion.</p>\n<p>Harari examines three major forces of integration:<br>– <strong>Money:</strong> a system of exchange supported by shared trust.<br>– <strong>Religion:</strong> systems of belief and social organization.<br>– <strong>Empires:</strong> political structures bringing different populations under common authority.</p>\n<p>As large institutions developed, people became more interconnected while also encountering new forms of dependency and inequality.</p>\n<p>Harari’s account emphasizes the role of power in shaping historical outcomes.</p>\n<p><strong>Historical institutions often reflect struggles over authority and resources, rather than a consistent movement toward justice.</strong></p>\n<p>From this perspective, even familiar modern institutions deserve closer examination.</p>\n<p>Borders, national identities and legal systems developed through historical processes.<br>People can become deeply dependent on institutions that earlier generations created.</p>\n<p>The <strong>Industrial Revolution</strong> dramatically accelerated production and transformed societies.<br>It also brought challenges associated with mechanization, urbanization, intensive resource extraction and exploitative working conditions.</p>\n<p>Harari invites readers to consider whether increased productive capacity and consumption should always be understood as progress.</p>\n<p>Consider one contrast:</p>\n<p>Many earlier communities organized their lives around physical labor and direct interaction with their surroundings, while modern routines may involve offices, screens and commercial environments. Both kinds of life contain benefits and difficulties.</p>\n<p><strong>How should we evaluate the gains and costs of such a transformation?</strong></p>\n<p>The book raises the question of whether historical developments have produced a corresponding increase in human happiness.</p>\n<p>Harari asks readers to consider:</p>\n<p><strong>Are people today necessarily more satisfied with their lives than people in distant periods of history?</strong></p>\n<p>Modern populations have benefited from improvements such as longer average life expectancy in many regions and greater access to resources.<br>Nevertheless, material abundance does not guarantee individual satisfaction, and direct comparisons of happiness across millennia remain difficult.</p>\n<p>The book explores whether happiness depends not only on technology and comfort but also on expectations, relationships and the meaning people find in their lives.</p>\n<p><em>Sapiens</em> reexamines conventional narratives of progress by considering how everyday decisions, shared beliefs and unintended consequences have helped shape the modern world.</p>\n<p><strong>What might humanity do next?</strong></p>\n<p>The book does not provide a single practical answer. Instead, it encourages reflection.</p>\n<p>Its final discussions raise significant questions about the future of the human species:</p>\n<p>– What makes us human?<br>– Could a hypothetical transfer of consciousness to machines change our understanding of identity?<br>– What ethical questions arise from genetic engineering?<br>– How might artificial intelligence affect human freedom and agency?</p>\n<p>Humanity has developed technologies that can increasingly influence its own biology and social environment.<br>The future is therefore affected by choices we make, although many outcomes remain uncertain.</p>\n<p>These choices deserve careful ethical consideration rather than unquestioning confidence in technological progress.</p>\n<p><em>Sapiens</em> begins as a broad account of human history and ends by challenging assumptions about the future.<br>It combines historical evidence with sweeping interpretations, some of which remain debated.</p>\n<p>Rather than offering a predetermined destination, it invites readers to consider where humanity has been and where it might be going.</p>\n<p>This questioning approach is a distinctive feature of the book.</p>\n<p>The book offers more than historical information.<br>It invites readers to look at familiar institutions and their own assumptions from a different perspective.</p>\n<p>Understanding the past can help illuminate contemporary problems.<br>Historical awareness is one important resource for making informed decisions about the future.</p>\n<p>After engaging with the book, readers may look differently at news, political arguments, advertising and the identities offered by consumer brands.</p>\n<p>Harari encourages readers to recognize the stories and institutions that influence their understanding of themselves.</p>\n<p>Ultimately, this raises a personal question:</p>\n<p><strong>Will you accept familiar narratives without examination, or evaluate them and make your own considered choices?</strong></p>\n<p>For this reason, <em>Sapiens</em> can serve as a starting point for reconsidering how we understand humanity, society and ourselves.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "The Cognitive Revolution"
+      ],
+      [
+        10,
+        "The Agricultural Revolution"
+      ],
+      [
+        15,
+        "The Unification of Humankind"
+      ],
+      [
+        22,
+        "The Industrial Revolution"
+      ],
+      [
+        27,
+        "Happiness and Meaning"
+      ],
+      [
+        33,
+        "The Future of Humanity"
+      ],
+      [
+        39,
+        "Conclusion"
+      ]
+    ],
+    "ideas": [
+      [
+        "Cognitive Revolution",
+        "Shared narratives can support cooperation on a large scale."
+      ],
+      [
+        "Agricultural Revolution",
+        "The book questions the costs of settled agricultural life for individuals."
+      ],
+      [
+        "Unification",
+        "It examines the social roles of money, religion and empires."
+      ],
+      [
+        "Modern life",
+        "It questions the relationship between technological development and happiness."
+      ],
+      [
+        "Future",
+        "Genetic engineering and artificial intelligence raise new questions about humanity’s future."
+      ]
+    ],
+    "lessons": [
+      "Do not assume progress and happiness are identical.",
+      "Question how social conventions and institutions developed.",
+      "Study the past to better understand the present.",
+      "Consider the ethical implications of technological advances."
+    ]
+  },
+  "yasam-bilgeligi-uzerine-aforizmalar": {
+    "title": "Aphorisms on the Wisdom of Life",
+    "genre": "Philosophy of life",
+    "intro": "Philosophical reflections on happiness, desire, wealth, reputation, solitude and inner balance.",
+    "body": "<p>One of life’s fundamental questions is: <strong>How should we live?</strong><br>Where might we find happiness, how can we respond to suffering, and what constitutes wisdom?</p>\n<p>The nineteenth-century philosopher Arthur Schopenhauer examines these questions in <em>Aphorisms on the Wisdom of Life.</em><br>Although his philosophy is often described as pessimistic, it contains practical reflections on living more consciously.</p>\n<p>Schopenhauer places particular emphasis on the importance of a person’s inner life as a source of well-being.</p>\n<p>Wealth, reputation and social status may provide advantages or temporary pleasures, but they do not necessarily produce lasting contentment.<br>He regards inner disposition as particularly important.</p>\n<p>One of his central insights can be expressed as follows:<br><strong>Do not make happiness depend exclusively on external circumstances.</strong></p>\n<p>The work identifies three broad categories that influence a person’s experience of life:</p>\n<p><strong>What a person is:</strong> character, health, intellectual abilities and temperament.</p>\n<p><strong>What a person has:</strong> possessions, wealth and material resources.</p>\n<p><strong>How a person appears to others:</strong> reputation, social standing and public opinion.</p>\n<p>Schopenhauer regards the first category as especially important.<br>Possessions and reputations can change, while personal characteristics shape how we experience the world.</p>\n<p>He argues that people benefit from living in a manner suited to their own dispositions and capacities.</p>\n<p>Simply imitating another person’s life may lead to dissatisfaction.<br>Wisdom involves understanding your own nature and choosing a way of living appropriate to it.</p>\n<p>Self-knowledge and a degree of inner balance are therefore central to Schopenhauer’s practical philosophy.</p>\n<p>The work repeatedly returns to questions of desire, pleasure and satisfaction.</p>\n<p>Human desires can continually renew themselves.<br>Once one wish is fulfilled, another may take its place. A life devoted exclusively to seeking new pleasures may therefore offer little lasting contentment.</p>\n<p>Schopenhauer recommends moderation: <strong>learning to limit unnecessary desires rather than becoming governed by them.</strong></p>\n<p>He also considers the relationship between wealth and well-being.</p>\n<p>Money is valuable for meeting needs, reducing insecurity and expanding choices.<br>Schopenhauer nevertheless questions whether accumulating wealth beyond what serves a person’s life necessarily leads to greater satisfaction.</p>\n<p>He emphasizes the value of intellectual interests, knowledge, art and a rich inner life alongside material resources.</p>\n<p>Another important topic is <strong>fame and reputation.</strong></p>\n<p>Reputation depends on other people’s opinions. An excessive concern with fame can make a person increasingly dependent on judgments beyond their control.</p>\n<p>Greater independence can involve attending to your own values and well-being rather than making public approval your only guide.</p>\n<p>Schopenhauer also places considerable importance on <strong>solitude.</strong></p>\n<p>Although people often seek companionship, he argues that time alone can provide opportunities for reflection and self-understanding.</p>\n<p>People with developed intellectual interests may find solitude rewarding.<br>However, valuing time alone need not mean rejecting friendship, connection or emotional support.</p>\n<p>The work also addresses suffering as an unavoidable aspect of human existence.</p>\n<p>Schopenhauer views life as containing substantial hardship and dissatisfaction.<br>His practical reflections consider how people might reduce avoidable suffering and respond to circumstances they cannot entirely escape.</p>\n<p>Difficult experiences can sometimes encourage patience and reflection, although suffering does not automatically produce wisdom.<br>His approach emphasizes living thoughtfully within an imperfect world rather than expecting permanent pleasure.</p>\n<p>Several practical implications of this philosophy can be summarized as follows:</p>\n<p><strong>Understand your own nature and circumstances.</strong></p>\n<p><strong>Practice moderation in your desires.</strong></p>\n<p><strong>Remember the limits of wealth and fame as sources of happiness.</strong></p>\n<p><strong>Use chosen periods of solitude for reflection and intellectual development.</strong></p>\n<p><strong>Seek a thoughtful, meaningful way of living despite unavoidable difficulties.</strong></p>\n<p>Schopenhauer’s aphoristic style lends itself to concise reflections about everyday life.</p>\n<p>Personal character and disposition can matter more to well-being than possessions alone.</p>\n<p>Intellectual interests can provide forms of enrichment that material accumulation cannot replace.</p>\n<p>Time alone may be rewarding when it allows a person to pursue meaningful interests and reflection.</p>\n<p>These reflections summarize important themes of the work rather than presenting verified verbatim quotations.</p>\n<p><em>Aphorisms on the Wisdom of Life</em> encourages readers to reconsider the sources of satisfaction in their lives.</p>\n<p>Self-knowledge, moderation and a rich inner life may help cultivate contentment, alongside the importance of meeting practical needs and maintaining supportive relationships.</p>\n<p>By stepping back from unnecessary social pressures and examining what truly matters, a person may develop a more balanced approach to both happiness and hardship.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "Happiness and the Inner Life"
+      ],
+      [
+        5,
+        "Three Factors Affecting Happiness"
+      ],
+      [
+        10,
+        "Understanding Your Own Nature"
+      ],
+      [
+        13,
+        "Desire and Satisfaction"
+      ],
+      [
+        16,
+        "Wealth"
+      ],
+      [
+        19,
+        "Fame and Reputation"
+      ],
+      [
+        22,
+        "Solitude"
+      ],
+      [
+        25,
+        "Suffering and Wisdom"
+      ],
+      [
+        28,
+        "The Art of Living"
+      ],
+      [
+        34,
+        "Aphoristic Reflections"
+      ],
+      [
+        39,
+        "Conclusion"
+      ]
+    ],
+    "ideas": [
+      [
+        "Inner richness",
+        "Schopenhauer emphasizes character and the inner life as important influences on happiness."
+      ],
+      [
+        "Desire",
+        "Constantly wanting more can make contentment difficult."
+      ],
+      [
+        "Fame and wealth",
+        "External achievements do not guarantee lasting peace."
+      ],
+      [
+        "Solitude",
+        "Time alone can provide opportunities for self-understanding."
+      ],
+      [
+        "Practical wisdom",
+        "A thoughtful and moderate life remains possible amid difficulties."
+      ]
+    ],
+    "lessons": [
+      "Try to understand your own nature.",
+      "Keep desires and expectations in perspective.",
+      "Avoid making yourself entirely dependent on other people’s opinions.",
+      "Make meaningful use of time spent alone.",
+      "Value inner development alongside material achievements."
+    ]
+  },
+  "borsada-tek-basina": {
+    "title": "One Up on Wall Street",
+    "genre": "Financial literacy",
+    "intro": "An investment guide exploring everyday observations, company research and long-term investment discipline.",
+    "body": "<p>The stock market can seem complicated and accessible only to professionals.<br>Peter Lynch and John Rothchild challenge this impression in <em>One Up on Wall Street.</em></p>\n<p>Lynch argues that individual investors may sometimes identify opportunities overlooked by professional fund managers because of their everyday experiences and familiarity with particular businesses.</p>\n<p>A central principle of his approach is to begin with businesses you can understand, then investigate them thoroughly before investing.</p>\n<p>During his years managing the Magellan Fund, Peter Lynch achieved a notable investment record.<br>His approach emphasized disciplined research and an understanding of businesses rather than complexity for its own sake.</p>\n<p>Lynch believes individual investors can discover useful starting points for research through ordinary experiences: popular products, growing companies and innovations entering everyday life.</p>\n<p>Professionals may overlook some of these developments.<br>However, recognizing a promising product is only the beginning of an investment analysis, not a guarantee of stock market gains.</p>\n<p><strong>Research</strong> lies at the center of Lynch’s approach.</p>\n<p>Before purchasing a stock, examine the business behind it.<br>What does the company sell?<br>How are earnings developing?<br>What is its financial position and debt burden?</p>\n<p>Investing in a business you do not understand or have not adequately researched can expose you to risks you have not considered.</p>\n<p>Lynch’s approach emphasizes knowing what you own and understanding why you own it.</p>\n<p>One notable feature of the book is Lynch’s classification of companies into six categories:</p>\n<p><strong>Slow growers:</strong> mature companies with relatively modest earnings growth.</p>\n<p><strong>Fast growers:</strong> companies with potentially rapid expansion, often accompanied by greater uncertainty.</p>\n<p><strong>Cyclicals:</strong> businesses whose earnings fluctuate with economic or industry cycles.</p>\n<p><strong>Turnarounds:</strong> struggling companies that may recover, but may also fail.</p>\n<p><strong>Asset plays:</strong> companies whose valuable assets may not be fully reflected in their market prices.</p>\n<p><strong>Stalwarts:</strong> established businesses with relatively steady, moderate growth.</p>\n<p>This classification helps investors understand different business characteristics, expectations and sources of risk.</p>\n<p>Another important theme is <strong>patience.</strong></p>\n<p>Stock prices can fluctuate substantially in the short term.<br>A long-term perspective may help investors avoid unnecessary reactions, but it cannot guarantee profits.</p>\n<p>A stock need not rise immediately after purchase.<br>Some successful investments develop over years, while others disappoint despite a long holding period.</p>\n<p>Lynch discusses stocks that increase tenfold, which he calls tenbaggers.<br>Such exceptional outcomes feature in his investment experience, but they are neither predictable nor guaranteed. Patience must be accompanied by continuing research.</p>\n<p>One major challenge for investors is managing emotional reactions.</p>\n<p>Selling solely because of fear after a price decline, or buying impulsively after a rapid increase, can undermine a carefully considered strategy.</p>\n<p>A disciplined investor follows a considered plan while remaining willing to revise it when new evidence changes the investment case.</p>\n<p>Impatience and emotional decision-making can become important sources of investment risk.</p>\n<p>Lynch also emphasizes <strong>long-term thinking.</strong></p>\n<p>Short-term price movements do not necessarily reflect changes in the underlying business.<br>Nevertheless, developments that materially affect a company’s prospects should not be ignored.</p>\n<p>Buying a stock means acquiring an ownership interest in a business.<br>This perspective encourages investors to consider the company’s operations and future prospects rather than focusing exclusively on trading its shares.</p>\n<p><strong>Evaluate whether the underlying business, its valuation and its risks justify owning a share of it.</strong></p>\n<p>The book therefore contains lessons about investor psychology as well as company analysis.</p>\n<p>Knowledge, discipline and composure can help investors make more consistent decisions.</p>\n<p>Market fluctuations are unavoidable, and even patient, well-informed investors can lose money.<br>A disciplined approach helps manage decisions without eliminating risk.</p>\n<p>Lynch’s approach demonstrates how investment analysis can be organized around accessible principles, while recognizing that successful implementation requires effort and judgment.</p>\n<p><strong>Notice businesses and products encountered in everyday life as potential research leads.</strong></p>\n<p><strong>Understand what you are buying and investigate the company before investing.</strong></p>\n<p><strong>Be patient, but reassess the investment when its underlying fundamentals change.</strong></p>\n<p><strong>Think like a part-owner of a business and consider your long-term objectives.</strong></p>\n<p><strong>Follow a considered plan rather than acting on impulse.</strong></p>\n<p>Ultimately, Lynch’s central argument is:</p>\n<p>Professional investors do not possess an exclusive ability to identify worthwhile investments.<br>Individual investors can also research businesses and make informed choices, although returns vary and losses remain possible.</p>\n<p><strong>Investing is a process of research, risk assessment and disciplined judgment, not a promise of predictable gains.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Everyday Research Opportunities"
+      ],
+      [
+        6,
+        "Company Research"
+      ],
+      [
+        10,
+        "Six Categories of Companies"
+      ],
+      [
+        18,
+        "Patience"
+      ],
+      [
+        22,
+        "Investor Psychology"
+      ],
+      [
+        26,
+        "Long-Term Thinking"
+      ],
+      [
+        33,
+        "Core Principles"
+      ],
+      [
+        39,
+        "Conclusion"
+      ]
+    ],
+    "ideas": [
+      [
+        "Observation",
+        "Products and businesses encountered in everyday life can provide research leads."
+      ],
+      [
+        "Research",
+        "Examine a company’s operations, earnings and debt."
+      ],
+      [
+        "Company categories",
+        "Distinguish businesses with different growth and valuation characteristics."
+      ],
+      [
+        "Patience and discipline",
+        "Evaluate company fundamentals rather than relying solely on short-term price changes."
+      ]
+    ],
+    "lessons": [
+      "Research investments you do not understand before committing money.",
+      "Follow a plan rather than making emotional decisions.",
+      "Evaluate a company from the perspective of an owner.",
+      "Remember that investing involves risk and returns are not guaranteed."
+    ]
   }
 };
