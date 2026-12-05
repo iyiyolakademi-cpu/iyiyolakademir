@@ -1789,5 +1789,265 @@ window.IYABookEnglish = {
       "Take time to question your own values.",
       "Approach people experiencing loneliness with understanding."
     ]
+  },
+  "da-vinci-sifresi": {
+    "title": "The Da Vinci Code",
+    "genre": "Mystery and thriller",
+    "intro": "A novel in which Robert Langdon and Sophie Neveu pursue a mystery woven through art and symbols.",
+    "body": "<p>A <strong>mysterious murder at the Louvre…</strong><br><strong>Symbols left behind by the victim, clues hidden in Leonardo da Vinci’s paintings…</strong><br>And at the center of it all, a secret concealed for centuries: <strong>the Holy Grail.</strong><br>Dan Brown’s <em>The Da Vinci Code</em> intertwines suspense, history, religion, art and symbolism in <strong>a breathtaking intellectual puzzle.</strong></p>\n<p>The novel is more than a conventional thriller;<br>it invites readers to question religious narratives through a fictional story about centuries-old secrets.<br>Once you enter its world, it is difficult to leave before the final page.</p>\n<p>The story begins with the murder of the Louvre’s chief curator, <strong>Jacques Saunière.</strong><br>But this is no ordinary murder.<br>Before dying, Saunière draws <strong>mysterious symbols on his body</strong> and leaves <strong>coded messages</strong> near Da Vinci’s paintings.</p>\n<p>The French police summon the symbology expert <strong>Robert Langdon.</strong><br>At the scene, Langdon encounters Saunière’s granddaughter, the cryptologist <strong>Sophie Neveu.</strong></p>\n<p>And so begins a pursuit that stretches from works of art to secret societies, from history to legend.</p>\n<p>Saunière is not merely a museum employee.<br>In the novel, he is a guardian of a secret brotherhood called the <strong>Priory of Sion.</strong><br>Its mission is to protect <strong>the secret of the Holy Grail</strong> that has supposedly been hidden for centuries.</p>\n<p>Standing against them are antagonists associated with <strong>Opus Dei</strong> in Brown’s fictional portrayal.<br>Among them is <strong>Silas,</strong> an assassin with albinism who is prepared to go to extreme lengths to suppress the secret.</p>\n<p><strong>In the story, the Holy Grail is not an object;<br>it represents a hidden truth.<br>And that supposed truth could shake the foundations of Christianity.</strong></p>\n<p>One of the features that makes Brown’s story so compelling is the way he turns real works of art into puzzles for his characters.</p>\n<p>– Leonardo da Vinci’s <strong>The Last Supper</strong><br>– The expression on the face of the <strong>Mona Lisa</strong><br>– The proportions of the <strong>Vitruvian Man</strong></p>\n<p>In the fictional mystery, these works conceal <strong>symbols.</strong><br>As Langdon and Sophie decipher each clue, they approach an even deeper secret.</p>\n<p><strong>Could art be a language of the divine?<br>Or do historical narratives sometimes show us only what their authors want us to see?</strong></p>\n<p>The novel’s greatest turning point is its fictional proposition:<br><strong>The Holy Grail is not a cup, but a woman.</strong></p>\n<p>According to the theory presented in the novel:<br>– <strong>Jesus married Mary Magdalene</strong><br>– Their descendants survive to the present day<br>– The Church has supposedly shaped historical accounts to conceal this claim</p>\n<p>If this alleged information became public within the story,<br>the Church’s long-established authority would be <strong>challenged.</strong></p>\n<p>That is why <strong>a battle of minds</strong> unfolds between those who protect the Grail and those who seek to destroy its secret.</p>\n<p>The book leaves readers with a difficult question:</p>\n<p>Are our beliefs founded on history itself, or on a carefully constructed narrative?</p>\n<p>– Which knowledge is regarded as sacred?<br>– What has been censored?<br>– How have women been represented in the history of Christianity?</p>\n<p>While Langdon examines historical documents, art and religion through his scholarly perspective,<br>Sophie confronts her own family history and past.</p>\n<p>Their journey becomes more than a process of cracking codes;<br>it becomes <strong>an examination of belief itself.</strong></p>\n<p>Robert and Sophie follow the trail from the streets of Paris to London’s <strong>Temple Church</strong> and Scotland’s <strong>Rosslyn Chapel.</strong><br>Every stop reveals a new secret.<br>Every secret provides the key to the next destination.</p>\n<p>As they evade the police, escape danger and find new allies,<br>what they truly seek is <strong>the truth.</strong><br>And that pursuit leads them toward a very different ending…</p>\n<p>One of Dan Brown’s greatest storytelling achievements is his ability to blend fiction with reality so convincingly that:</p>\n<p>The reader cannot help asking, <strong>Could this really happen?</strong></p>\n<p>– Real organizations such as Opus Dei, alongside the fictionalized Priory of Sion<br>– Real paintings and architectural landmarks<br>– Controversial religious theories</p>\n<p>In this respect, the book is more than a thriller;<br>it is a labyrinth of ideas that encourages readers <strong>to investigate, question and learn.</strong></p>\n<p><em>The Da Vinci Code</em> is more than a detective story;</p>\n<p>It is an imaginative exploration of a sweeping intellectual conspiracy.<br>And in the end it leaves you with this question:</p>\n<p><strong>What offers greater security: the facts, or the things we believe?</strong></p>\n<p><em>Editor’s note: The novel’s religious and historical conspiracy claims are elements of fiction and should not be treated as verified historical facts.</em></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        2,
+        "A Murder Opens the Door: The Chain of Codes Begins"
+      ],
+      [
+        5,
+        "Opus Dei and the Knights Templar: Forces Pursuing the Holy Grail"
+      ],
+      [
+        8,
+        "Art, Ciphers and Codes: Every Painting Is a Message"
+      ],
+      [
+        12,
+        "The Holy Grail in the Novel: The Alleged Bloodline of Jesus"
+      ],
+      [
+        16,
+        "Shattered Beliefs: History or Fiction?"
+      ],
+      [
+        21,
+        "A Race Against Time: London, Paris and Rosslyn"
+      ],
+      [
+        23,
+        "Fact or Fiction?"
+      ]
+    ],
+    "ideas": [
+      [
+        "Mystery",
+        "The murder at the Louvre begins a chain of coded clues."
+      ],
+      [
+        "Art",
+        "Paintings and symbols become fictional puzzles."
+      ],
+      [
+        "Belief",
+        "The characters encounter controversial claims about history and religion."
+      ],
+      [
+        "Fiction and fact",
+        "The novel combines historical elements with fictional theories."
+      ]
+    ],
+    "lessons": [
+      "Support your curiosity with research and learning.",
+      "Distinguish claims from verified historical information.",
+      "Approach artworks from different perspectives."
+    ]
+  },
+  "bir-omur-nasil-yasanir": {
+    "title": "How to Live a Lifetime?",
+    "genre": "Life and culture",
+    "intro": "Advice on reading, travel, education, relationships and making meaningful use of time.",
+    "body": "<p>As life rushes by, should we not stop and ask:<br><strong>How can we live a more fulfilling life?</strong><br><strong>What should we read, where should we go, and with whom should we spend our time?</strong><br>And most importantly:</p>\n<p><strong>How can we live an entire lifetime without wasting our time?</strong></p>\n<p>This book offers not only the experiences of historian <strong>İlber Ortaylı</strong> but also the compass of someone who understands reading, thinking, traveling and living.<br>Throughout its pages, advice shaped by lived experience flows <strong>beyond academic knowledge.</strong></p>\n<p>For İlber Ortaylı, <strong>books do more than provide information;<br>they educate the mind, refine taste and shape the individual.</strong></p>\n<p>– It is limiting for young people to immerse themselves exclusively in exam preparation books.<br>– Reading <strong>literature, history and philosophy</strong> develops the ability to think.<br>– Everyone should have a <strong>foundational reading list.</strong><br>– Different books suit different ages and stages of life.</p>\n<p><strong>Read widely so that your words have substance.</strong></p>\n<p>Ortaylı believes that people <strong>should not confine themselves to the city where they live.</strong><br>Seeing new places teaches us and helps shape our character.</p>\n<p>– Young people should experience <strong>European cities</strong> when possible.<br>– They should also discover <strong>the cities of Anatolia:</strong> Sivas, Erzurum, Amasya, Konya…<br>– A city is made not just of buildings but of <strong>history, atmosphere and culture.</strong></p>\n<p><strong>A lifetime need not be spent on the same street.<br>Explore other streets, too.</strong></p>\n<p>A <strong>diploma alone is not enough</strong> for a good life.<br>While criticizing shortcomings in education, Ortaylı emphasizes the importance of cultivating <strong>one’s own curiosity.</strong></p>\n<p>– What matters is not simply <strong>getting into university</strong> but becoming a genuinely educated person.<br>– Young people should <strong>know themselves</strong> before choosing a profession.<br>– Education is not a race; it is <strong>the development of character.</strong></p>\n<p><strong>Do not read merely for the sake of reading.<br>Read in order to think.</strong></p>\n<p>Life develops not only through knowledge but through <strong>the right relationships.</strong><br>Unhealthy friendships can exhaust us, lead us astray and encourage intellectual complacency.</p>\n<p>– Seek <strong>quality in friendship,</strong> not numbers.<br>– Talk with <strong>intelligent, cultured and open-minded people.</strong><br>– Avoid <strong>shallow conversations, petty disputes and gossip.</strong></p>\n<p><strong>Being alone can be preferable to losing your sense of self in a crowd.</strong></p>\n<p>One of the subjects emphasized throughout the book is <strong>time management.</strong><br>Ortaylı’s advice is straightforward:</p>\n<p>– Avoid <strong>unnecessary dependence on screens.</strong><br>– Spending endless hours on social media can impoverish your intellectual life.<br>– Life is short; give your attention to <strong>what matters.</strong><br>– Repeatedly wasting today leaves less opportunity for tomorrow.</p>\n<p><strong>Procrastination can be one of the greatest obstacles to a fulfilling life.</strong></p>\n<p>İlber Ortaylı values not only individual achievement but also <strong>cultural roots.</strong></p>\n<p>– A society unfamiliar with <strong>its history</strong> risks losing touch with its roots.<br>– <strong>Art and music</strong> are not merely pleasures; they help form identity.<br>– People unfamiliar with their geography, cities and literature may become <strong>alienated from their own culture.</strong></p>\n<p><strong>Culture is more than a diploma, a résumé or fame.</strong></p>\n<p>Living a fulfilling life requires not only knowledge but also <strong>manners, grace and courtesy.</strong></p>\n<p>– <strong>Table manners, the way we speak and the way we dress</strong> all matter.<br>– Knowing how to <strong>listen</strong> is as much a virtue as knowing how to criticize.<br>– Living well is an art of enjoyment, but one that requires <strong>refinement.</strong></p>\n<p><strong>No matter how much you know,<br>your humanity is expressed through the way you treat others.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Reading: A Powerful Way to Develop Yourself"
+      ],
+      [
+        6,
+        "Travel: Broadening Your Cultural Horizons"
+      ],
+      [
+        9,
+        "Education: Developing the Mind Rather Than Memorizing"
+      ],
+      [
+        12,
+        "Relationships: The People You Spend Time With Matter"
+      ],
+      [
+        15,
+        "Time: Do Not Waste Your Most Valuable Resource"
+      ],
+      [
+        18,
+        "Culture and Identity: Know Yourself and Your Roots"
+      ],
+      [
+        21,
+        "The Art of Living: Grace, Manners and Bearing"
+      ]
+    ],
+    "ideas": [
+      [
+        "Reading",
+        "Expand your intellectual world with books from different fields."
+      ],
+      [
+        "Travel",
+        "Discover new places through their history and culture."
+      ],
+      [
+        "Education",
+        "Develop curiosity beyond memorization."
+      ],
+      [
+        "Time",
+        "Direct your attention toward activities you value."
+      ],
+      [
+        "Manners",
+        "Complement knowledge with courtesy and listening skills."
+      ]
+    ],
+    "lessons": [
+      "Read regularly and across diverse subjects.",
+      "Remain open to cultural experiences and new learning.",
+      "Use your time consciously."
+    ]
+  },
+  "mutlu-olma-sanati": {
+    "title": "The Art of Being Happy",
+    "genre": "Philosophy of life",
+    "intro": "Schopenhauer’s philosophical reflections on desire, contentment, inner peace and moderation.",
+    "body": "<p><strong>Life is difficult.</strong><br><strong>Pain, anxiety, disappointment and dissatisfaction</strong> can follow us.<br>Yet despite all of this, people search for <strong>a way to be happy.</strong><br>Arthur Schopenhauer offers a different perspective:</p>\n<p><strong>Happiness may lie less in what we gain than in the suffering we avoid.</strong></p>\n<p><em>The Art of Being Happy</em> is not a <strong>recipe for happiness.</strong><br>Unlike modern positive-thinking books, it offers a <strong>realistic, simple and sometimes severe</strong> philosophy of life.<br>For Schopenhauer, the aim is less about attaining perfect happiness than about <strong>reducing unhappiness.</strong></p>\n<p>For Schopenhauer, <strong>happiness</strong> is often a temporary relief.<br>People desire something, obtain it and immediately move on to another desire.<br>Happiness becomes not a destination but <strong>a brief pause between forms of suffering.</strong></p>\n<p><strong>Life can seem like a rocking chair: moving back and forth without getting anywhere.</strong></p>\n<p>Someone who seeks happiness exclusively <strong>in external circumstances</strong> may remain dissatisfied.<br>– More money<br>– Greater success<br>– A larger house<br>Once the desire is fulfilled, <strong>its appeal can quickly fade.</strong></p>\n<p>Schopenhauer discusses <strong>three principal dimensions</strong> of human happiness:</p>\n<p><strong>What we are</strong> (character, mental constitution and temperament)</p>\n<p><strong>What we have</strong> (property, money and possessions)</p>\n<p><strong>How others regard us</strong> (reputation, respect and relationships)</p>\n<p>The underlying idea is that <strong>inner qualities matter greatly to well-being.</strong><br>Money can be lost, people can leave and status can disappear…<br>But <strong>character and a cultivated mind</strong> can help us remain resilient.</p>\n<p>Schopenhauer favors <strong>contentment over possession.</strong><br>Possessions are external and easily lost.<br>Contentment, by contrast, is a state of mind.</p>\n<p>His approach encourages us to:<br>– <strong>Simplify our needs</strong><br>– <strong>Desire fewer things</strong><br>– Distinguish <strong>genuine needs</strong> from wants</p>\n<p><strong>Wealth can mean needing less rather than owning more.</strong></p>\n<p>In short,<br>happiness may come not from acquiring more but from <strong>reducing unnecessary needs.</strong></p>\n<p>One of the greatest obstacles to happiness is <strong>constantly comparing yourself with others.</strong><br>Such comparisons can become psychologically corrosive.</p>\n<p>– If someone else’s success constantly troubles you<br>– If you envy their possessions<br>– If your sense of worth depends entirely on <strong>external comparisons</strong><br>then peace of mind becomes difficult to achieve.</p>\n<p>There will often be someone who has more.<br>And while looking toward them, you may <strong>overlook the value of what you already have.</strong></p>\n<p>Schopenhauer sees <strong>solitude not merely as a deficiency but as a potential strength.</strong><br>Some people seek constant company, while those with a rich intellectual life may also enjoy spending time alone.</p>\n<p><strong>Solitude can offer room for reflection and personal growth.</strong></p>\n<p>Throughout the work, these themes emerge:<br>– Crowds can encourage superficiality<br>– Noise can disrupt concentration<br>– Superficial relationships can interfere with deep reflection</p>\n<p><strong>Someone seeking happiness can benefit from learning to be comfortable in their own company.</strong></p>\n<p>There are many things in life <strong>you cannot control.</strong><br>Yet there is often something you can influence:<br><strong>how you respond to events.</strong></p>\n<p>– <strong>Do not magnify small problems</strong><br>– Be patient with others’ mistakes<br>– Avoid dwelling on chance events<br>– Adapt to circumstances when you cannot change them</p>\n<p>Here, Schopenhauer’s approach has something in common with Stoicism:<br><strong>Rather than controlling everything that happens, cultivate the way you respond.</strong></p>\n<p>Schopenhauer values <strong>thinking, observation and intellectual development</strong> as particularly rewarding forms of experience.<br>– Intelligence can be more enduring than possessions<br>– Knowledge can be deeper than fleeting pleasure<br>– Understanding can be more satisfying than entertainment</p>\n<p><strong>Inner richness can provide a lasting source of fulfillment.</strong></p>\n<p>Observe life closely, <strong>read, think and write.</strong><br>Intellectual activity can occupy the mind while enriching it.</p>\n<p>An approach to happiness includes:<br>– <strong>Less unnecessary desire</strong><br>– Less comparison<br>– More time for solitude<br>– More self-reflection<br>– More wisdom<br>– Fewer excessive expectations<br>– More awareness</p>\n<p><strong>Happiness need not depend on grand achievements;<br>it can be found in a quiet, simple and sincere way of living.</strong></p>\n<p><strong>You can also explore Stoic philosophy in the Courses section.</strong></p>\n<p>Berke Deniz Yüksekdağ – Founder of İyi Yol Akademi</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "What Is Happiness, and Why Is It So Brief?"
+      ],
+      [
+        6,
+        "Three Sources of Happiness: Who You Are, Not Just What You Own"
+      ],
+      [
+        11,
+        "Contentment: More Valuable Than Possessions"
+      ],
+      [
+        15,
+        "The Trap of Comparison: Measure Yourself by Your Own Values"
+      ],
+      [
+        18,
+        "Silence, Solitude and Depth: True Richness"
+      ],
+      [
+        22,
+        "The Art of Calm: How We Respond to Events"
+      ],
+      [
+        25,
+        "The Art of Thinking: A Source of Deep Pleasure"
+      ],
+      [
+        28,
+        "Schopenhauer’s Approach to Happiness"
+      ]
+    ],
+    "ideas": [
+      [
+        "Desires",
+        "Question the effects of constantly wanting more."
+      ],
+      [
+        "Contentment",
+        "Reflect on the difference between what you own and what you need."
+      ],
+      [
+        "Comparison",
+        "Do not measure your worth solely by other people’s achievements."
+      ],
+      [
+        "Calm",
+        "Consider the responses and choices you can control."
+      ]
+    ],
+    "lessons": [
+      "Distinguish your needs from your desires.",
+      "Make time for reflection.",
+      "Cultivate moderate expectations in daily life."
+    ]
+  },
+  "dusuncenin-gucu": {
+    "title": "As a Man Thinketh",
+    "genre": "Mental awareness",
+    "intro": "A personal development classic about the relationship between thoughts, character, habits and behavior.",
+    "body": "<p><strong>Our thoughts…</strong><br>Invisible, silent inner currents that seem so simple…<br>Yet according to <strong>James Allen, thoughts do not remain confined to the mind.<br>They shape our character, form our habits and influence our lives.</strong></p>\n<p><strong>Our habitual thoughts contribute to who we become.<br>Character is shaped by the thoughts we repeatedly cultivate.</strong></p>\n<p>This simple yet profound book, <em>As a Man Thinketh</em>, explores how <strong>changing our thinking can be a first step toward changing our lives.</strong><br>Happiness, success and peace, as well as unhappiness, anxiety and setbacks, may be influenced by our patterns of thought.<br>Allen likens these thoughts to <strong>seeds that can bear different kinds of fruit.</strong></p>\n<p>James Allen argues that character is not entirely fixed at birth.<br><strong>Repeated patterns of thinking help form character.</strong><br>– Hostile thoughts may foster unrest<br>– Envious, angry or pessimistic thinking can hinder constructive action<br>– Constructive, compassionate and thoughtful attitudes can help develop a resilient character</p>\n<p>In other words, <strong>thought is not merely an idea; it is part of the formation of personality.</strong></p>\n<p><strong>To understand who you are today, consider the thoughts you cultivated yesterday.<br>To consider who you might become tomorrow, examine the thoughts you cultivate today.</strong></p>\n<p><strong>What occupies the mind can influence the direction of our lives.</strong></p>\n<p><strong>Thoughts → Actions → Habits → Life outcomes</strong></p>\n<p>– Repeated fears of failure may encourage avoidance<br>– Persistent worry about illness may increase distress<br>– Thinking about growth may encourage constructive action</p>\n<p>For Allen, this suggests that if you want to change your life, <strong>begin by examining your thinking.</strong></p>\n<p>Allen compares <strong>the mind to a garden.</strong><br>You may consciously plant flowers or neglect it and allow weeds to grow.<br>Either way, it is <strong>your garden to cultivate.</strong></p>\n<p>– Unhelpful thoughts resemble weeds<br>– Constructive thoughts resemble fruit-bearing trees</p>\n<p>Other people can support you, but <strong>your own participation in cultivating that garden matters.</strong></p>\n<p><strong>What we sow in our minds can influence what we reap in our actions.</strong></p>\n<p>Therefore:<br>– <strong>Pay attention to your mind</strong><br>– Nourish it and guide it<br>– Treat it as a place for <strong>creative growth</strong> rather than neglect</p>\n<p>James Allen also explores <strong>the connection between thought and the body.</strong><br>Stressful patterns of thought may affect both emotional and physical well-being, although health is also influenced by many factors beyond thought.</p>\n<p>– Persistent fear can contribute to stress<br>– Anger can be accompanied by digestive discomfort<br>– Envy may be emotionally exhausting<br>– Chronic worry can affect well-being</p>\n<p>Conversely:<br>– <strong>Calm</strong> can help with stress management<br>– Supportive relationships can promote well-being<br>– Inner peace may help us navigate daily challenges</p>\n<p><strong>Just as the body deserves care,<br>our mental habits deserve care as well.</strong></p>\n<p>Many people think success depends on <strong>external circumstances:</strong><br>luck, family, money or surroundings.<br>Allen emphasizes the contribution of <strong>mental balance and discipline,</strong> without which opportunities may be harder to use.</p>\n<p>– <strong>Thought focused on a goal</strong><br>– Steady confidence<br>– Patience, persistence and vision<br>These qualities can support progress, although they do not guarantee success.</p>\n<p><strong>Success can begin as an idea, develop into a plan and take shape through action.</strong></p>\n<p><strong>Rather than viewing life as entirely predetermined, consider how thinking and action can help shape the path ahead.</strong></p>\n<p>One central theme of the book is that <strong>examining our mental habits can help improve the way we live.</strong></p>\n<p>This means more than avoiding unhelpful thoughts:<br>– <strong>Learn to forgive</strong><br>– Let go of envy<br>– Avoid holding grudges<br>– Temper excessive pride<br>– Focus on continuous development</p>\n<p>These are ways of <strong>cultivating a healthier inner life.</strong></p>\n<p>Over time, these practices may support:<br>– Emotional lightness<br>– Better stress management<br>– Healthier relationships<br>– A deeper sense of meaning</p>\n<p><strong>When mental habits go unexamined, they may limit us.<br>When we cultivate them consciously, they can become valuable allies.</strong></p>\n<p>Allen emphasizes the importance of mental discipline:<br>– <strong>Observe your thoughts each day</strong><br>– Recognize unhelpful thinking patterns<br>– Replace rigid judgments with constructive, realistic alternatives where possible</p>\n<p>This is not always easy, but it can become <strong>a habit.</strong><br>Over time, a person can learn:</p>\n<p><strong>I do not have to be ruled by every thought that enters my mind.</strong></p>\n<p><strong>Alongside the circumstances around you, pay attention to the ideas within you.</strong><br>Your inner voice can be a starting point for changes in your actions, relationships and pursuit of happiness.<br>It is not the sole cause of your health, circumstances or success.</p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Thoughts Shape Character"
+      ],
+      [
+        6,
+        "The Chain of Thought, Action and Consequence"
+      ],
+      [
+        10,
+        "The Garden of the Mind: Reaping What You Sow"
+      ],
+      [
+        15,
+        "Thought and Health: The Effects of Mental Habits"
+      ],
+      [
+        19,
+        "Thought and Success: Cultivating Your Inner World"
+      ],
+      [
+        23,
+        "Constructive Thinking and Constructive Living"
+      ],
+      [
+        27,
+        "Mental Discipline: Learning to Guide Your Thoughts"
+      ]
+    ],
+    "ideas": [
+      [
+        "Character",
+        "Repeated thoughts influence our behavior."
+      ],
+      [
+        "Garden of the mind",
+        "Pay conscious attention to your thoughts."
+      ],
+      [
+        "Action",
+        "Support constructive ideas with concrete behavior."
+      ],
+      [
+        "Discipline",
+        "Remember that mental habits can change over time."
+      ]
+    ],
+    "lessons": [
+      "Observe your thoughts and evaluate them realistically.",
+      "Support goals with small, achievable actions.",
+      "Treat yourself with compassion when negative thoughts arise."
+    ]
   }
 };
