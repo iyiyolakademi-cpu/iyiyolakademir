@@ -1,4 +1,4 @@
-/* İyi Yol Akademi — central localization, phase 1. Source content remains Turkish. */
+/* İyi Yol Akademi — central localization, books and to-do list completed. Source content remains Turkish. */
 (function(){
 "use strict";
 const KEY="iya-language";
@@ -194,10 +194,10 @@ function activePage(){
 }
 function refreshShell(){
  observer.disconnect();
- localize(top);localize(drawer);syncAttrs(stage);
+ localize(top);localize(drawer);syncAttrs(stage);stage.querySelectorAll("iframe").forEach(syncAttrs);
  const active=activePage(),activeLink=drawer.querySelector("[data-page][aria-current=page] span");
  if(activeLink)document.title=activeLink.textContent.trim()+" | İyi Yol Akademi";
- const partial=language==="en"&&active!=="ana-sayfa"&&active!=="kitap-ozetleri";
+ const partial=language==="en"&&active!=="ana-sayfa"&&active!=="kitap-ozetleri"&&active!=="yapilacaklar";
  status.hidden=!partial;stage.classList.toggle("iya-partial-language",partial);
  switches.forEach(box=>{box.setAttribute("aria-label",language==="en"?"Language":"Dil");box.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.language===language)))});
  label.textContent=language==="en"?"Language":"Dil";note.hidden=language!=="en";
