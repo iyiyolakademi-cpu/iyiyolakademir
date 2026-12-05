@@ -197,7 +197,7 @@ function refreshShell(){
  localize(top);localize(drawer);syncAttrs(stage);
  const active=activePage(),activeLink=drawer.querySelector("[data-page][aria-current=page] span");
  if(activeLink)document.title=activeLink.textContent.trim()+" | İyi Yol Akademi";
- const partial=language==="en"&&active!=="ana-sayfa";
+ const partial=language==="en"&&active!=="ana-sayfa"&&active!=="kitap-ozetleri";
  status.hidden=!partial;stage.classList.toggle("iya-partial-language",partial);
  switches.forEach(box=>{box.setAttribute("aria-label",language==="en"?"Language":"Dil");box.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.language===language)))});
  label.textContent=language==="en"?"Language":"Dil";note.hidden=language!=="en";
@@ -214,7 +214,7 @@ function setLanguage(code){
  language=code;try{localStorage.setItem(KEY,code)}catch(e){}
  refreshAll();
  window.dispatchEvent(new CustomEvent("iya-language-change",{detail:{language}}));
- for(const frame of stage.querySelectorAll("iframe")){try{frame.contentWindow.dispatchEvent(new frame.contentWindow.CustomEvent("iya-language-change",{detail:{language}}))}catch(e){}}
+ for(const frame of stage.querySelectorAll("iframe")){try{const url=frame.getAttribute("src");if(url&&url.includes("kitap-ozetleri.html")){const next=new URL(url,document.baseURI);next.searchParams.set("lang",language);if(frame.src!==next.href)frame.src=next.href;}else{frame.contentWindow.dispatchEvent(new frame.contentWindow.CustomEvent("iya-language-change",{detail:{language}}));}}catch(e){}}
 }
 window.IYALanguage=Object.freeze({get:()=>language,set:setLanguage,t:translate,storageKey:KEY});
 window.addEventListener("hashchange",refreshAll);
