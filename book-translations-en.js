@@ -1,5 +1,72 @@
 /* English book summaries; keyed by stable Turkish book ID. */
 window.IYABookEnglish = {
+  "1984": {
+    "title": "Nineteen Eighty-Four (1984)",
+    "genre": "Dystopian novel",
+    "intro": "A dystopia about Winston Smith’s pursuit of freedom under a totalitarian regime that controls thought, language and the past.",
+    "body": "<p><strong>Imagine…</strong><br>A world where <strong>every movement is watched, every word can be recorded and even thoughts can be treated as crimes.</strong><br>An order where love is restricted and questioning authority can cost you your life.<br>At its center stands an all-powerful symbol: <strong>Big Brother.</strong></p>\n<p>George Orwell’s <em>Nineteen Eighty-Four</em> reveals a totalitarian dystopia in which the pursuit of freedom is crushed and the individual is swallowed by the system.<br>More than a fictional nightmare, it examines <strong>how authoritarian institutions can suppress independent minds.</strong></p>\n<p><strong>War is peace.<br>Freedom is slavery.<br>Ignorance is strength.</strong></p>\n<p>The novel is set in a totalitarian superstate called <strong>Oceania.</strong><br>The Party subjects the population to constant surveillance.<br>Even at home, you cannot count on privacy:<br><strong>telescreens</strong> can watch your movements and listen to your words.</p>\n<p>The system seeks to control not only the body but also <strong>the mind.</strong><br>– Independent thought: a crime<br>– Dissent: grounds for punishment or disappearance<br>– Love: a potential threat<br>– Memory: a target for manipulation</p>\n<p>The symbol of this order is <strong>Big Brother.</strong><br>His face and voice seem to be everywhere, yet nobody can be certain whether he exists as an individual.</p>\n<p>The protagonist, <strong>Winston Smith,</strong> is an ordinary official working under the Party’s authority.<br>His job is to alter the past by <strong>rewriting archived newspaper reports</strong> to fit the Party’s current claims.</p>\n<p>Deep down, Winston recognizes the corruption of this order.<br>– He begins to think independently.<br>– He questions official accounts.<br>– He keeps a secret diary, itself a dangerous act.<br>– He falls in love, defying the Party’s restrictions.</p>\n<p>He gradually begins to challenge the boundaries of the system.<br>But in this world, <strong>the most dangerous freedom is the freedom to think.</strong></p>\n<p>One of the Party’s most powerful instruments is <strong>language.</strong><br>Orwell imagines a deliberately restricted language called <strong>Newspeak.</strong></p>\n<p><strong>Its purpose:</strong><br>– Make complex or rebellious thoughts increasingly difficult to express<br>– Eliminate words needed for criticism<br>– Limit the language through which reality can be independently understood</p>\n<p>A related concept central to Party ideology is <strong>doublethink:</strong><br>– Accepting contradictory beliefs simultaneously<br>– Treating war as peace<br>– Internalizing the claim that freedom is slavery</p>\n<p><strong>The Party seeks such complete authority over reality that it can demand acceptance of even an obvious falsehood, such as two plus two equaling five.</strong></p>\n<p>Winston meets a woman named <strong>Julia.</strong><br>Their relationship becomes more than a romance;<br>it is <strong>an act of defiance and a pursuit of personal freedom.</strong></p>\n<p>They meet in secret.<br>Reading, talking, intimacy and dreaming all feel like ways of reclaiming their humanity.</p>\n<p>But the Party will not tolerate this either.<br><strong>Personal bonds can challenge its absolute authority.</strong></p>\n<p>Eventually, they are captured.<br>They face torture, their resistance is broken, and even their love is undermined by the system.</p>\n<p>One of the novel’s most disturbing settings is <strong>Room 101.</strong><br>Prisoners are confronted with what they personally fear most, as part of the Party’s effort to destroy resistance.</p>\n<p>For Winston, that fear is rats.<br>Confronted with his terror, he finally <strong>betrays the person he loves.</strong></p>\n<p>The Party’s objective is not simply to eliminate an individual but to break their resistance completely.<br>Under extreme duress, Winston begs for the punishment to be inflicted on Julia instead of himself.</p>\n<p>This is the moment when <strong>his resistance collapses</strong> and his personal loyalties are shattered.</p>\n<p>One of Orwell’s most unsettling ideas is that <strong>people’s understanding of reality can be manipulated.</strong><br>By changing the past, the Party legitimizes the present and attempts to shape the future.</p>\n<p>– Old records are erased.<br>– History is rewritten.<br>– Enemies and allies change continually.<br>The population cannot freely question these changes because reliable access to the past has been undermined.</p>\n<p><strong>The Party seeks not merely to conceal the truth but to make independent verification of it impossible.</strong></p>\n<p>Orwell completed the novel in 1948; it was published in 1949.<br>Its themes remain strikingly relevant:<br>– Continuous surveillance<br>– Manipulation of public perception<br>– Conflicts over truth<br>– Digital censorship<br>– The isolation of individuals</p>\n<p><em>Nineteen Eighty-Four</em> is therefore more than a novel:<br><strong>it is a warning about the fragility of freedom.</strong></p>\n<p>– A society deprived of independent thought is easier to control.<br>– People unable to question authority are vulnerable to manipulation.<br>– A population cut off from its history can be misled.<br>– Destroying personal bonds can deepen dependence on the system.</p>\n<p>By the end, Winston’s transformation is complete: <strong>he has come to love Big Brother.</strong></p>\n<p>This is Orwell’s devastating conclusion.<br>The system’s ultimate victory is <strong>the conquest of the individual's inner life.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Under Surveillance: Big Brother Is Watching"
+      ],
+      [
+        6,
+        "Winston Smith: An Individual Trapped by the System"
+      ],
+      [
+        9,
+        "Doublethink and Newspeak: Manipulating Reality"
+      ],
+      [
+        13,
+        "Julia and Forbidden Love: Resistance or Surrender?"
+      ],
+      [
+        17,
+        "Room 101: The Embodiment of Fear"
+      ],
+      [
+        21,
+        "Controlling the Past to Control the Future"
+      ],
+      [
+        24,
+        "1984: A Warning with Enduring Relevance"
+      ],
+      [
+        26,
+        "Orwell’s Final Warning"
+      ]
+    ],
+    "ideas": [
+      [
+        "Surveillance",
+        "Big Brother symbolizes constant monitoring."
+      ],
+      [
+        "Language",
+        "Newspeak is intended to restrict independent thought."
+      ],
+      [
+        "Memory",
+        "The Party attempts to control reality by rewriting the past."
+      ],
+      [
+        "Freedom",
+        "Winston and Julia’s relationship expresses their pursuit of individual freedom."
+      ]
+    ],
+    "lessons": [
+      "Question information and compare multiple sources.",
+      "Remember the value of freedom of thought and privacy.",
+      "Think critically about attempts to manipulate language and history."
+    ]
+  },
   "bilinmeyen-bir-kadinin-mektubu": {
     "title": "Letter from an Unknown Woman",
     "genre": "Classic",
@@ -2048,6 +2115,203 @@ window.IYABookEnglish = {
       "Observe your thoughts and evaluate them realistically.",
       "Support goals with small, achievable actions.",
       "Treat yourself with compassion when negative thoughts arise."
+    ]
+  },
+  "var-misin": {
+    "title": "Are You Ready? (Var mısın?)",
+    "genre": "Life and self-awareness",
+    "intro": "A guide to understanding yourself, living in accordance with your values and taking responsibility for your life.",
+    "body": "<p>Have you ever stopped for a moment and asked yourself:<br><strong>Am I truly present in my own life?</strong><br>It is about more than simply breathing…<br><strong>Living consciously, leaving a meaningful mark,<br>standing by your authentic self,<br>and taking ownership of your path.</strong></p>\n<p>Doğan Cüceloğlu’s <em>Var mısın?</em> does more than ask this question:</p>\n<p><strong>It challenges you to answer it.</strong><br>To do so sincerely, without hiding behind excuses.</p>\n<p>Far removed from the usual self-help jargon, this book is <strong>a thoughtful guide to an inner journey.</strong><br>Rather than disconnecting you from life, it offers an awareness that <strong>helps you reconnect with it.</strong></p>\n<p>In its opening chapters, the book introduces you to yourself.<br>But not merely to the person you see in the mirror.</p>\n<p>– <strong>The self that avoids confronting its own words</strong><br>– The self that lives without recognizing its feelings<br>– The self trapped in society’s definitions of success</p>\n<p>Cüceloğlu invites you to consider:<br>– <strong>Are you living consciously enough to recognize your own existence?</strong><br>– Is the life you are living truly yours?</p>\n<p>And this questioning <strong>opens the door to an honest inner confrontation.</strong></p>\n<p>One of the book’s most striking approaches is to <strong>choose a direction rather than focus exclusively on goals.</strong></p>\n<p>– Goals can be temporary.<br>– <strong>The direction you choose in life helps shape who you become.</strong><br>– A meaningful direction implies patience, consistency and a journey grounded in character.</p>\n<p><strong>Who do you want to become?</strong><br>Beyond what you hope to achieve, what kind of person do you want to be?</p>\n<p>Recognizing this difference can help you move beyond the pursuit of success alone and toward <strong>a life guided by values.</strong></p>\n<p>Cüceloğlu places the idea of <strong>integrity</strong> at the center of his approach.<br>– Are your thoughts, feelings and actions consistent?<br>– Are you playing a role, or living authentically?</p>\n<p><strong>Integrity is an inner compass:</strong><br>it emerges when the path you follow is consistent with the path you believe in.</p>\n<p>The book invites you to examine the masks you wear:<br>– The role of the good child played for your family<br>– The image of the successful person presented on social media<br>– The appearance of being fine while feeling unhappy inside</p>\n<p><strong>Genuine freedom involves being able to live authentically.</strong></p>\n<p>The book goes beyond changing habits and explores <strong>where those habits come from.</strong><br>– Why is it hard for you to say no?<br>– Why do you seek approval?<br>– Why do you struggle to feel that you are enough?</p>\n<p>Some beliefs can be learned through childhood, relationships and society:<br>– <strong>I must succeed to be loved.</strong><br>– Being myself is not enough.<br>– Everyone must like me.</p>\n<p>Cüceloğlu encourages you to recognize these underlying patterns.<br>Changing them begins with <strong>being honest with yourself.</strong></p>\n<p>The book does not lecture you;<br>it reads like <strong>a sincere conversation with an experienced teacher.</strong></p>\n<p>– Examples from real life<br>– A questioning yet nonjudgmental approach<br>– A warm, simple and engaging style</p>\n<p>The author does not speak down to you.<br><strong>He meets you at eye level</strong> and helps you get to know yourself.</p>\n<p>One of Cüceloğlu’s central themes is <strong>taking responsibility for your own life.</strong></p>\n<p>– Blaming others can be easy.<br>– The past can influence your present.<br>– Yet deciding <strong>what you can do from this point onward</strong> can help shape your future.</p>\n<p><strong>You may not be able to choose your circumstances,<br>but you can often choose how you respond to them.</strong></p>\n<p>Throughout the book, you are encouraged to cultivate inner strength and <strong>recognize the choices available to you,</strong> without denying the hardships you have faced.</p>\n<p>The title is itself an invitation:<br><strong>ARE YOU READY?</strong><br>– To take responsibility for your life<br>– To confront difficult truths<br>– To be honest<br>– To live in accordance with your values<br>– To be fully present today rather than waiting for tomorrow</p>\n<p>It is an invitation not merely to be alive, but to <strong>be yourself within the life you are living.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        4,
+        "Turning Inward: A Journey Beginning with Awareness"
+      ],
+      [
+        8,
+        "Intention and Direction: Beyond Goals"
+      ],
+      [
+        12,
+        "Integrity: Are Your Inner and Outer Lives Aligned?"
+      ],
+      [
+        16,
+        "Transformation: Exploring the Roots of Habits"
+      ],
+      [
+        19,
+        "Dialogues: A Journey Toward Wisdom"
+      ],
+      [
+        22,
+        "Taking Responsibility: From Helplessness Toward Freedom"
+      ],
+      [
+        26,
+        "Are You Ready?"
+      ]
+    ],
+    "ideas": [
+      [
+        "Awareness",
+        "Make time to understand your emotions and needs."
+      ],
+      [
+        "Direction",
+        "Consider not just your goals but the person you want to become."
+      ],
+      [
+        "Integrity",
+        "Examine the alignment of your thoughts, feelings and actions."
+      ],
+      [
+        "Responsibility",
+        "Focus on the choices you can influence."
+      ]
+    ],
+    "lessons": [
+      "Identify your values and direction in life.",
+      "Notice how approval-seeking affects your habits.",
+      "Be honest with yourself and take responsibility for your choices."
+    ]
+  },
+  "simyaci": {
+    "title": "The Alchemist",
+    "genre": "Philosophical novel",
+    "intro": "A philosophical journey about courage and self-discovery, beginning with the Andalusian shepherd Santiago’s search for treasure.",
+    "body": "<p>A <strong>dream…</strong><br>A dream that comes twice and conceals a mystery.<br>And from this dream emerges <strong>a journey:</strong><br>the story of a shepherd who sets out in search of his own treasure.</p>\n<p>Paulo Coelho’s <em>The Alchemist</em> appears to tell the story of a journey through the outside world, yet it is also <strong>a profound exploration of the inner self.</strong></p>\n<p><strong>The novel suggests that following a deeply felt aspiration can open unexpected possibilities along the way.</strong></p>\n<p>The protagonist, <strong>Santiago,</strong> is a young shepherd living among his sheep in Andalusia.<br>His life is simple and peaceful, until a recurring dream disturbs his routine:<br>– Travel to the Egyptian pyramids.<br>– A treasure awaits there.</p>\n<p>He consults a fortune-teller to understand the dream.<br>Then he meets an elderly man, <strong>Melchizedek, the King of Salem,</strong> who introduces him to the idea of a <strong>Personal Legend.</strong></p>\n<p><strong>A Personal Legend represents the calling you feel drawn to pursue in life.</strong><br>Following it can bring a sense of fulfillment that ignoring it may leave unrealized.</p>\n<p>And so begins Santiago’s <strong>inner journey.</strong></p>\n<p>Santiago encounters many people and places along the way.<br>Each becomes another step in his education:</p>\n<p>– <strong>The crystal shop:</strong> The value of patience and hard work<br>– <strong>The Englishman:</strong> The difference between theoretical knowledge and experience<br>– <strong>The desert:</strong> Wisdom discovered in silence<br>– <strong>Fatima:</strong> The balance between love and one's own path<br>– <strong>The alchemist:</strong> Finding yourself while searching for gold</p>\n<p>Throughout the journey, Santiago repeatedly encounters the same lesson:</p>\n<p><strong>In the symbolic world of the novel, the universe communicates through omens.</strong><br>Learning to observe, understand and wait patiently helps Santiago interpret them.</p>\n<p>Santiago crosses deserts, encounters thieves, loses his possessions and experiences moments of despair.<br>Yet these setbacks become part of his transformation.<br><strong>Challenges can become teachers.</strong></p>\n<p>Gradually, he discovers that:<br>– True alchemy is not merely turning lead into gold.<br>– It is also <strong>transforming inner fear into courage.</strong><br>– The external treasure carries symbolic meaning.<br>– The wisdom awakened within him is a treasure in its own right.</p>\n<p><strong>The journey changes Santiago himself, regardless of where the material treasure lies.</strong></p>\n<p>One of the journey’s most emotional moments is his meeting with <strong>Fatima.</strong><br>Santiago loves her and wants to stay with her.<br>Yet he must confront a difficult choice:</p>\n<p><strong>If he abandons the search to remain with her, he may eventually regret never discovering where his calling would have led him.</strong></p>\n<p>Fatima’s response reflects another understanding of love:</p>\n<p><strong>Genuine love can support another person’s journey rather than demand that they abandon it.</strong></p>\n<p>The relationship becomes both a test and a source of strength for Santiago.<br><strong>Love can offer freedom and encouragement rather than possession.</strong></p>\n<p>At the heart of the novel lies the mystical wisdom of alchemy:<br><strong>Everything is connected.</strong><br>Stone, star, human being, bird and wind…<br>All are imagined as expressions of the same underlying essence.<br>Understanding this unity helps Santiago see transformation in both nature and himself.</p>\n<p><strong>Love, in the novel’s philosophy, offers a deeper way of understanding the world and its connections.</strong></p>\n<p>Santiago finally reaches the <strong>pyramids.</strong><br>There, he is attacked and robbed again.<br>One of the men mockingly tells him about a dream of his own:</p>\n<p><strong>The man once dreamed of a treasure buried beneath a ruined church in Andalusia.</strong></p>\n<p>Santiago is astonished.<br>That church is <strong>the very place where his journey began.</strong></p>\n<p>He realizes that the treasure had been there all along.<br>Yet to discover it, <strong>he needed to travel the entire distance and learn everything the journey had taught him.</strong></p>\n<p><strong>The meaning of life can lie in living the journey itself, and in the transformation it brings.</strong></p>\n<p>– The purpose of life is not limited to external achievements.<br>– Explore your <strong>Personal Legend.</strong><br>– Cultivate courage.<br>– Listen to your inner voice.<br>– Pay attention to what your experiences teach you.<br>– And ultimately:<br> <strong>Know yourself.<br> Believe in yourself.<br> Make peace with yourself.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Santiago: A Shepherd’s Inner Search"
+      ],
+      [
+        7,
+        "Omens and the Teacher of the Journey: Alchemy"
+      ],
+      [
+        11,
+        "Finding Inner Strength While Searching for Treasure"
+      ],
+      [
+        14,
+        "Love or Purpose — or Both?"
+      ],
+      [
+        19,
+        "The Alchemist’s Deepest Teaching: The Unity of All Things"
+      ],
+      [
+        21,
+        "The Return: Where Is the Treasure?"
+      ],
+      [
+        26,
+        "The Message of The Alchemist"
+      ]
+    ],
+    "ideas": [
+      [
+        "Personal Legend",
+        "Santiago pursues his own purpose in life."
+      ],
+      [
+        "Journey",
+        "The people and challenges he encounters offer new perspectives."
+      ],
+      [
+        "Love",
+        "His relationship with Fatima explores the balance between love and personal goals."
+      ],
+      [
+        "Treasure",
+        "The value of the search is not limited to its outcome."
+      ]
+    ],
+    "lessons": [
+      "Take time to discover your own purposes.",
+      "Try to view challenges as opportunities to learn.",
+      "Maintain a healthy balance between love and personal goals."
+    ]
+  },
+  "babilin-en-zengin-adami": {
+    "title": "The Richest Man in Babylon",
+    "genre": "Financial literacy",
+    "intro": "Seven principles of saving, mindful spending and financial discipline told through the story of Arkad.",
+    "body": "<p><strong>You have spent years earning money…</strong><br>But why can it be so difficult to hold on to it?<br>Why do debts seem to keep following you?<br>And why does wealth appear to belong only to the fortunate?</p>\n<p>George S. Clason’s <em>The Richest Man in Babylon</em> offers surprisingly simple and <strong>enduring answers</strong> to these questions.<br>Through fictional tales set in ancient Babylon, the book presents foundational ideas of personal finance.<br>They revolve around a central philosophy:</p>\n<p><strong>Building wealth involves skills and habits, not luck alone.</strong></p>\n<p>The book’s central figure, <strong>Arkad,</strong> is Babylon’s richest man.<br>Yet he was once an ordinary scribe.<br>What changed his life was not merely earning more but <strong>learning how to manage what he earned.</strong></p>\n<p>Once he understood this, his life changed.<br>He acquired not only wealth but <strong>financial wisdom.</strong></p>\n<p><strong>Financial well-being depends not only on income but on how that income is managed.</strong></p>\n<p>Arkad’s first and most fundamental teaching is:<br><strong>Pay yourself first.</strong></p>\n<p>– Whatever your income, consider saving a portion.<br>– Set it aside before discretionary spending.<br>– The book recommends <strong>10 percent of earnings.</strong><br>– Preserve these savings for their intended purpose, while meeting essential needs.</p>\n<p>This is more than accumulating money;<br><strong>it establishes a foundation for financial discipline.</strong></p>\n<p><strong>An empty purse can weigh heavily on confidence and peace of mind.</strong></p>\n<p>A common pattern is:<br>– Income increases and spending rises with it.<br>– Luxuries begin to seem like necessities.<br>– Eventually, little or nothing remains.</p>\n<p>Arkad’s advice is to reconsider priorities:</p>\n<p><strong>Spend on what matters rather than trying to satisfy every desire.</strong></p>\n<p>Manage expenses through <strong>conscious spending,</strong> not merely indiscriminate cuts.<br>Consider whether each discretionary purchase supports your goals or takes you farther away from them.</p>\n<p><strong>Saving</strong> is not just about storing money.<br>Once an appropriate reserve is established, some savings can be invested with the aim of generating returns.<br>Investment involves risk, and returns are not guaranteed.</p>\n<p>– Consider reputable, carefully researched opportunities.<br>– Invest in areas you understand.<br>– Progress patiently and consistently.</p>\n<p><strong>Money can serve those who manage it wisely, while poorly understood investments can lead to losses.</strong></p>\n<p>Wealth involves not only the money you earn but also <strong>the resources you can put to productive use.</strong></p>\n<p>Many people hoping to become wealthy fall into the trap of <strong>quick and easy profits.</strong><br>– They invest in unfamiliar areas.<br>– They trust rumors.<br>– Short-term enthusiasm can result in long-term losses.</p>\n<p>Arkad’s lesson is clear:</p>\n<p><strong>Learn before you invest.<br>Sound judgment is an important safeguard for your savings.</strong></p>\n<p>Choose carefully where and with whom you entrust your money.<br>Remember that <strong>building financial security takes patience.</strong></p>\n<p>Arkad argues for establishing a stable financial foundation.<br>His suggestions include:<br>– Owning a home when financially appropriate<br>– Reducing the burden of housing costs<br>– Providing a secure living environment for one's family</p>\n<p>Housing is not only a basic need; it can also be part of a strategy for financial independence, depending on individual circumstances.</p>\n<p><strong>A secure and affordable home can contribute to both peace of mind and financial stability.</strong></p>\n<p>You may be earning money today…<br>But what about later in life?<br>What if you become unable to work?</p>\n<p>To make financial security more sustainable:<br>– Prepare for future needs.<br>– Plan for retirement.<br>– Consider the needs of your family.</p>\n<p><strong>Financial security means preparing today for the uncertainties of tomorrow.</strong></p>\n<p>The final rule concerns personal development:<br><strong>Develop yourself to strengthen your earning capacity.</strong><br>– Keep learning.<br>– Acquire useful skills.<br>– Improve your productivity.</p>\n<p><strong>Wisdom can be more valuable than gold because knowledge and skills can create new opportunities.</strong></p>\n<p>Building wealth is not solely about money;<br>it can also involve <strong>intellectual and personal growth.</strong></p>\n<p>Clason’s book is more than a guide to finance.<br>It presents a philosophy of life built around:<br>– Wisdom<br>– Patience<br>– Planning<br>– Awareness<br>– Discipline</p>\n<p>Through its fictional Babylonian stories, these lessons offer a message that remains relevant today:</p>\n<p><strong>Financial peace of mind can grow from consistent habits, thoughtful planning and setting aside what you can afford to save.</strong></p>",
+    "sections": [
+      [
+        0,
+        "Introduction"
+      ],
+      [
+        3,
+        "Arkad’s Story: Wealth Is Not Merely a Matter of Chance"
+      ],
+      [
+        6,
+        "Golden Rule 1: Set Aside at Least Ten Percent of Earnings When Possible"
+      ],
+      [
+        10,
+        "Golden Rule 2: Fit Expenses to Your Income, Not the Reverse"
+      ],
+      [
+        14,
+        "Golden Rule 3: Put Your Savings to Work"
+      ],
+      [
+        18,
+        "Golden Rule 4: Protect Against Loss and Understand Risk"
+      ],
+      [
+        22,
+        "Golden Rule 5: Build Housing Security"
+      ],
+      [
+        25,
+        "Golden Rule 6: Prepare for the Future Today"
+      ],
+      [
+        28,
+        "Golden Rule 7: Develop Your Skills and Earning Capacity"
+      ],
+      [
+        31,
+        "Babylon’s Legacy: Wealth Is Built Through Habits"
+      ]
+    ],
+    "ideas": [
+      [
+        "Saving",
+        "Aim to save a portion of your income regularly."
+      ],
+      [
+        "Budgeting",
+        "Plan spending according to your needs and income."
+      ],
+      [
+        "Investing",
+        "Research the risks when deciding how to invest your savings."
+      ],
+      [
+        "Future",
+        "Prepare for long-term needs and develop your skills."
+      ]
+    ],
+    "lessons": [
+      "Create a budget suited to your income.",
+      "Do not rush into investments you do not understand.",
+      "Develop regular saving habits and financial knowledge."
     ]
   }
 };
