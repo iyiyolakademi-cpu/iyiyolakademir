@@ -7,6 +7,8 @@ const dictionary=Object.freeze({
   "Profilim": "My Profile",
   "Su Takipçisi": "Water Tracker",
   "Dijital Günlük": "Digital Journal",
+  "Nefes Egzersizleri": "Breathing Exercises",
+  "Yeni": "New",
   "Yapılacaklar": "To-Do List",
   "Odak Müzikleri": "Focus Music",
   "Blog Yazıları": "Blog Articles",
@@ -201,7 +203,7 @@ function refreshShell(){
  localize(top);localize(drawer);syncAttrs(stage);stage.querySelectorAll("iframe").forEach(syncAttrs);
  const active=activePage(),activeLink=drawer.querySelector("[data-page][aria-current=page] span");
  if(activeLink)document.title=activeLink.textContent.trim()+" | İyi Yol Akademi";
- const partial=language==="en"&&active!=="ana-sayfa"&&active!=="profil"&&active!=="su-takipcisi"&&active!=="dijital-gunluk"&&active!=="kitap-ozetleri"&&active!=="yapilacaklar"&&active!=="pomodoro"&&active!=="challengelar"&&active!=="hesaplama"&&active!=="hikayeler"&&active!=="kisilik-testleri"&&active!=="odak-muzikleri"&&active!=="yemek-tarifleri";
+ const partial=language==="en"&&active!=="ana-sayfa"&&active!=="profil"&&active!=="su-takipcisi"&&active!=="dijital-gunluk"&&active!=="nefes-egzersizleri"&&active!=="kitap-ozetleri"&&active!=="yapilacaklar"&&active!=="pomodoro"&&active!=="challengelar"&&active!=="hesaplama"&&active!=="hikayeler"&&active!=="kisilik-testleri"&&active!=="odak-muzikleri"&&active!=="yemek-tarifleri";
  status.hidden=!partial;stage.classList.toggle("iya-partial-language",partial);
  switches.forEach(box=>{box.setAttribute("aria-label",language==="en"?"Language":"Dil");box.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.language===language)))});
  label.textContent=language==="en"?"Language":"Dil";note.hidden=language!=="en";
