@@ -10,8 +10,8 @@
   "lang": "tr",
   "icons": [
     {
-      "src": "./iya-icon-2027-transparent.svg",
-      "sizes": "any",
+      "src": "./iya-icon-2027-transparent.svg?v=20261206-festive",
+      "sizes": "512x512 192x192 any",
       "type": "image/svg+xml",
       "purpose": "any"
     }
