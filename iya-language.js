@@ -171,7 +171,7 @@ top.append(makeSwitch());
 const row=document.createElement("div");row.className="iya-language-row";row.setAttribute("data-iya-no-translate","");
 const label=document.createElement("span");row.append(label,makeSwitch());
 const note=document.createElement("p");note.className="iya-language-note";note.setAttribute("data-iya-no-translate","");note.textContent="English preview: translations are being added section by section. Untranslated content remains in Turkish.";
-drawer.querySelector(".drawer-head").after(row,note);
+const languageAnchor=drawer.querySelector(".editorial-language-anchor");if(languageAnchor)languageAnchor.append(row,note);else drawer.querySelector(".drawer-head").after(row,note);
 const status=document.createElement("div");status.className="iya-language-status";status.hidden=true;status.setAttribute("data-iya-no-translate","");status.lang="en";status.textContent="English version in preparation · Turkish content";stage.append(status);
 const observer=new MutationObserver(records=>{
  if(language!=="en")return;
