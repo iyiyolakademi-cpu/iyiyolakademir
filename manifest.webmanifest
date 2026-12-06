@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "İyi Yol Akademi",
+  "short_name": "İyi Yol",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#08090b",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./iya-icon-2027-transparent.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
