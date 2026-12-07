@@ -12,7 +12,7 @@ try{if(window.parent!==window&&window.parent.IYACloud)scope=window.parent.IYAClo
 const dataKey=(id,k)=>prefix+id+':data:'+k,baseKey=(id,k)=>prefix+id+':base:'+k,dirtyKey=(id,k)=>prefix+id+':dirty:'+k;
 let client=null,active=null,timer=0,running=null,ready=false,problem='',conflicts=0,pulling=false,lastPull=0;
 function status(message){problem=message;const el=document.getElementById('iya-cloud-status');if(el)el.textContent=message;window.dispatchEvent(new CustomEvent('iya-cloud-status',{detail:message}));}
-function mark(k){const id=scope;if(!id)return;set(dirtyKey(id,k),JSON.stringify({stamp:Date.now()+'-'+Math.random(),base:get(baseKey(id,k)),before:get(prefix+id+':snapshot:'+k)}));try{if(parent!==window)parent.IYACloud?.schedule();else schedule()}catch{}}
+function mark(k){const id=scope;if(!id)return;const prior=pending(id,k);set(dirtyKey(id,k),JSON.stringify({stamp:Date.now()+'-'+Math.random(),base:prior?prior.base:get(baseKey(id,k)),before:prior?prior.before:get(prefix+id+':snapshot:'+k)}));try{if(parent!==window)parent.IYACloud?.schedule();else schedule()}catch{}}
 proto.getItem=function(k){k=String(k);return this===storage&&scope&&KEYS.has(k)?get(dataKey(scope,k)):nativeGet.call(this,k)};
 proto.setItem=function(k,v){k=String(k);v=String(v);if(this!==storage||!scope||!KEYS.has(k))return nativeSet.call(this,k,v);if(get(dataKey(scope,k))===v)return;set(dataKey(scope,k),v);mark(k)};
 proto.removeItem=function(k){k=String(k);if(this!==storage||!scope||!KEYS.has(k))return nativeRemove.call(this,k);remove(dataKey(scope,k));mark(k)};
@@ -22,7 +22,7 @@ function mergeRaw(k,before,local,remote){
  if(before!==null&&remote===base)return local;
  if(before!==null&&local===base)return remote;
  if(k==='iya-active-days-v1'){try{return JSON.stringify([...new Set([...JSON.parse(remote||'[]'),...JSON.parse(local||'[]')])].sort())}catch{}}
- if(k==='iya-weight-v1'||k==='iya-profile-v1'){
+ if(['iya-weight-v1','iya-profile-v1','iya-mood-v1','iya-programs-v1','iya-challenge-progress-v1','iya-water-v1'].includes(k)){
  try{const l=JSON.parse(local),r=JSON.parse(remote),b=before!==null?JSON.parse(base||'{}'):{};if(!l||!r||Array.isArray(l)||Array.isArray(r)||typeof l!=='object'||typeof r!=='object')return undefined;
  const out={...r};for(const key of new Set([...Object.keys(l),...Object.keys(b)])){if(JSON.stringify(l[key])===JSON.stringify(b[key]))continue;if(JSON.stringify(r[key])!==JSON.stringify(b[key])&&JSON.stringify(r[key])!==JSON.stringify(l[key]))return undefined;if(Object.hasOwn(l,key))out[key]=l[key];else delete out[key]}return JSON.stringify(out)}catch{}
  }
@@ -32,7 +32,7 @@ async function pull(){
  if(pulling||running||!ready||!active||scope!==active||document.hidden)return;
  pulling=true;const id=active;try{
  const result=await client.from('iya_account_state').select('feature_key,value,updated_at').eq('user_id',id);
- if(result.error||active!==id)return;
+ if(result.error||active!==id){if(result.error&&active===id)status('Bulut verileri alınamadı. Yerel kayıtlar korundu.');return;}
  const changed=[];for(const row of result.data||[]){const k=row.feature_key;if(!KEYS.has(k)||pending(id,k)||!row.value||!Object.hasOwn(row.value,'raw'))continue;
  const raw=row.value.raw;if(raw!==null&&typeof raw!=='string')continue;
  if(get(dataKey(id,k))!==raw){if(raw===null)remove(dataKey(id,k));else set(dataKey(id,k),raw);changed.push(k)}
@@ -65,7 +65,7 @@ async function flush(){
  }
  if(result.error){failed=true;continue}if(!result.data){conflicts++;continue}
  const latest=pending(id,k),base=result.data.updated_at;set(baseKey(id,k),base);set(prefix+id+':snapshot:'+k,JSON.stringify(raw));
- if(latest?.stamp===d.stamp)remove(dirtyKey(id,k));else if(latest&&latest.base===d.base)set(dirtyKey(id,k),JSON.stringify({...latest,base}));
+ if(latest?.stamp===d.stamp)remove(dirtyKey(id,k));else if(latest&&latest.base===d.base)set(dirtyKey(id,k),JSON.stringify({...latest,base,before:JSON.stringify(raw)}));
  }catch{failed=true}
  }
  if(active===id)status(conflicts?'Bazı veriler başka cihazda değişti. Yerel kopya korundu; otomatik üzerine yazılmadı.':failed?'Bulut kaydı bekliyor. Veriler bu cihazda korundu.':'Bulut kaydı güncel.');
@@ -98,7 +98,7 @@ async function connect(c,session,event){
 window.IYACloud={scope,connect,flush,pull,schedule,getStatus:()=>problem,keys:[...KEYS]};
 if(window.parent===window){
  window.addEventListener('storage',e=>{if(active&&e.key?.startsWith(prefix+active+':dirty:'))schedule()});
- window.addEventListener('online',()=>{if(ready){schedule();pull()}});window.addEventListener('focus',()=>{if(ready&&Date.now()-lastPull>2000)pull()});
+ window.addEventListener('online',()=>{if(ready){schedule();pull()}else if(client)client.auth.getSession().then(r=>connect(client,r.data?.session,'ONLINE')).catch(()=>{})});window.addEventListener('focus',()=>{if(ready&&Date.now()-lastPull>2000)pull()});
  setInterval(async()=>{if(active&&ready){if([...KEYS].some(k=>pending(active,k)))await flush();await pull()}},12000);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)flush();else pull()});
 }
