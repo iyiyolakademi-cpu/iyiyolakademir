@@ -1,4 +1,4 @@
-<!doctype html><html lang="tr"><head><script src="./iya-cloud.js?v=20261207-stability"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Hesaplama Araçları | İyi Yol Akademi</title><style>html,body{margin:0;padding:0;min-height:100%;width:100%}body{overflow-x:hidden}body>p:empty{display:none;margin:0}html{scrollbar-width:thin}button,a,input,select,textarea{touch-action:manipulation}</style></head><body><style>
+<!doctype html><html lang="tr"><head><script src="./iya-cloud.js?v=20261207-stability"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Hesaplama Araçları | İyi Yol Akademi</title><style>html,body{margin:0;padding:0;min-height:100%;width:100%}body{overflow-x:hidden}body>p:empty{display:none;margin:0}html{scrollbar-width:thin}button,a,input,select,textarea{touch-action:manipulation}</style><style>
 
 html,body{margin:0!important;padding:0!important;width:100%!important;min-height:100%;background:#101917!important;overflow-x:hidden!important}
 #pa-app,#pa-app *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -13,6 +13,92 @@ html,body{margin:0!important;padding:0!important;width:100%!important;min-height
 @media(max-width:390px){.pa-card{padding:19px 14px}.pa-menu,.pa-page{padding-left:11px;padding-right:11px}.pa-shell{padding-left:11px;padding-right:11px}.pa-menu-item{padding:10px;gap:9px}.pa-menu-text{font-size:13.5px}.pa-hero{padding:20px 14px}.pa-tree{right:3px;width:80px}.pa-row{gap:9px}}@media(max-width:350px){.pa-row{grid-template-columns:1fr}.pa-hero-content{max-width:79%}.pa-tree{width:65px;right:2px}.pa-brand{font-size:10px;letter-spacing:.7px}}@media(min-width:650px){.pa-menu-item{min-height:72px}.pa-hero{padding:28px 24px}.pa-tree{width:125px;height:145px;right:25px}}
 
 </style>
+<style id="iya-desktop-responsive">@media (min-width: 900px) and (hover: hover) and (pointer: fine){
+#pa-app .pa-shell,#pa-app .pa-menu{max-width:1240px;padding-left:36px;padding-right:36px}
+#pa-app .pa-hero{padding:32px;min-height:180px}
+#pa-app .pa-tree{width:120px;height:145px;right:22px}
+#pa-menu-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#pa-app .pa-menu-item{margin:0;min-height:80px;min-width:0}
+#pa-app .pa-menu-item:hover{border-color:#9b9d7c}
+#pa-app .pa-page{max-width:920px;padding:12px 36px 48px}
+#pa-app .pa-inner{max-width:780px}
+#pa-app .pa-card{padding:32px}
+}</style>
+<style id="pa-hub-minimal">
+html:has(#pa-screen-menu.pa-active),body:has(#pa-screen-menu.pa-active){background:#fff!important;color:#111}
+#pa-app:has(#pa-screen-menu.pa-active){background:#fff;color:#111}
+#pa-app #pa-screen-menu .pa-menu{max-width:720px;padding:30px 28px 52px;margin:0 auto}
+#pa-app .pa-hub-head{margin:0 0 20px;animation:pa-hub-in .38s ease both}
+#pa-app .pa-hub-head h1{font-size:clamp(30px,5vw,40px);line-height:1.09;letter-spacing:-1.4px;font-weight:780;margin:0;color:#171717}
+#pa-app #pa-screen-menu .pa-search-wrap{position:relative;margin:0 0 25px;animation:pa-hub-in .4s .05s ease both}
+#pa-app .pa-search-wrap>svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:19px;height:19px;color:#777;pointer-events:none}
+#pa-app #pa-screen-menu #pa-search{height:46px;background:#f2f2f3;border:1px solid transparent;border-radius:11px;padding:0 13px 0 42px;color:#151515;transition:background .18s,border-color .18s,box-shadow .18s}
+#pa-app #pa-screen-menu #pa-search::placeholder{color:#777}
+#pa-app #pa-screen-menu #pa-search:focus{background:#fff;border-color:#a9a9a9;box-shadow:0 0 0 3px #11111109;outline:none}
+#pa-app #pa-screen-menu .pa-list-heading{padding:0 0 17px;color:#777;font-size:12px}
+#pa-app #pa-screen-menu .pa-list-heading strong{font-size:15px;font-weight:750;color:#161616}
+#pa-app #pa-menu-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 12px;align-items:start}
+#pa-app #pa-screen-menu .pa-menu-item{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:9px;min-height:0;width:100%;margin:0;padding:2px 3px;border:0;border-radius:14px;background:transparent;color:#191919;box-shadow:none;text-align:center;animation:pa-hub-in .36s var(--pa-delay,0ms) cubic-bezier(.2,.8,.2,1) both}
+#pa-app #pa-screen-menu .pa-icon-area{flex:none;width:64px;height:64px;border-radius:19px;background:#f1f1f1;color:#222;display:grid;place-items:center;transition:transform .18s cubic-bezier(.2,.8,.2,1),background .18s,box-shadow .18s}
+#pa-app #pa-screen-menu .pa-ink-tile .pa-icon-area{background:#171717;color:#fff}
+#pa-app #pa-screen-menu .pa-icon-area svg{width:28px;height:28px}
+#pa-app #pa-screen-menu .pa-menu-text{display:block;flex:none;width:100%;min-width:0}
+#pa-app #pa-screen-menu .pa-tool-title{display:block;font-size:12px;font-weight:650;line-height:1.35;color:#222;overflow-wrap:anywhere}
+#pa-app #pa-screen-menu .pa-menu-item:active .pa-icon-area{transform:scale(.90)}
+@media(hover:hover){#pa-app #pa-screen-menu .pa-menu-item:hover .pa-icon-area{transform:translateY(-3px);box-shadow:0 7px 18px #00000015}}
+#pa-app #pa-screen-menu button:focus-visible{outline:2px solid #333;outline-offset:3px}
+#pa-app #pa-empty{display:none;color:#666;padding:30px 16px;text-align:center}
+#pa-app #pa-empty>svg{display:block;margin:0 auto 12px;width:30px;height:30px;color:#888}
+#pa-app #pa-empty strong{display:block;color:#333;font-size:14px}
+#pa-app .pa-reset{background:#171717;color:#fff;border:0;border-radius:9px;padding:10px 15px;margin-top:14px;font-size:13px;font-weight:650}
+#pa-app .pa-screen:not(#pa-screen-menu).pa-active .pa-page{padding-top:15px}
+@keyframes pa-hub-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(min-width:850px){#pa-app #pa-screen-menu .pa-menu{max-width:950px;padding:44px 36px 60px}#pa-app #pa-menu-list{grid-template-columns:repeat(5,minmax(0,1fr));gap:34px 18px}#pa-app #pa-screen-menu .pa-icon-area{width:76px;height:76px;border-radius:22px}#pa-app #pa-screen-menu .pa-tool-title{font-size:14px}}
+@media(max-width:420px){#pa-app #pa-screen-menu .pa-menu{padding:24px 20px 40px}#pa-app #pa-menu-list{gap:22px 7px}#pa-app #pa-screen-menu .pa-icon-area{width:58px;height:58px;border-radius:18px}#pa-app #pa-screen-menu .pa-icon-area svg{width:26px;height:26px}#pa-app #pa-screen-menu .pa-tool-title{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#pa-app .pa-hub-head,#pa-app #pa-screen-menu .pa-search-wrap,#pa-app #pa-screen-menu .pa-menu-item{animation:none}#pa-app #pa-screen-menu .pa-icon-area,#pa-app #pa-screen-menu #pa-search{transition:none}#pa-app #pa-screen-menu .pa-menu-item:hover .pa-icon-area,#pa-app #pa-screen-menu .pa-menu-item:active .pa-icon-area{transform:none}}
+</style>
+<style id="pa-interior-white">
+/* Shared monochrome theme for every calculator. */
+html,body{background:#fff!important;color:#171717;color-scheme:light}
+#pa-app{--pa-bg:#fff;--pa-panel:#f6f6f6;--pa-text:#171717;--pa-muted:#666;--pa-gold:#171717;--pa-red:#171717;background:#fff;color:#171717}
+#pa-app .pa-screen:not(#pa-screen-menu) .pa-page{max-width:760px;padding:20px 24px 44px}
+#pa-app .pa-screen:not(#pa-screen-menu) .pa-inner{max-width:620px}
+#pa-app .pa-back-row{margin:0 0 16px}
+#pa-app .pa-back{display:inline-flex;align-items:center;min-height:44px;color:#252525;background:transparent;border:0;padding:4px 12px 4px 0;font-weight:650!important;transition:opacity .15s}
+#pa-app .pa-back:active{opacity:.55}
+#pa-app .pa-card{background:#fff;color:#171717;border:0;border-radius:0;padding:0;box-shadow:none}
+#pa-app .pa-card-title{color:#111;font-size:clamp(26px,5vw,34px);letter-spacing:-1px;text-align:left;line-height:1.15;font-weight:780;margin:0 0 10px}
+#pa-app .pa-card-desc{color:#666;text-align:left;max-width:none;font-size:14px;line-height:1.6;margin:0 0 28px}
+#pa-app .pa-field{margin-bottom:18px}
+#pa-app .pa-row{gap:12px;margin-bottom:18px}
+#pa-app .pa-row .pa-field{margin:0}
+#pa-app .pa-label{color:#272727;font-size:13px;font-weight:700;margin-bottom:8px}
+#pa-app .pa-input,#pa-app .pa-select{height:53px;border:1px solid #e5e5e5;border-radius:11px;background:#f6f6f6;color:#171717;padding:0 13px;box-shadow:none;transition:border-color .18s,background .18s,box-shadow .18s;color-scheme:light}
+#pa-app .pa-input::placeholder{color:#898989}
+#pa-app .pa-input:focus,#pa-app .pa-select:focus{border-color:#a1a1a1;background:#fff;box-shadow:0 0 0 3px #17171709;outline:0}
+#pa-app .pa-button{background:#171717;color:#fff;border:0;border-radius:12px;min-height:53px;font-weight:700!important;transition:background .15s,transform .15s}
+#pa-app .pa-button:hover{background:#333}
+#pa-app .pa-button:active{background:#262626;transform:scale(.985)}
+#pa-app .pa-result{background:#f6f6f6;border:1px solid #e8e8e8;border-radius:15px;padding:20px 16px;margin-top:20px;color:#171717}
+#pa-app .pa-result.pa-show{animation:pa-result-reveal .28s ease both}
+#pa-app .pa-result-main{font-size:clamp(22px,5vw,29px);color:#111;font-weight:800;letter-spacing:-.6px}
+#pa-app .pa-result-sub{color:#666}
+#pa-app .pa-result-line{border-bottom:1px solid #e1e1e1;padding:11px 0}
+#pa-app .pa-result-line:last-child{border-bottom:0}
+#pa-app .pa-result-left{color:#666}
+#pa-app .pa-result-right{color:#171717}
+#pa-app .pa-info{background:#f7f7f7;color:#666;border:1px solid #ededed;border-radius:11px;padding:14px;line-height:1.6}
+#pa-app .pa-info-title{color:#222}
+#pa-app .pa-chip{background:#fff;color:#171717;border:1px solid #ddd}
+#pa-app .pa-table-wrap{border:1px solid #e1e1e1}
+#pa-app .pa-table th{background:#171717;color:#fff}
+#pa-app .pa-table td{border-color:#e6e6e6;color:#222}
+#pa-app .pa-screen:not(#pa-screen-menu).pa-active .pa-inner{animation:pa-result-reveal .25s ease both}
+#pa-app button:focus-visible{outline:2px solid #333;outline-offset:3px}
+@keyframes pa-result-reveal{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:420px){#pa-app .pa-screen:not(#pa-screen-menu) .pa-page{padding:16px 20px 40px}#pa-app .pa-card-desc{margin-bottom:23px}#pa-app .pa-result{padding:16px 13px}}
+@media(prefers-reduced-motion:reduce){#pa-app .pa-result.pa-show,#pa-app .pa-screen:not(#pa-screen-menu).pa-active .pa-inner{animation:none}#pa-app .pa-button,#pa-app .pa-input,#pa-app .pa-select,#pa-app .pa-back{transition:none}#pa-app .pa-button:active{transform:none}}
+</style><style id="iya-initial-paint">html.iya-initializing body{visibility:hidden!important}</style><script>document.documentElement.classList.add('iya-initializing');document.addEventListener('DOMContentLoaded',function(){document.documentElement.classList.remove('iya-initializing')},{once:true});</script></head><body>
 <div id="pa-app">
 <div class="pa-screen pa-active" id="pa-screen-menu"><div class="pa-menu">
 <header class="pa-hub-head"><h1>Hesaplama<br>Araçları</h1></header>
@@ -1812,17 +1898,7 @@ function paAge(){
  app.addEventListener('click',function(e){var b=e.target.closest('.pa-button');if(b){var result=b.closest('.pa-card').querySelector('.pa-result');if(result)result.classList.remove('pa-show');}},true);
 })();
 </script>
-</p><style id="iya-desktop-responsive">@media (min-width: 900px) and (hover: hover) and (pointer: fine){
-#pa-app .pa-shell,#pa-app .pa-menu{max-width:1240px;padding-left:36px;padding-right:36px}
-#pa-app .pa-hero{padding:32px;min-height:180px}
-#pa-app .pa-tree{width:120px;height:145px;right:22px}
-#pa-menu-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-#pa-app .pa-menu-item{margin:0;min-height:80px;min-width:0}
-#pa-app .pa-menu-item:hover{border-color:#9b9d7c}
-#pa-app .pa-page{max-width:920px;padding:12px 36px 48px}
-#pa-app .pa-inner{max-width:780px}
-#pa-app .pa-card{padding:32px}
-}</style><script>
+</p><script>
 (function(){
 "use strict";
 const d={"Hesaplama Araçları | İyi Yol Akademi":"Calculators | İyi Yol Akademi","İYİ YOL AKADEMİ · 2027":"İYİ YOL AKADEMİ · 2027","YENİ YIL · 2027":"NEW YEAR · 2027","Hesaplama":"Calculation","Araçları":"Tools","Yeni yıl, yeni hedefler.":"New year, new goals.","Günlük hayatın için pratik araçlar.":"Practical tools for everyday life.","Tüm araçlar":"All tools","13 araç":"13 tools","Birikim Hedefi Hesapla":"Savings Goal Calculator","Yeni":"New","Yaş Hesapla":"Age Calculator","Komisyon Kesintisi Hesapla":"Commission Calculator","İndirim ve Yüzde Hesapla":"Discount and Percentage Calculator","İdeal Uyku Saati Hesapla":"Sleep Time Calculator","Maaşa Göre Saatlik Kazanç":"Hourly Earnings Calculator","TYT–AYT Net Hesapla":"TYT–AYT Net Score Calculator","Tarih Arası Gün Hesapla":"Days Between Dates","Vücut Kitle İndeksi (BMI)":"Body Mass Index (BMI)","Günlük Kalori İhtiyacı":"Daily Calorie Needs","Günlük Su Tüketimi":"Daily Water Intake","Vücut Yağ Oranı":"Body Fat Percentage","Hisse Kâr/Zarar Hesapla":"Stock Profit/Loss Calculator","Aradığınız araç bulunamadı.":"No matching tools found.","‹ Hesaplama Araçları":"‹ Calculators","Birikim Hedefi":"Savings Goal","Hedefinize ulaşmak için aylık ve haftalık ne kadar biriktirmeniz gerektiğini hesaplayın.":"Calculate how much you need to save each month and week to reach your goal.","Hedef Tutar (₺)":"Target Amount (TRY)","Mevcut Birikim (₺)":"Current Savings (TRY)","Hedef Süresi (ay)":"Time to Goal (months)","Hesapla":"Calculate","Kalan tutar":"Remaining amount","Haftalık yaklaşık":"Approx. weekly","Günlük yaklaşık":"Approx. daily","Hedefin tamamlanan kısmı":"Goal completed","Bilgilendirme":"Information","Faiz, enflasyon ve yatırım getirileri dahil değildir; haftalık ve günlük tutarlar ortalama ay uzunluğuna göre hesaplanır.":"Interest, inflation and investment returns are excluded; weekly and daily amounts use the average month length.","Yaş Hesaplama":"Age Calculator","Doğum tarihinize göre tamamlanan yaşınızı ve doğum gününüze kalan süreyi öğrenin.":"Find your age in completed years and the time until your next birthday.","Doğum Tarihi":"Date of Birth","Toplam geçen gün":"Total days elapsed","Sonraki doğum gününe kalan":"Until next birthday","Sonraki doğum günü":"Next birthday","29 Şubat doğumlular için artık olmayan yıllarda 28 Şubat esas alınır.":"For people born on February 29, February 28 is used in non-leap years.","Komisyon Kesintisi":"Commission Deduction","Satış tutarından kesilecek komisyonu ve elinize geçecek net tutarı hesaplayın.":"Calculate the commission deducted from a sale and your net proceeds.","Satış Tutarı (₺)":"Sale Amount (TRY)","Komisyon Oranı (%)":"Commission Rate (%)","Kesilen Komisyon":"Commission Deducted","Net Kazanç":"Net Earnings","İndirim Hesaplama":"Discount Calculator","İndirim sonrası ürün fiyatını ve toplam tasarruf miktarını hesaplayın.":"Calculate the discounted price and total savings.","Ürün Fiyatı (₺)":"Original Price (TRY)","İndirim Oranı (%)":"Discount Rate (%)","Tasarruf":"Savings","İdeal Uyku Saati":"Ideal Sleep Time","Yaklaşık uyku döngülerine göre yatış veya kalkış saati önerileri oluşturun.":"Get suggested bedtimes or wake-up times based on approximate sleep cycles.","Hesaplama Türü":"Calculation Type","Kalkacağım saate göre yatış":"Bedtime based on wake-up time","Yatacağım saate göre kalkış":"Wake-up time based on bedtime","Kalkış Saati":"Wake-up Time","Uyku döngüsü kişiden kişiye değişebilir. Bu araç yaklaşık 90 dakikalık döngü ve 15 dakikalık uykuya dalma süresi üzerinden tahmini saatler verir.":"Sleep cycles vary from person to person. This tool estimates times using 90-minute cycles and 15 minutes to fall asleep.","Saatlik Kazanç":"Hourly Earnings","Aylık net maaşınızın yaklaşık saatlik, günlük ve haftalık karşılığını görün.":"Estimate your hourly, daily and weekly earnings from your monthly net salary.","Net Aylık Maaş (₺)":"Net Monthly Salary (TRY)","Haftalık Çalışma Günü":"Workdays per Week","Günlük Çalışma Saati":"Working Hours per Day","Günlük Kazanç":"Daily Earnings","Haftalık Kazanç":"Weekly Earnings","Aylık Çalışma Saati":"Monthly Working Hours","TYT–AYT Net":"TYT–AYT Net Score","Net hesabı: Doğru − (Yanlış ÷ 4)":"Net score: Correct − (Incorrect ÷ 4)","Sınav Türü":"Exam Type","TYT":"TYT","AYT - Sayısal":"AYT - Mathematics and Science","AYT - Eşit Ağırlık":"AYT - Balanced Track","AYT - Sözel":"AYT - Humanities","Tarih Arası Gün":"Days Between Dates","İki tarih arasındaki gün, hafta ve yaklaşık ay farkını hesaplayın.":"Calculate the difference between two dates in days, weeks and approximate months.","Başlangıç Tarihi":"Start Date","Bitiş Tarihi":"End Date","Hafta":"Weeks","Ay (yaklaşık)":"Months (approx.)","Vücut Kitle İndeksi":"Body Mass Index","Boy ve kilo bilgilerinize göre yaklaşık yetişkin VKİ değerinizi hesaplayın.":"Estimate your adult BMI from your height and weight.","Kilo (kg)":"Weight (kg)","Boy (cm)":"Height (cm)","VKİ Aralığı":"BMI Range","Kategori":"Category","18,5 altı":"Below 18.5","Düşük":"Underweight","Normal":"Normal","Fazla Kilolu":"Overweight","Obezite I":"Obesity Class I","Obezite II":"Obesity Class II","40 ve üzeri":"40 and above","Obezite III":"Obesity Class III","VKİ yetişkinler için genel bir tarama ölçüsüdür; kas kütlesi, yaş, vücut yapısı ve sağlık durumunu tek başına değerlendirmez.":"BMI is a general screening measure for adults; it does not independently assess muscle mass, age, body composition or health.","Mifflin–St Jeor formülüyle yaklaşık günlük enerji ihtiyacınızı hesaplayın.":"Estimate your daily energy needs using the Mifflin–St Jeor formula.","Yaş":"Age","Cinsiyet":"Sex","Seçiniz":"Select","Erkek":"Male","Kadın":"Female","Aktivite Düzeyi":"Activity Level","Hareketsiz":"Sedentary","Az Aktif":"Lightly Active","Orta Aktif":"Moderately Active","Çok Aktif":"Very Active","Çok Yüksek Aktivite":"Extremely Active","Bazal Metabolizma":"Basal Metabolic Rate","Yaklaşık %10 daha düşük":"Approximately 10% lower","Yaklaşık %10 daha yüksek":"Approximately 10% higher","Bu sonuç yalnızca tahmini enerji ihtiyacıdır. Kilo verme veya alma hedeflerinde kişisel sağlık durumu ve beslenme gereksinimleri farklılık gösterebilir.":"This is only an estimate of energy needs. Individual health and nutritional needs may differ when pursuing weight loss or gain.","Kilonuz, aktivite süreniz ve ortam sıcaklığına göre yaklaşık günlük su miktarını görün.":"Estimate daily water intake based on your weight, activity duration and ambient temperature.","Aktivite (dakika)":"Activity (minutes)","Ortam":"Climate","Ilıman":"Temperate","Sıcak":"Hot","Çok Sıcak":"Very Hot","Yaklaşık 200 ml bardak":"Approx. 200 ml glasses","Bu araç yaklaşık bir tahmin sunar. Sıcak hava, yoğun egzersiz, hamilelik, emzirme ve bazı sağlık durumlarında ihtiyaç farklı olabilir.":"This tool provides a rough estimate. Needs can vary in hot weather, during intense exercise, pregnancy, breastfeeding and certain health conditions.","US Navy çevre ölçüm yöntemine göre yaklaşık vücut yağ oranınızı hesaplayın.":"Estimate body fat percentage using the US Navy circumference method.","Boyun Çevresi (cm)":"Neck Circumference (cm)","Bel Çevresi (cm)":"Waist Circumference (cm)","Kalça Çevresi (cm)":"Hip Circumference (cm)","Yaklaşık ölçüm sonucu":"Estimated measurement","Çevre ölçüm yöntemleri yaklaşık sonuç verir. Ölçüm noktaları ve kişisel vücut yapısı sonucu etkileyebilir.":"Circumference methods provide estimates. Measurement locations and individual body composition may affect the result.","Hisse Kâr/Zarar":"Stock Profit/Loss","Alış, satış, adet ve komisyon değerlerine göre işlem sonucunu hesaplayın.":"Calculate your trading result from purchase price, sale price, quantity and commission.","Alış Fiyatı (₺)":"Purchase Price (TRY)","Satış Fiyatı (₺)":"Sale Price (TRY)","Lot / Adet":"Lots / Shares","Komisyon (%)":"Commission (%)","Getiri Oranı":"Rate of Return","Toplam Komisyon":"Total Commission","🔍 Hesaplama aracı ara...":"🔍 Search calculators...","Hesaplama aracı ara":"Search calculators","Lütfen satış tutarını girin.":"Please enter the sale amount.","Komisyon oranı 0 ile 100 arasında olmalıdır.":"The commission rate must be between 0 and 100.","Lütfen ürün fiyatını girin.":"Please enter the product price.","İndirim oranı 0 ile 100 arasında olmalıdır.":"The discount rate must be between 0 and 100.","Yaklaşık yatış saatleri":"Approximate bedtimes","Yaklaşık kalkış saatleri":"Approximate wake-up times","Yatış Saati":"Bedtime","Lütfen bir saat seçin.":"Please select a time.","Lütfen tüm alanları doldurun.":"Please complete all fields.","Haftalık çalışma günü 7'den fazla olamaz.":"Workdays per week cannot exceed 7.","Günlük çalışma saati 24'ten fazla olamaz.":"Working hours per day cannot exceed 24.","Türkçe":"Turkish","Sosyal Bilimler":"Social Sciences","Temel Matematik":"Basic Mathematics","Fen Bilimleri":"Natural Sciences","Matematik":"Mathematics","Fizik":"Physics","Kimya":"Chemistry","Biyoloji":"Biology","Edebiyat":"Literature","Tarih-1":"History-1","Coğrafya-1":"Geography-1","Edebiyat / Sosyal-1":"Literature / Social Sciences-1","Tarih-2":"History-2","Coğrafya-2":"Geography-2","Felsefe Grubu":"Philosophy Group","Din Kültürü":"Religious Culture","Lütfen başlangıç ve bitiş tarihlerini seçin.":"Please select the start and end dates.","Lütfen kilo ve boy bilgilerinizi girin.":"Please enter your weight and height.","Düşük kilo":"Underweight","Normal aralık":"Normal range","Fazla kilolu":"Overweight","Lütfen kilo ve aktivite bilgilerini kontrol edin.":"Please check your weight and activity details.","Lütfen gerekli alanları doldurun.":"Please complete the required fields.","Bel çevresi boyun çevresinden büyük olmalıdır.":"Waist circumference must exceed neck circumference.","Kadınlar için kalça çevresi gereklidir.":"Hip circumference is required for women.","Ölçümleri kontrol edin.":"Please check the measurements.","Ölçümler geçerli bir sonuç üretmedi. Lütfen değerleri kontrol edin.":"The measurements did not produce a valid result. Please check the values.","Lütfen alış, satış ve adet bilgilerini girin.":"Please enter the purchase price, sale price and quantity.","Komisyon oranı negatif olamaz.":"The commission rate cannot be negative.","Pozitif bir hedef, geçerli birikim ve tam ay sayısı girin.":"Enter a positive goal, valid savings and a whole number of months.","Doğum tarihinizi seçin.":"Please select your date of birth.","Geçerli bir doğum tarihi seçin.":"Please select a valid date of birth.","Bugün!":"Today!","Kategori:":"Category:","Hesaplama Araçları":"Calculators","Kategoriler":"Categories","Filtreleri temizle":"Clear filters","Tümü":"All","Finans":"Finance","Sağlık":"Health","Günlük yaşam":"Daily life","Eğitim":"Education","Birikim hedefi":"Savings goal","Hedefine ne zaman ulaşırsın?":"How long until you reach your goal?","Yaş hesaplama":"Age calculator","Doğum tarihinden yaşını öğren":"Find your age from your birth date","Komisyon":"Commission","Kesinti ve net kazanç":"Deduction and net earnings","İndirim ve yüzde":"Discount and percentage","İndirimli fiyatı hesapla":"Calculate the discounted price","İdeal uyku saati":"Ideal sleep time","Yatış ve kalkış saatleri":"Bedtime and wake-up times","Saatlik kazanç":"Hourly earnings","Maaşının saatlik karşılığı":"Hourly value of your salary","TYT–AYT net":"TYT–AYT net score","Sınav netlerini hesapla":"Calculate your exam net scores","Tarih arası gün":"Days between dates","İki tarih arasındaki süre":"Time between two dates","Vücut kitle indeksi":"Body mass index","Boy ve kilona göre VKİ":"BMI from your height and weight","Günlük kalori":"Daily calories","Günlük enerji ihtiyacın":"Your daily energy needs","Günlük su tüketimi":"Daily water intake","Günlük su ihtiyacın":"Your daily water needs","Vücut yağ oranı":"Body fat percentage","Yaklaşık yağ oranını öğren":"Estimate your body fat percentage","Hisse kâr/zarar":"Stock profit/loss","Yatırım getirini hesapla":"Calculate your investment return","İYİ YOL AKADEMİ":"İYİ YOL AKADEMİ","Araç koleksiyonu":"Tool collection","Birikim, kazanç ve yatırım":"Savings, earnings and investments","Günlük sağlık ve yaşam ölçümleri":"Everyday health and wellness metrics","Tarih ve zaman araçları":"Date and time tools","Sınav ve öğrenim araçları":"Exam and study tools","Bir araç ara":"Find a tool","Aramayı temizle":"Clear search"};
@@ -1856,77 +1932,4 @@ window.addEventListener("storage",e=>{if(e.key==="iya-language")apply(readLangua
 observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:attrs});
 apply(readLanguage());
 })();
-</script><style id="pa-hub-minimal">
-html:has(#pa-screen-menu.pa-active),body:has(#pa-screen-menu.pa-active){background:#fff!important;color:#111}
-#pa-app:has(#pa-screen-menu.pa-active){background:#fff;color:#111}
-#pa-app #pa-screen-menu .pa-menu{max-width:720px;padding:30px 28px 52px;margin:0 auto}
-#pa-app .pa-hub-head{margin:0 0 20px;animation:pa-hub-in .38s ease both}
-#pa-app .pa-hub-head h1{font-size:clamp(30px,5vw,40px);line-height:1.09;letter-spacing:-1.4px;font-weight:780;margin:0;color:#171717}
-#pa-app #pa-screen-menu .pa-search-wrap{position:relative;margin:0 0 25px;animation:pa-hub-in .4s .05s ease both}
-#pa-app .pa-search-wrap>svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:19px;height:19px;color:#777;pointer-events:none}
-#pa-app #pa-screen-menu #pa-search{height:46px;background:#f2f2f3;border:1px solid transparent;border-radius:11px;padding:0 13px 0 42px;color:#151515;transition:background .18s,border-color .18s,box-shadow .18s}
-#pa-app #pa-screen-menu #pa-search::placeholder{color:#777}
-#pa-app #pa-screen-menu #pa-search:focus{background:#fff;border-color:#a9a9a9;box-shadow:0 0 0 3px #11111109;outline:none}
-#pa-app #pa-screen-menu .pa-list-heading{padding:0 0 17px;color:#777;font-size:12px}
-#pa-app #pa-screen-menu .pa-list-heading strong{font-size:15px;font-weight:750;color:#161616}
-#pa-app #pa-menu-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 12px;align-items:start}
-#pa-app #pa-screen-menu .pa-menu-item{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:9px;min-height:0;width:100%;margin:0;padding:2px 3px;border:0;border-radius:14px;background:transparent;color:#191919;box-shadow:none;text-align:center;animation:pa-hub-in .36s var(--pa-delay,0ms) cubic-bezier(.2,.8,.2,1) both}
-#pa-app #pa-screen-menu .pa-icon-area{flex:none;width:64px;height:64px;border-radius:19px;background:#f1f1f1;color:#222;display:grid;place-items:center;transition:transform .18s cubic-bezier(.2,.8,.2,1),background .18s,box-shadow .18s}
-#pa-app #pa-screen-menu .pa-ink-tile .pa-icon-area{background:#171717;color:#fff}
-#pa-app #pa-screen-menu .pa-icon-area svg{width:28px;height:28px}
-#pa-app #pa-screen-menu .pa-menu-text{display:block;flex:none;width:100%;min-width:0}
-#pa-app #pa-screen-menu .pa-tool-title{display:block;font-size:12px;font-weight:650;line-height:1.35;color:#222;overflow-wrap:anywhere}
-#pa-app #pa-screen-menu .pa-menu-item:active .pa-icon-area{transform:scale(.90)}
-@media(hover:hover){#pa-app #pa-screen-menu .pa-menu-item:hover .pa-icon-area{transform:translateY(-3px);box-shadow:0 7px 18px #00000015}}
-#pa-app #pa-screen-menu button:focus-visible{outline:2px solid #333;outline-offset:3px}
-#pa-app #pa-empty{display:none;color:#666;padding:30px 16px;text-align:center}
-#pa-app #pa-empty>svg{display:block;margin:0 auto 12px;width:30px;height:30px;color:#888}
-#pa-app #pa-empty strong{display:block;color:#333;font-size:14px}
-#pa-app .pa-reset{background:#171717;color:#fff;border:0;border-radius:9px;padding:10px 15px;margin-top:14px;font-size:13px;font-weight:650}
-#pa-app .pa-screen:not(#pa-screen-menu).pa-active .pa-page{padding-top:15px}
-@keyframes pa-hub-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
-@media(min-width:850px){#pa-app #pa-screen-menu .pa-menu{max-width:950px;padding:44px 36px 60px}#pa-app #pa-menu-list{grid-template-columns:repeat(5,minmax(0,1fr));gap:34px 18px}#pa-app #pa-screen-menu .pa-icon-area{width:76px;height:76px;border-radius:22px}#pa-app #pa-screen-menu .pa-tool-title{font-size:14px}}
-@media(max-width:420px){#pa-app #pa-screen-menu .pa-menu{padding:24px 20px 40px}#pa-app #pa-menu-list{gap:22px 7px}#pa-app #pa-screen-menu .pa-icon-area{width:58px;height:58px;border-radius:18px}#pa-app #pa-screen-menu .pa-icon-area svg{width:26px;height:26px}#pa-app #pa-screen-menu .pa-tool-title{font-size:11px}}
-@media(prefers-reduced-motion:reduce){#pa-app .pa-hub-head,#pa-app #pa-screen-menu .pa-search-wrap,#pa-app #pa-screen-menu .pa-menu-item{animation:none}#pa-app #pa-screen-menu .pa-icon-area,#pa-app #pa-screen-menu #pa-search{transition:none}#pa-app #pa-screen-menu .pa-menu-item:hover .pa-icon-area,#pa-app #pa-screen-menu .pa-menu-item:active .pa-icon-area{transform:none}}
-</style><style id="pa-interior-white">
-/* Shared monochrome theme for every calculator. */
-html,body{background:#fff!important;color:#171717;color-scheme:light}
-#pa-app{--pa-bg:#fff;--pa-panel:#f6f6f6;--pa-text:#171717;--pa-muted:#666;--pa-gold:#171717;--pa-red:#171717;background:#fff;color:#171717}
-#pa-app .pa-screen:not(#pa-screen-menu) .pa-page{max-width:760px;padding:20px 24px 44px}
-#pa-app .pa-screen:not(#pa-screen-menu) .pa-inner{max-width:620px}
-#pa-app .pa-back-row{margin:0 0 16px}
-#pa-app .pa-back{display:inline-flex;align-items:center;min-height:44px;color:#252525;background:transparent;border:0;padding:4px 12px 4px 0;font-weight:650!important;transition:opacity .15s}
-#pa-app .pa-back:active{opacity:.55}
-#pa-app .pa-card{background:#fff;color:#171717;border:0;border-radius:0;padding:0;box-shadow:none}
-#pa-app .pa-card-title{color:#111;font-size:clamp(26px,5vw,34px);letter-spacing:-1px;text-align:left;line-height:1.15;font-weight:780;margin:0 0 10px}
-#pa-app .pa-card-desc{color:#666;text-align:left;max-width:none;font-size:14px;line-height:1.6;margin:0 0 28px}
-#pa-app .pa-field{margin-bottom:18px}
-#pa-app .pa-row{gap:12px;margin-bottom:18px}
-#pa-app .pa-row .pa-field{margin:0}
-#pa-app .pa-label{color:#272727;font-size:13px;font-weight:700;margin-bottom:8px}
-#pa-app .pa-input,#pa-app .pa-select{height:53px;border:1px solid #e5e5e5;border-radius:11px;background:#f6f6f6;color:#171717;padding:0 13px;box-shadow:none;transition:border-color .18s,background .18s,box-shadow .18s;color-scheme:light}
-#pa-app .pa-input::placeholder{color:#898989}
-#pa-app .pa-input:focus,#pa-app .pa-select:focus{border-color:#a1a1a1;background:#fff;box-shadow:0 0 0 3px #17171709;outline:0}
-#pa-app .pa-button{background:#171717;color:#fff;border:0;border-radius:12px;min-height:53px;font-weight:700!important;transition:background .15s,transform .15s}
-#pa-app .pa-button:hover{background:#333}
-#pa-app .pa-button:active{background:#262626;transform:scale(.985)}
-#pa-app .pa-result{background:#f6f6f6;border:1px solid #e8e8e8;border-radius:15px;padding:20px 16px;margin-top:20px;color:#171717}
-#pa-app .pa-result.pa-show{animation:pa-result-reveal .28s ease both}
-#pa-app .pa-result-main{font-size:clamp(22px,5vw,29px);color:#111;font-weight:800;letter-spacing:-.6px}
-#pa-app .pa-result-sub{color:#666}
-#pa-app .pa-result-line{border-bottom:1px solid #e1e1e1;padding:11px 0}
-#pa-app .pa-result-line:last-child{border-bottom:0}
-#pa-app .pa-result-left{color:#666}
-#pa-app .pa-result-right{color:#171717}
-#pa-app .pa-info{background:#f7f7f7;color:#666;border:1px solid #ededed;border-radius:11px;padding:14px;line-height:1.6}
-#pa-app .pa-info-title{color:#222}
-#pa-app .pa-chip{background:#fff;color:#171717;border:1px solid #ddd}
-#pa-app .pa-table-wrap{border:1px solid #e1e1e1}
-#pa-app .pa-table th{background:#171717;color:#fff}
-#pa-app .pa-table td{border-color:#e6e6e6;color:#222}
-#pa-app .pa-screen:not(#pa-screen-menu).pa-active .pa-inner{animation:pa-result-reveal .25s ease both}
-#pa-app button:focus-visible{outline:2px solid #333;outline-offset:3px}
-@keyframes pa-result-reveal{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:420px){#pa-app .pa-screen:not(#pa-screen-menu) .pa-page{padding:16px 20px 40px}#pa-app .pa-card-desc{margin-bottom:23px}#pa-app .pa-result{padding:16px 13px}}
-@media(prefers-reduced-motion:reduce){#pa-app .pa-result.pa-show,#pa-app .pa-screen:not(#pa-screen-menu).pa-active .pa-inner{animation:none}#pa-app .pa-button,#pa-app .pa-input,#pa-app .pa-select,#pa-app .pa-back{transition:none}#pa-app .pa-button:active{transform:none}}
-</style></body></html>
+</script></body></html>
