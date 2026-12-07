@@ -48,17 +48,19 @@
   }
   function drawBars(title,values,labels,format) {
     const card=chartCard(title,format(values.reduce((a,b)=>a+b,0)));
-    const plot=el('div',undefined,'bars'), max=Math.max(1,...values);
+    const max=Math.max(1,...values), plot=el('div',undefined,'bars readable-bars'), scale=el('div',undefined,'chart-scale');
+    scale.append(el('span',format(max)),el('span',format(0)));
+    const wrap=el('div',undefined,'chart-plot');wrap.append(scale,plot);
+    const detail=el('p',t('Bir sütuna dokunarak ayrıntıyı gör.','Select a bar to see details.'),'chart-detail');detail.setAttribute('aria-live','polite');
     values.forEach((value,i)=>{
-      const column=el('div',undefined,'column'), fill=el('i');
-      column.title=labels[i]+' · '+format(value);
-      column.setAttribute('role','img');column.setAttribute('aria-label',column.title);
-      fill.style.height=(value/max*100)+'%';
-      column.append(fill);plot.append(column);
+      const column=el('button',undefined,'column'),fill=el('i');column.type='button';
+      column.title=labels[i]+' · '+format(value);column.setAttribute('aria-label',column.title);column.setAttribute('aria-pressed','false');
+      fill.style.height=(value/max*100)+'%';column.append(fill);plot.append(column);
+      column.onclick=()=>{plot.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===column)));detail.textContent=column.title;};
     });
-    const axis=el('div',undefined,'axis');
-    axis.append(el('small',labels[0]),el('small',labels.length>1?labels.at(-1):''));
-    card.append(plot,axis);
+    const axis=el('div',undefined,'axis');axis.append(el('small',labels[0]),el('small',labels.length>1?labels.at(-1):''));
+    card.append(wrap,axis,detail);
+    if(!values.some(v=>v>0))detail.textContent=t('Bu dönemde kayıt yok.','No records in this period.');
   }
   function weightGraph(entries,start,end) {
     const newest=entries[0],oldest=entries.at(-1);
@@ -70,18 +72,14 @@
       const m=el('div');m.append(el('small',name),el('b',value));details.append(m);
     }
     card.append(details);
-    const graph=svgNode('svg',{viewBox:'0 0 300 72',role:'img','aria-label':t('Kilo değişimi','Weight trend')});
-    const weights=entries.map(e=>e[1]),min=Math.min(...weights),max=Math.max(...weights);
-    const span=dayNumber(end)-dayNumber(start);
-    const points=entries.slice().reverse().map(([day,kg])=>[span?5+290*(dayNumber(day)-dayNumber(start))/span:150,max===min?36:63-54*(kg-min)/(max-min)]);
-    for(const y of [10,36,63])graph.append(svgNode('line',{x1:0,x2:300,y1:y,y2:y,stroke:'#e0eaf2','stroke-dasharray':'2 4'}));
+    const weights=entries.map(e=>e[1]),min=Math.min(...weights),max=Math.max(...weights),pad=Math.max(.5,(max-min)*.12),lo=Math.max(0,min-pad),hi=max+pad;
+    const graph=svgNode('svg',{viewBox:'0 0 340 130',role:'img','aria-label':t('Kilo değişimi, kilogram','Weight trend, kilograms')});
+    const span=dayNumber(end)-dayNumber(start), points=entries.slice().reverse().map(([day,kg])=>[span?48+280*(dayNumber(day)-dayNumber(start))/span:188,112-94*(kg-lo)/(hi-lo)]);
+    for(let i=0;i<3;i++){const y=18+i*47,v=hi-i*(hi-lo)/2;graph.append(svgNode('line',{x1:47,x2:330,y1:y,y2:y,stroke:'currentColor','stroke-opacity':'.15','stroke-dasharray':'3 4'}));const label=svgNode('text',{x:2,y:y+4,'font-size':10,fill:'currentColor'});label.textContent=formatNumber(v);graph.append(label)}
     graph.append(svgNode('polyline',{points:points.map(p=>p.join(',')).join(' '),fill:'none',stroke:'#1679d3','stroke-width':2.3,'stroke-linejoin':'round'}));
-    for(const [i,[x,y]] of points.entries()){
-      const dot=svgNode('circle',{cx:x,cy:y,r:points.length>60?1.4:3,fill:'#075ba8'});
-      const caption=svgNode('title',{}),[day,kg]=entries[entries.length-1-i];caption.textContent=dateLabel(day)+' · '+formatNumber(kg)+' kg';dot.append(caption);graph.append(dot);
-    }
+    for(const [i,[x,y]] of points.entries()){const dot=svgNode('circle',{cx:x,cy:y,r:points.length>60?1.4:3,fill:'#075ba8'});const caption=svgNode('title',{}),[day,kg]=entries[entries.length-1-i];caption.textContent=dateLabel(day)+' · '+formatNumber(kg)+' kg';dot.append(caption);graph.append(dot)}
     const axis=el('div',undefined,'axis');axis.append(el('small',dateLabel(start)),el('small',start===end?'':dateLabel(end)));
-    card.append(graph,axis);
+    const more=el('details',undefined,'chart-data');more.append(el('summary',t('Ölçüm değerleri','Measurement values')));const list=el('ul');entries.forEach(([day,kg])=>{const row=el('li');row.append(el('span',dateLabel(day)),el('strong',formatNumber(kg)+' kg'));list.append(row)});more.append(list);card.append(graph,axis,more);
   }
   function renderInsights(today,entries) {
     const weightOnly=!!$('measurement');
@@ -141,9 +139,12 @@
     });
     $('date').max=today;
     if(!$('date').value) $('date').value=today;
+    if($('date-display')) $('date-display').textContent=dateLabel($('date').value);
+    if($('date-today')) $('date-today').onclick=()=>{$('date').value=today;$('date-display').textContent=dateLabel(today)};
+    $('date').onchange=()=>{if($('date-display')&&$('date').value)$('date-display').textContent=dateLabel($('date').value)};
     $('latest').textContent=latest ? latest[1].toLocaleString(lang)+' kg' : '— kg';
     $('last-date').textContent=latest ? dateLabel(latest[0]) : t('İlk ölçümünü ekle.','Add your first measurement.');
-    const list=$('history');list.replaceChildren();
+    const list=$('history');list.replaceChildren();if(!entries.length)list.append(el('li',t('Henüz ölçüm yok.','No measurements yet.'),'muted'));
     for(const [day,value] of entries){
       const row=document.createElement('li'), date=document.createElement('span'), number=document.createElement('strong'), remove=document.createElement('button');
       date.textContent=dateLabel(day);number.textContent=value.toLocaleString(lang)+' kg';remove.textContent=t('Sil','Delete');
@@ -153,7 +154,7 @@
   }
   $('measurement')?.addEventListener('submit',event=>{
     event.preventDefault();
-    if(event.target.reportValidity()) save($('date').value,$('kg').valueAsNumber);
+    if(event.target.reportValidity()&&Number.isFinite($('kg').valueAsNumber)&&$('kg').valueAsNumber>0) save($('date').value,$('kg').valueAsNumber);
   });
   for(const event of ['iya-language-change','iya-page-refresh','storage','pageshow']) window.addEventListener(event,render);
   render();
