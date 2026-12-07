@@ -17,6 +17,7 @@
       localStorage.setItem(weightsKey, JSON.stringify(values));
       $('message').textContent = kg === null ? t('Ölçüm silindi.','Measurement removed.') : t('Ölçüm kaydedildi.','Measurement saved.');
       render();
+      if(kg!==null)window.dispatchEvent(new CustomEvent('iya-weight-saved',{detail:{day,kg}}));
       if(kg!==null&&!matchMedia('(prefers-reduced-motion:reduce)').matches) $('latest').animate([{opacity:.45,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:320});
     } catch { $('message').textContent=t('Ölçüm saklanamadı.','Could not save changes.'); }
   }
