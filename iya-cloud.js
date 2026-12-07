@@ -2,7 +2,7 @@
 (()=>{
 'use strict';
 if(window.IYACloud)return;
-const KEYS=new Set(['iyaCustomWheel','odak-pomodoro-v1','kisilikArsiviResultsV3','iya-reader-premium-v1','iyt-favorites-2027','iya-active-days-v1','iya-activity-v1','iya-profile-v1','iya-streak-celebrated-v1','iya-todo-weekdays-v1','iya-todo-sounds-v1','iya-weight-welcome-v1','iya-weight-v1','iya-water-v1','iya-journal-v1','iya-breath-v1','iya-language','iya-book-favorites-v1','iya-challenge-progress-v1']);
+const KEYS=new Set(['iyaCustomWheel','odak-pomodoro-v1','kisilikArsiviResultsV3','iya-reader-premium-v1','iyt-favorites-2027','iya-active-days-v1','iya-activity-v1','iya-profile-v1','iya-streak-celebrated-v1','iya-todo-weekdays-v1','iya-todo-sounds-v1','iya-weight-welcome-v1','iya-weight-v1','iya-water-v1','iya-journal-v1','iya-breath-v1','iya-language','iya-book-favorites-v1','iya-challenge-progress-v1','iya-programs-v1','iya-mood-v1']);
 const authKey='sb-jcnokkpduzdgymwvxuoh-auth-token',prefix='iya-cloud-v1:';
 const storage=window.localStorage,proto=Storage.prototype,nativeGet=proto.getItem,nativeSet=proto.setItem,nativeRemove=proto.removeItem;
 const get=k=>nativeGet.call(storage,k),set=(k,v)=>nativeSet.call(storage,k,v),remove=k=>nativeRemove.call(storage,k);
