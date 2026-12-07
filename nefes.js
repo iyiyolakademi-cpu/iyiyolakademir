@@ -58,7 +58,7 @@
     if(elapsed>=seconds){complete();return;}
     let pos=elapsed%run.cycle,i=0;
     while(i<3&&pos>=run.pattern[i])pos-=run.pattern[i++];
-    const fraction=pos/run.pattern[i], left=Math.ceil(seconds-elapsed);
+    const fraction=run.pattern[i]>0?pos/run.pattern[i]:0, left=Math.ceil(seconds-elapsed);
     const scale=[.86+.38*fraction,1.24,1.24-.38*fraction,.86][i];
     $('orb').style.transform='scale('+(reduced.matches?1:scale)+')';
     const phase=run.paused?t(['Duraklatıldı','Paused']):t(phases[i]);if($('phase').textContent!==phase)$('phase').textContent=phase;
@@ -97,6 +97,7 @@ function sound(play){
   $('options').onsubmit=e=>{
     e.preventDefault();if(run)return;
     const pattern=mode===3?[...custom]:modes[mode].pattern;
+    if(!pattern.every((n,i)=>Number.isFinite(n)&&n>=(i%2?0:1)))return;
     audible=$('audio').checked;run={pattern,cycle:pattern.reduce((sum,n)=>sum+n,0),since:performance.now(),elapsed:0,paused:false,last:-1};
     sound(true);show('player');tick();
   };
