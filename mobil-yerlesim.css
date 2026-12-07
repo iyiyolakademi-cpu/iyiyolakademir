@@ -32,3 +32,26 @@
   #player #orb, #player #aura { width: min(56vw,34dvh,265px); }
   body[data-mobile-page=water] .hero { padding-block: clamp(16px,3dvh,27px); }
 }
+
+/* Keep the viewport stationary horizontally; vertical scrolling remains native. */
+@media (max-width: 900px), (pointer: coarse) {
+  html:has(body[data-mobile-page]), body[data-mobile-page] {
+    width:100%; max-width:100%; margin:0; overflow-x:hidden;
+    overscroll-behavior-x:none; touch-action:pan-y pinch-zoom;
+  }
+  @supports (overflow:clip) { html:has(body[data-mobile-page]), body[data-mobile-page] {overflow-x:clip} }
+  body[data-mobile-page] main {width:100%; min-width:0; max-width:100%; box-sizing:border-box}
+  body[data-mobile-page] :is(section,form,fieldset,.card,.sheet,.chart-card,#charts,#periods,.weight-metrics,.stepper,.choice,.goalform,.week-summary) {min-width:0;max-width:100%;box-sizing:border-box}
+  body[data-mobile-page] :is(input,textarea,select,button) {min-width:0;max-width:100%;box-sizing:border-box}
+  body[data-mobile-page] :is(h1,h2,h3,p,small,label,.chart-value,.axis,.weight-metrics) {overflow-wrap:anywhere}
+  body[data-mobile-page] input[type=date] {display:block;width:100%;min-width:0;max-width:100%;-webkit-min-logical-width:0}
+  .weight-page .stepper {grid-template-columns:44px minmax(0,1fr) 44px}
+  .weight-page #measurement, .weight-page #charts, .stats-page #charts {grid-template-columns:minmax(0,1fr)}
+  .weight-page #periods button,.stats-page #periods button {white-space:normal;overflow-wrap:anywhere}
+  .weight-page .weight-metrics>div {min-width:0;padding-inline:6px}
+  body[data-mobile-page=water] .goalform {grid-template-columns:minmax(0,1fr) auto}
+  body[data-mobile-page=water] :is(.week,.quick,.week-summary) {min-width:0}
+  body[data-mobile-page=breathing] #modes .choice {grid-template-columns:clamp(42px,15vw,60px) minmax(0,1fr) 14px}
+  body[data-mobile-page=breathing] #custom {grid-template-columns:repeat(2,minmax(0,1fr))}
+  body[data-mobile-page=breathing] #player {overflow-x:hidden}
+}
