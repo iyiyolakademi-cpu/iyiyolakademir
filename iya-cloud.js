@@ -38,7 +38,7 @@ async function pull(){
  if(get(dataKey(id,k))!==raw){if(raw===null)remove(dataKey(id,k));else set(dataKey(id,k),raw);changed.push(k)}
  set(baseKey(id,k),row.updated_at);set(prefix+id+':snapshot:'+k,JSON.stringify(raw));
  }
- if(changed.length){for(const frame of document.querySelectorAll('iframe')){try{if(changed.includes('iya-profile-v1')||changed.includes('iya-active-days-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-profile-refresh'));if(changed.some(k=>['iya-weight-v1','iya-water-v1','iya-breath-v1','iya-journal-v1'].includes(k)))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-page-refresh'));}catch{}}window.dispatchEvent(new CustomEvent('iya-cloud-updated',{detail:changed}));status('Bulut verileri güncellendi.');}
+ if(changed.length){for(const frame of document.querySelectorAll('iframe')){try{if(changed.includes('iya-mood-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-mood-refresh'));if(changed.includes('iya-programs-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-program-refresh'));if(changed.includes('iya-profile-v1')||changed.includes('iya-active-days-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-profile-refresh'));if(changed.some(k=>['iya-weight-v1','iya-water-v1','iya-breath-v1','iya-journal-v1'].includes(k)))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-page-refresh'));}catch{}}window.dispatchEvent(new CustomEvent('iya-cloud-updated',{detail:changed}));status('Bulut verileri güncellendi.');}
  }catch{}finally{pulling=false;lastPull=Date.now()}
 }
 function pending(id,k){try{return JSON.parse(get(dirtyKey(id,k))||'null')}catch{return null}}
