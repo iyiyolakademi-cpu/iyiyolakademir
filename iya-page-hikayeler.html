@@ -1,4 +1,4 @@
-<!doctype html><html lang="tr"><head><script src="./iya-cloud.js?v=20261207-stability"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>İlham Veren Hikâyeler | İyi Yol Akademi</title><style>html,body{margin:0;padding:0;min-height:100%;width:100%}body{overflow-x:hidden}body>p:empty{display:none;margin:0}html{scrollbar-width:thin}button,a,input,select,textarea{touch-action:manipulation}</style></head><body><style>
+<!doctype html><html lang="tr"><head><script src="./iya-cloud.js?v=20261207-stability"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>İlham Veren Hikâyeler | İyi Yol Akademi</title><style>html,body{margin:0;padding:0;min-height:100%;width:100%}body{overflow-x:hidden}body>p:empty{display:none;margin:0}html{scrollbar-width:thin}button,a,input,select,textarea{touch-action:manipulation}</style><style>
 html,body{background:#000!important;color:#fff;margin:0;padding:0;color-scheme:dark} 
 #iya-hikayeler,#iya-hikayeler *{box-sizing:border-box} #iya-hikayeler{--gold:#ddb16c;--muted:#aaa;--fs:19px;max-width:760px;margin:auto;padding:12px 15px 28px;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#fff;background:#000;overflow-wrap:anywhere} 
 #iya-hikayeler [hidden]{display:none!important} #iya-hikayeler button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation} #iya-hikayeler button:focus-visible{outline:2px solid var(--gold);outline-offset:3px} 
@@ -104,6 +104,258 @@ html,body{background:#000!important;color:#fff;margin:0;padding:0;color-scheme:d
 @media(max-width:380px){#iya-hikayeler .iya-winter-hero{min-height:190px;padding:21px 15px 26px}#iya-hikayeler .iya-card{padding:12px 11px;gap:9px}}
 
 </style>
+<style id="iya-desktop-responsive">@media (min-width: 900px) and (hover: hover) and (pointer: fine){
+#iya-hikayeler{max-width:1240px;padding:24px 36px 40px}
+#iya-hikayeler .iya-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
+#iya-hikayeler .iya-winter-head,#iya-hikayeler .iya-winter-hero,#iya-hikayeler .iya-winter-section{grid-column:1/-1;margin-bottom:0}
+#iya-hikayeler .iya-winter-hero{min-height:225px;padding:32px}
+#iya-hikayeler .iya-winter-section{padding:8px 0 2px}
+#iya-hikayeler .iya-card{margin:0;min-width:0;min-height:92px}
+#iya-hikayeler .iya-card:hover{border-color:#a4a4a4}
+#iya-hikayeler .iya-inner{max-width:790px;padding:38px 30px 52px}
+}</style>
+<style id="iya-stories-premium-v2">
+html,body{background:#faf8f3!important;color:#20241f!important;color-scheme:light}
+#iya-hikayeler{--gold:#a17b50;--muted:#7c796f;max-width:1060px;background:#faf8f3;color:#20241f;padding:clamp(17px,3.8vw,38px);min-height:100vh}
+#iya-hikayeler .iya-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 14px}
+#iya-hikayeler .iya-premium-head,#iya-hikayeler .iya-premium-hero,#iya-hikayeler .iya-premium-section,#iya-hikayeler .iya-story-search,#iya-hikayeler .iya-no-results{grid-column:1/-1}
+#iya-hikayeler .iya-premium-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:4px 0 10px;animation:iya-premium-enter .45s both}
+#iya-hikayeler .iya-premium-head h1{font-size:clamp(21px,4vw,32px);font-weight:740;letter-spacing:-.9px;margin:0;line-height:1.25}
+#iya-hikayeler .iya-premium-head p{font-size:12px;color:#77776d;margin:5px 0 0}
+#iya-hikayeler .iya-search-toggle{width:46px;height:46px;display:grid;place-items:center;background:#fff;border:1px solid #e2ddd2;border-radius:50%;color:#232923;flex:none;transition:transform .2s,background .2s}
+#iya-hikayeler .iya-search-toggle:active{transform:scale(.94)}
+#iya-hikayeler .iya-search-toggle[aria-expanded=true]{background:#20352c;color:#fff;border-color:#20352c}
+#iya-hikayeler .iya-premium-hero{isolation:isolate;position:relative;overflow:hidden;background:#1a2726;min-height:250px;padding:clamp(21px,4vw,36px);border-radius:22px;display:flex;align-items:center;box-shadow:0 13px 28px #26392f1a;animation:iya-premium-enter .65s both}
+#iya-hikayeler .iya-scene{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+#iya-hikayeler .iya-premium-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101c1bea,#15201db3 42%,transparent 86%)}
+#iya-hikayeler .iya-hero-text{max-width:58%;color:#fff}
+#iya-hikayeler .iya-eyebrow{font-size:10px;color:#edca9d;font-weight:750;letter-spacing:1.7px}
+#iya-hikayeler .iya-feature-title{font:normal clamp(27px,5vw,45px)/1.1 Georgia,serif;letter-spacing:-.7px;margin:13px 0 12px;color:white}
+#iya-hikayeler .iya-hero-text p{font-size:13px;color:#e6e0d3;margin:0 0 19px}
+#iya-hikayeler .iya-hero-link{display:inline-flex;align-items:center;gap:13px;text-decoration:none;background:#f7f1e5;color:#24332c;padding:12px 16px;font-size:13px;font-weight:700;border-radius:12px;transition:transform .2s,box-shadow .2s;white-space:nowrap}
+#iya-hikayeler .iya-hero-link svg{animation:iya-premium-arrow 2.5s ease-in-out infinite}
+#iya-hikayeler .iya-orb{transform-origin:730px 98px;animation:iya-premium-breath 6s ease-in-out infinite}
+#iya-hikayeler .iya-mist{animation:iya-premium-drift 12s ease-in-out infinite alternate}
+#iya-hikayeler .iya-star{animation:iya-premium-twinkle 4s ease-in-out infinite alternate}#iya-hikayeler .iya-star:nth-child(2n){animation-delay:-2s}
+#iya-hikayeler .iya-figure{animation:iya-premium-float 5s ease-in-out infinite}
+#iya-hikayeler .iya-premium-section{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 1px}
+#iya-hikayeler .iya-premium-section h2{font-size:19px;letter-spacing:-.4px;margin:0}
+#iya-hikayeler .iya-story-count{color:#77776d;font-size:12px}
+#iya-hikayeler .iya-story-search{width:100%;min-height:46px;padding:10px 14px;background:white;border:1px solid #ded9cd;border-radius:12px;color:#20241f;font:inherit;animation:iya-premium-enter .2s both}
+#iya-hikayeler .iya-no-results{color:#777;text-align:center}
+#iya-hikayeler .iya-card{background:#fff;border:1px solid #e9e5dc;border-radius:16px;min-height:85px;margin:0;padding:11px;gap:12px;transition:transform .24s,box-shadow .24s,border-color .24s;animation:iya-premium-enter .45s both;animation-delay:var(--iya-delay)}
+#iya-hikayeler .iya-thumb{width:58px;height:64px;flex:none;border-radius:11px;overflow:hidden;display:grid;place-items:center;background:var(--iya-thumb-bg);color:var(--iya-thumb-fg)}
+#iya-hikayeler .iya-thumb svg{width:100%;height:100%;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+#iya-hikayeler .iya-info h2{font-size:14px;line-height:1.35;color:#20241f;font-weight:700;margin:0}
+#iya-hikayeler .iya-info p{font-size:11.5px;color:#77776f;margin:5px 0 0}
+#iya-hikayeler .iya-read{display:inline-flex;align-items:center;gap:7px;flex:none;min-width:70px;min-height:42px;padding:9px 11px;background:#f8f7f3;color:#26372e;border:1px solid #e8e5dd;border-radius:12px;font-size:12px;font-weight:700;transition:background .24s,color .24s,transform .18s,border-color .24s,box-shadow .24s}
+#iya-hikayeler .iya-read svg{width:15px;height:15px;transition:transform .24s}
+#iya-hikayeler .iya-read:active,#iya-hikayeler .iya-hero-link:active{transform:scale(.94)}
+@media(hover:hover){#iya-hikayeler .iya-card:hover{transform:translateY(-3px);border-color:#d4cdbf;box-shadow:0 8px 22px #312a1a0d}#iya-hikayeler .iya-card:hover .iya-thumb svg{transform:scale(1.09)}#iya-hikayeler .iya-read:hover{background:#25392f;color:#fff;border-color:#25392f;box-shadow:0 4px 10px #25392f24}#iya-hikayeler .iya-read:hover svg{transform:translateX(3px)}#iya-hikayeler .iya-hero-link:hover{transform:translateY(-2px);box-shadow:0 5px 20px #f6e2bc44}}
+#iya-hikayeler .iya-reader{background:#fdfbf5;color:#28251e}
+#iya-hikayeler .iya-reader.iya-active,#iya-hikayeler .iya-reader:target{animation:iya-premium-open .3s cubic-bezier(.2,.8,.2,1) both}
+#iya-hikayeler .iya-toolbar{background:#fdfbf5;border-bottom:1px solid #e9e3d8;padding-top:max(8px,env(safe-area-inset-top,0px));gap:8px}
+#iya-hikayeler .iya-tool{background:#fff;border-color:#e1dacd;color:#272921;transition:transform .2s,background .2s}
+#iya-hikayeler .iya-tool:active{transform:scale(.92)}
+#iya-hikayeler .iya-progress{height:3px;background:#e8e1d7}
+#iya-hikayeler .iya-progress>span{background:#a17b50}
+#iya-hikayeler .iya-inner{max-width:740px;padding:clamp(24px,5vw,52px)}
+#iya-hikayeler .iya-reader-title{color:#25231e!important;font-size:clamp(31px,6vw,48px);line-height:1.15}
+#iya-hikayeler .iya-rule{background:#a17b50}
+#iya-hikayeler .iya-content,#iya-hikayeler .iya-prose,#iya-hikayeler .iya-prose p{color:#38352d!important}
+#iya-hikayeler .iya-prose{line-height:1.85}
+#iya-hikayeler .iya-takeaway blockquote{color:#66523c}
+#iya-hikayeler .iya-takeaway .iya-quote{color:#a17b50}
+#iya-hikayeler .iya-nav{border-color:#e5ded1}
+#iya-hikayeler .iya-nav a.iya-nav-link{background:white;color:#282921;border-color:#e1d9cc;transition:transform .2s,background .2s}
+#iya-hikayeler .iya-nav-title{color:#282921}
+#iya-hikayeler .iya-nav-label{color:#88683e}
+#iya-hikayeler .iya-nav a:active{background:#f0e9dd;transform:scale(.98)}
+#iya-hikayeler .iya-reader.iya-active .iya-content{animation:iya-premium-enter .32s both}
+@keyframes iya-premium-enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes iya-premium-open{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes iya-premium-arrow{50%{transform:translateX(4px)}}
+@keyframes iya-premium-breath{50%{transform:scale(1.13);opacity:.9}}
+@keyframes iya-premium-drift{to{transform:translateX(35px)}}
+@keyframes iya-premium-twinkle{from{opacity:.2}to{opacity:.9}}
+@keyframes iya-premium-float{50%{transform:translateY(-2px)}}
+@media(max-width:700px){#iya-hikayeler .iya-list{grid-template-columns:1fr}#iya-hikayeler .iya-premium-hero{min-height:234px}#iya-hikayeler .iya-hero-text{max-width:74%}#iya-hikayeler .iya-scene{width:125%;left:-4%}#iya-hikayeler .iya-card{padding:10px;gap:10px}#iya-hikayeler .iya-thumb{width:54px;height:60px}}
+@media(max-width:360px){#iya-hikayeler{padding:12px}#iya-hikayeler .iya-read{min-width:60px;padding:8px;gap:5px}#iya-hikayeler .iya-thumb{width:46px;height:54px}}
+@media(prefers-reduced-motion:reduce){#iya-hikayeler *,#iya-hikayeler *:before,#iya-hikayeler *:after{animation:none!important;transition:none!important}}
+</style>
+<style id="iya-stories-library-v3">
+html,body{background:#fff!important;color:#171917!important}
+#iya-hikayeler{--gold:#536c57;--fs:19px;background:#fff;color:#171917;max-width:1190px;padding:clamp(18px,4vw,48px);min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+#iya-hikayeler .iya-list{display:grid;grid-template-columns:minmax(240px,330px) minmax(0,1fr);gap:24px 44px;align-items:start}
+#iya-hikayeler .iya-library-head{grid-column:1/-1;padding:0 0 19px;border-bottom:1px solid #e8e9e5;animation:iya-library-in .35s both}
+#iya-hikayeler .iya-library-head h1{font-size:clamp(24px,3.3vw,35px);line-height:1.2;letter-spacing:-1.2px;font-weight:750;margin:0}
+#iya-hikayeler .iya-library-head p{font-size:13px;color:#797c76;margin:6px 0 0}
+#iya-hikayeler .iya-discover{display:flex;flex-direction:column;gap:11px;position:sticky;top:18px;min-width:0}
+#iya-hikayeler .iya-feature{position:relative;isolation:isolate;overflow:hidden;min-height:255px;display:flex;align-items:flex-end;padding:23px;background:#26382e;color:white;border-radius:15px;animation:iya-library-in .45s both}
+#iya-hikayeler .iya-feature-art{position:absolute;right:-17px;top:-18px;width:175px;height:218px;z-index:-2;opacity:.72}
+#iya-hikayeler .iya-feature:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#26382e 5%,#26382eec 36%,#26382e22 100%)}
+#iya-hikayeler .iya-feature-copy{width:100%}
+#iya-hikayeler .iya-feature-label{font-size:10px;font-weight:700;letter-spacing:1.4px;color:#cbd5c7;display:flex;align-items:center;gap:7px}
+#iya-hikayeler .iya-feature-label>span{width:6px;height:6px;background:#d3e0c2;border-radius:50%}
+#iya-hikayeler .iya-feature h2{font:500 clamp(25px,3vw,31px)/1.13 Georgia,serif;letter-spacing:-.6px;color:#fff;margin:11px 0 8px;max-width:93%}
+#iya-hikayeler .iya-feature p{font-size:12px;line-height:1.5;color:#d0d8cf;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:0 0 18px}
+#iya-hikayeler .iya-feature-link{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;width:100%;background:#f4f6ed;border-radius:8px;padding:11px 13px;color:#22352a;text-decoration:none;font-size:13px;font-weight:700;transition:background .2s,transform .2s}
+#iya-hikayeler .iya-feature-link svg{transition:transform .25s}
+#iya-hikayeler .iya-feature-link:hover svg{transform:translateX(3px)}
+#iya-hikayeler .iya-feature-link:active,#iya-hikayeler .iya-random:active,#iya-hikayeler .iya-resume:active{transform:scale(.98)}
+#iya-hikayeler .iya-orbit{transform-origin:113px 121px;animation:iya-orbit 28s linear infinite}
+#iya-hikayeler .iya-feature-sun{transform-origin:101px 103px;animation:iya-breathe 7s ease-in-out infinite}
+#iya-hikayeler .iya-resume,#iya-hikayeler .iya-random{display:flex;align-items:center;gap:11px;text-align:left;border:1px solid #e5e8e2;border-radius:11px;background:white;color:#26392e;padding:12px;min-height:54px;width:100%;transition:background .2s,transform .2s}
+#iya-hikayeler .iya-resume:hover,#iya-hikayeler .iya-random:hover{background:#f5f7f3}
+#iya-hikayeler .iya-resume-icon{display:grid;place-items:center;background:#eef2eb;width:39px;height:39px;border-radius:8px;flex:none}
+#iya-hikayeler .iya-resume-copy{display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
+#iya-hikayeler .iya-resume-copy small{font-size:10px;color:#737d70}
+#iya-hikayeler .iya-resume-copy strong{font-size:13px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#iya-hikayeler .iya-resume-meter,#iya-hikayeler .iya-row-progress{height:3px;background:#e6ebe3;display:block;border-radius:4px;overflow:hidden;width:100%}
+#iya-hikayeler .iya-resume-meter i,#iya-hikayeler .iya-row-progress i{display:block;height:100%;background:#71896d;border-radius:4px;transition:width .25s}
+#iya-hikayeler .iya-random span{font-size:13px;font-weight:650;flex:1}
+#iya-hikayeler .iya-library{min-width:0}
+#iya-hikayeler .iya-library-tools{background:#fff;padding:0 0 1px}
+#iya-hikayeler .iya-search-label{display:flex;align-items:center;gap:11px;min-height:47px;padding:0 13px;background:#f3f4f1;border-radius:10px;color:#777d73}
+#iya-hikayeler .iya-search-label:focus-within{outline:1px solid #a4b39e;background:#f8f9f7}
+#iya-hikayeler .iya-search-label input{min-width:0;width:100%;height:46px;border:0;background:transparent;outline:0;font:inherit;font-size:14px;color:#222}
+#iya-hikayeler .iya-search-label input::-webkit-search-cancel-button{display:none}
+#iya-hikayeler .iya-search-clear{font-size:22px;color:#666;background:transparent;border:0;line-height:1;width:30px;height:34px}
+#iya-hikayeler .iya-filter-line{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:13px;border-bottom:1px solid #e6e8e3}
+#iya-hikayeler .iya-filters{display:flex;align-items:center;gap:18px;min-width:0}
+#iya-hikayeler .iya-filters button{border:0;background:transparent;color:#777d74;padding:12px 1px 13px;font-size:13px;white-space:nowrap;position:relative;font-weight:600}
+#iya-hikayeler .iya-filters button[aria-pressed=true]{color:#26392e}
+#iya-hikayeler .iya-filters button:after{content:"";position:absolute;height:2px;left:0;right:0;bottom:-1px;background:#425d46;transform:scaleX(0);transition:transform .25s}
+#iya-hikayeler .iya-filters button[aria-pressed=true]:after{transform:scaleX(1)}
+#iya-hikayeler .iya-story-count{font-size:11px;white-space:nowrap;color:#797d77}
+#iya-hikayeler .iya-rows{display:flex;flex-direction:column}
+#iya-hikayeler .iya-card{display:flex;align-items:center;position:relative;min-height:77px;padding:16px 8px 16px 0;gap:12px;background:transparent;border:0;border-bottom:1px solid #e9ebe7;border-radius:0;margin:0;box-shadow:none;animation:none;transition:background .18s}
+#iya-hikayeler .iya-card:hover{transform:none;border-color:#e9ebe7;box-shadow:none;background:#f8f9f7}
+#iya-hikayeler .iya-info{flex:1;min-width:0}
+#iya-hikayeler .iya-info h2{font-size:15px;line-height:1.35;letter-spacing:-.16px;color:#171917;font-weight:670;margin:0}
+#iya-hikayeler .iya-info p{font-size:12px;color:#767a74;line-height:1.45;margin:5px 0 0;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+#iya-hikayeler .iya-row-meta{width:43px;flex:none;display:flex;align-items:flex-end;flex-direction:column;gap:7px;color:#797d77;font-size:11px;text-align:right}
+#iya-hikayeler .iya-card .iya-read{position:static;flex:none;min-width:25px;min-height:38px;width:25px;padding:0;border:0;box-shadow:none;color:#737e71;background:transparent;border-radius:0}
+#iya-hikayeler .iya-card .iya-read:before{content:"";position:absolute;inset:0}
+#iya-hikayeler .iya-card .iya-read svg{width:18px;height:18px;transition:transform .23s}
+#iya-hikayeler .iya-card .iya-read:hover{color:#26392e;background:transparent;box-shadow:none}
+#iya-hikayeler .iya-card .iya-read:hover svg{transform:translateX(3px)}
+#iya-hikayeler .iya-card:has(.iya-read:focus-visible){outline:2px solid #839d7f;outline-offset:2px}
+#iya-hikayeler .iya-card:active{background:#edf1eb}
+#iya-hikayeler .iya-reader{background:#fff;color:#20211e}
+#iya-hikayeler .iya-toolbar{background:#fff;border-bottom-color:#e9ebe7}
+#iya-hikayeler .iya-tool{background:#f4f5f2;border:0;color:#333;border-radius:10px}
+#iya-hikayeler .iya-progress{background:#e9ebe7;height:2px}
+#iya-hikayeler .iya-progress>span{background:#536c57}
+#iya-hikayeler .iya-inner{max-width:710px;padding:clamp(25px,5vw,56px) clamp(22px,5vw,38px) 50px}
+#iya-hikayeler .iya-reader-title{color:#20211e!important;font:500 clamp(30px,5vw,47px)/1.18 Georgia,serif;letter-spacing:-.7px}
+#iya-hikayeler .iya-prose,#iya-hikayeler .iya-prose p{color:#2d302a!important;line-height:1.85}
+#iya-hikayeler .iya-takeaway blockquote{color:#425d46}
+#iya-hikayeler .iya-nav a.iya-nav-link{border-color:#e0e5dd;background:#f7f8f6;border-radius:9px}
+#iya-hikayeler .iya-nav-label{color:#536c57}
+#iya-hikayeler .iya-reader.iya-active{animation:iya-library-open .28s cubic-bezier(.2,.7,.2,1) both}
+#iya-hikayeler .iya-reader.iya-active .iya-content{animation:iya-library-in .32s ease-out both}
+@keyframes iya-library-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@keyframes iya-library-open{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes iya-orbit{to{transform:rotate(360deg)}}
+@keyframes iya-breathe{50%{transform:scale(1.13);opacity:.8}}
+@media(max-width:740px){#iya-hikayeler{padding:18px 18px 34px}#iya-hikayeler .iya-list{grid-template-columns:1fr;gap:15px}#iya-hikayeler .iya-library-head{padding:0 0 5px;border:0}#iya-hikayeler .iya-library-head h1{font-size:25px}#iya-hikayeler .iya-library-head p{display:none}#iya-hikayeler .iya-discover{position:static;gap:9px}#iya-hikayeler .iya-feature{min-height:190px;padding:17px;align-items:center}#iya-hikayeler .iya-feature-copy{width:72%}#iya-hikayeler .iya-feature-art{width:151px;right:-17px;top:-10px;height:200px}#iya-hikayeler .iya-feature:after{background:linear-gradient(90deg,#26382e 3%,#26382eea 45%,#26382e00 100%)}#iya-hikayeler .iya-feature h2{font-size:27px;max-width:100%}#iya-hikayeler .iya-feature-link{width:max-content;gap:15px;min-height:40px}#iya-hikayeler .iya-feature p{margin-bottom:13px}#iya-hikayeler .iya-card{min-height:74px;padding:14px 1px;gap:8px}#iya-hikayeler .iya-info h2{font-size:14px}#iya-hikayeler .iya-info p{font-size:11.5px}#iya-hikayeler .iya-row-meta{width:36px}}
+@media(max-width:350px){#iya-hikayeler{padding:14px 12px}#iya-hikayeler .iya-filters{gap:11px}#iya-hikayeler .iya-filters button{font-size:12px}}
+@media(prefers-reduced-motion:reduce){#iya-hikayeler *,#iya-hikayeler *:before,#iya-hikayeler *:after{animation:none!important;transition:none!important}}
+</style>
+<style id="iya-editorial-flow-v4">
+html,body{background:#faf4eb!important;color:#40291f!important;color-scheme:light}
+#iya-hikayeler{--gold:#964626;--fs:19px;background:#faf4eb;color:#40291f;max-width:1150px;padding:clamp(20px,4.4vw,48px)}
+#iya-hikayeler .iya-list{grid-template-columns:minmax(280px,390px) minmax(0,1fr);gap:22px 44px}
+#iya-hikayeler .iya-library-head{display:flex;align-items:flex-start;justify-content:space-between;border:0;padding:0 0 5px}
+#iya-hikayeler .iya-library-head h1{font:500 clamp(34px,5vw,56px)/1.02 Georgia,"Times New Roman",serif;letter-spacing:-1.6px;color:#41251b}
+#iya-hikayeler .iya-library-head p{display:block;font:italic 15px/1.45 Georgia,serif;color:#806c5e;margin:12px 0 0;max-width:330px}
+#iya-hikayeler .iya-library-head p:after{content:"";display:block;background:#ae7659;width:42px;height:1px;margin-top:12px}
+#iya-hikayeler .iya-saved-toggle{border:0;background:transparent;color:#663e2c;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;transition:background .2s,transform .2s}
+#iya-hikayeler .iya-saved-toggle[aria-pressed=true]{background:#ead9c7}#iya-hikayeler .iya-saved-toggle[aria-pressed=true] svg{fill:#9b512e;stroke:#9b512e}
+#iya-hikayeler .iya-feature{background:#69513d;min-height:335px;border-radius:13px;box-shadow:0 12px 28px #59412b19;align-items:flex-end;padding:22px;overflow:hidden;isolation:isolate}
+#iya-hikayeler .iya-editorial-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2;animation:iya-editorial-pan 16s ease-in-out infinite alternate}
+#iya-hikayeler .iya-feature:after{background:linear-gradient(0deg,#2a1d13e8 0%,#34251d85 46%,#49321c0a 92%)}
+#iya-hikayeler .iya-feature-copy{width:100%;position:relative}
+#iya-hikayeler .iya-feature-label{display:inline-flex;background:#fff1d9;color:#6c4329;border-radius:20px;padding:6px 11px;font-size:10px;letter-spacing:.05px;text-transform:none}
+#iya-hikayeler .iya-feature-label>span{display:none}
+#iya-hikayeler .iya-feature h2{font:500 clamp(29px,4vw,39px)/1.08 Georgia,serif;color:#fffaf2;max-width:85%;margin:13px 0 7px;letter-spacing:-.5px;text-shadow:0 2px 16px #0006}
+#iya-hikayeler .iya-feature p{font:14px/1.45 Georgia,serif;color:#f4e8d9;max-width:80%;margin:0 0 8px}
+#iya-hikayeler .iya-feature-link{position:absolute;bottom:0;right:0;min-height:44px;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;background:#ffedd3;color:#7c4328}
+#iya-hikayeler .iya-feature-link span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#iya-hikayeler .iya-resume,#iya-hikayeler .iya-random{background:#f4e8d8;border:0;border-radius:9px;color:#71452e}
+#iya-hikayeler .iya-resume:hover,#iya-hikayeler .iya-random:hover{background:#edddc9}
+#iya-hikayeler .iya-resume-icon{background:#ebd8c3;color:#865537}
+#iya-hikayeler .iya-resume-copy small{color:#8a6d56}#iya-hikayeler .iya-resume-meter,#iya-hikayeler .iya-row-progress{background:#e6d8c9}
+#iya-hikayeler .iya-resume-meter i,#iya-hikayeler .iya-row-progress i{background:#a86442}
+#iya-hikayeler .iya-library-tools{background:transparent}
+#iya-hikayeler .iya-search-label{background:#f1e7da;color:#9a7a62;border-radius:9px}
+#iya-hikayeler .iya-search-label:focus-within{outline:1px solid #bd9a80;background:#fff8f0}
+#iya-hikayeler .iya-search-label input{color:#432e22}
+#iya-hikayeler .iya-filter-line{display:block;border:0;margin-top:12px;position:relative}
+#iya-hikayeler .iya-filters{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0 6px}
+#iya-hikayeler .iya-filters::-webkit-scrollbar{display:none}
+#iya-hikayeler .iya-filters button{flex:none;border-radius:22px;padding:8px 13px;background:#f0e3d3;color:#745240;font-size:12px;line-height:1.35;font-weight:600;transition:background .22s,color .22s,transform .2s}
+#iya-hikayeler .iya-filters button[aria-pressed=true]{background:#873d23;color:#fff8ef}
+#iya-hikayeler .iya-filters button:after{display:none}
+#iya-hikayeler .iya-filters button:active{transform:scale(.94)}
+#iya-hikayeler .iya-story-count{display:block;text-align:right;color:#9b806b;margin:3px 0 0}
+#iya-hikayeler .iya-editorial-section{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 0;padding:0 0 8px}
+#iya-hikayeler .iya-editorial-section h2{margin:0;font:600 23px/1.2 Georgia,serif;color:#41291d;letter-spacing:-.5px}
+#iya-hikayeler .iya-sort{border:0;background:transparent;display:flex;align-items:center;gap:3px;color:#785d49;font-size:12px;min-height:40px}
+#iya-hikayeler .iya-sort svg{width:15px;height:15px}
+#iya-hikayeler .iya-card{min-height:105px;gap:13px;padding:12px 0;border-bottom:1px solid #e8dbcd;animation:iya-editorial-row .42s both;animation-delay:var(--row-delay);background:transparent}
+#iya-hikayeler .iya-card:hover{border-color:#e8dbcd;background:#f6ecdf}
+#iya-hikayeler .iya-story-photo{width:104px;height:79px;object-fit:cover;border-radius:8px;flex:none;background:linear-gradient(135deg,#d6bda2,#ad8b6c);transition:filter .24s,transform .24s}
+#iya-hikayeler .iya-info h2{font:600 19px/1.2 Georgia,serif;color:#442b20;letter-spacing:-.3px}
+#iya-hikayeler .iya-info p{font:13px/1.35 Georgia,serif;color:#7e6b5c;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:5px 0 0}
+#iya-hikayeler .iya-row-meta{width:32px;font-size:10px;color:#917763}
+#iya-hikayeler .iya-card .iya-read{position:absolute;inset:0;width:auto;height:auto;min-height:0;z-index:1;opacity:0}
+#iya-hikayeler .iya-card .iya-read:before{display:none}
+#iya-hikayeler .iya-card:has(.iya-read:focus-visible){outline:2px solid #9f5b38;outline-offset:2px}
+#iya-hikayeler .iya-save-story{position:relative;z-index:2;display:grid;place-items:center;flex:none;width:44px;height:44px;border:0;background:transparent;color:#946343;border-radius:8px;transition:transform .18s,background .2s}
+#iya-hikayeler .iya-save-story:active{transform:scale(.88)}
+#iya-hikayeler .iya-save-story[aria-pressed=true] svg{fill:#a25b37;stroke:#a25b37;animation:iya-mark .28s both}
+#iya-hikayeler .iya-card:hover .iya-story-photo{filter:saturate(1.1);transform:scale(1.025)}
+#iya-hikayeler .iya-reader{background:#faf4eb;color:#432e22}
+#iya-hikayeler .iya-toolbar{background:#faf4eb;border-bottom-color:#e9dccc;justify-content:flex-end;gap:7px}
+#iya-hikayeler .iya-tool{background:#f0e3d2;border-radius:50%;color:#804b31}
+#iya-hikayeler .iya-close{order:-1;margin-right:auto;background:transparent;border:0}
+#iya-hikayeler .iya-reader-theme[aria-pressed=true]{background:#d2a77f}
+#iya-hikayeler .iya-progress{height:3px;background:#eadccd}
+#iya-hikayeler .iya-progress>span{background:#ab633c}
+#iya-hikayeler .iya-inner{max-width:730px;padding:20px clamp(19px,4vw,38px) 45px}
+#iya-hikayeler .iya-reader-image{height:clamp(150px,34vw,285px);overflow:hidden;border-radius:10px;background:linear-gradient(135deg,#d6bda2,#937253);margin-bottom:16px}
+#iya-hikayeler .iya-reader-image img{display:block;width:100%;height:100%;object-fit:cover;animation:iya-editorial-image .6s both}
+#iya-hikayeler .iya-reader-meta{display:flex;align-items:center;gap:13px;margin-bottom:12px;font-size:12px;color:#8d705b}
+#iya-hikayeler .iya-reader-meta span:first-child{background:#efe1cf;padding:5px 10px;border-radius:20px;color:#94502e}
+#iya-hikayeler .iya-reader-title{color:#40291e!important;font:500 clamp(32px,5vw,48px)/1.08 Georgia,serif;letter-spacing:-.9px;margin-bottom:15px}
+#iya-hikayeler .iya-rule{background:#af7958;width:42px;margin-bottom:22px}
+#iya-hikayeler .iya-content,#iya-hikayeler .iya-prose,#iya-hikayeler .iya-prose p{color:#483329!important}
+#iya-hikayeler .iya-prose{line-height:1.8}
+#iya-hikayeler .iya-prose p:first-child::first-letter{color:#a45532}
+#iya-hikayeler .iya-takeaway blockquote{color:#8a4e31}
+#iya-hikayeler .iya-takeaway .iya-quote{color:#ae6f47}
+#iya-hikayeler .iya-nav{border-color:#e8d9c8}
+#iya-hikayeler .iya-nav a.iya-nav-link{background:#f1e5d6;border-color:#ebdbc8;color:#563a28}
+#iya-hikayeler .iya-nav-title{color:#563a28}#iya-hikayeler .iya-nav-label{color:#a45a35}
+#iya-hikayeler.iya-night .iya-reader,#iya-hikayeler.iya-night .iya-toolbar{background:#221b18;color:#f4e7d6;border-color:#443228}
+#iya-hikayeler.iya-night .iya-tool{background:#392b24;color:#f0d6b9}
+#iya-hikayeler.iya-night .iya-reader-title,#iya-hikayeler.iya-night .iya-prose,#iya-hikayeler.iya-night .iya-prose p,#iya-hikayeler.iya-night .iya-content{color:#f1e3d2!important}
+#iya-hikayeler.iya-night .iya-takeaway blockquote{color:#e4be91}
+#iya-hikayeler.iya-night .iya-nav a.iya-nav-link{background:#392c25;border-color:#5d4638}
+#iya-hikayeler.iya-night .iya-nav-title,#iya-hikayeler.iya-night .iya-nav-label{color:#e9c49e}
+@keyframes iya-editorial-pan{from{transform:scale(1)}to{transform:scale(1.1) translate(-1%,1%)}}
+@keyframes iya-editorial-row{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@keyframes iya-editorial-image{from{opacity:.5;transform:scale(1.025)}to{opacity:1;transform:none}}
+@keyframes iya-mark{50%{transform:scale(1.19)}}
+@media(max-width:740px){#iya-hikayeler{padding:20px 19px 32px}#iya-hikayeler .iya-list{grid-template-columns:1fr;gap:13px}#iya-hikayeler .iya-library-head h1{font-size:38px}#iya-hikayeler .iya-library-head p{font-size:14px}#iya-hikayeler .iya-feature{min-height:235px;padding:18px}#iya-hikayeler .iya-feature:after{background:linear-gradient(0deg,#2a1d13e8,#34251d75 55%,#49321c10)}#iya-hikayeler .iya-feature h2{font-size:32px}#iya-hikayeler .iya-feature-copy{width:100%}#iya-hikayeler .iya-feature-link{min-height:42px;width:42px;height:42px}#iya-hikayeler .iya-story-photo{width:88px;height:73px}#iya-hikayeler .iya-card{min-height:95px;gap:8px;padding:11px 0}#iya-hikayeler .iya-info h2{font-size:17px}#iya-hikayeler .iya-info p{font-size:12.5px}#iya-hikayeler .iya-row-meta{display:none}#iya-hikayeler .iya-discover{gap:9px}#iya-hikayeler .iya-random{min-height:42px;padding:8px 11px}}
+@media(max-width:350px){#iya-hikayeler{padding:15px 12px}#iya-hikayeler .iya-story-photo{width:72px;height:65px}#iya-hikayeler .iya-info h2{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#iya-hikayeler *,#iya-hikayeler *:before,#iya-hikayeler *:after{animation:none!important;transition:none!important}}
+</style>
+<style>#iya-hikayeler .iya-translation-pending{display:block;color:#96795f;font:10px/1.3 system-ui,sans-serif;margin-top:4px}#iya-hikayeler .iya-translation-note{font:12px/1.5 system-ui,sans-serif;color:#8e725d;background:#f0e4d4;border-radius:7px;padding:9px 11px;margin:8px 0 18px}#iya-hikayeler.iya-night .iya-translation-note{color:#e3c7ab;background:#392b24}</style>
+<style id="iya-feature-arrow-center">#iya-hikayeler .iya-feature-link{box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:0;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;margin:0;line-height:1;border-radius:50%;flex:none}#iya-hikayeler .iya-feature-link>svg{display:block;width:20px;height:20px;flex:none;margin:0;padding:0;transform:none}#iya-hikayeler .iya-feature-link:hover>svg{transform:none}#iya-hikayeler .iya-feature-link>span{position:absolute;width:1px;height:1px;padding:0;margin:0;clip-path:inset(50%);overflow:hidden;white-space:nowrap;pointer-events:none}@media(max-width:740px){#iya-hikayeler .iya-feature-link{width:44px;height:44px;min-width:44px;min-height:44px}}</style>
+<style id="iya-story-card-polish">#iya-hikayeler .iya-card{display:grid;grid-template-columns:104px minmax(0,1fr) 42px 36px;align-items:center;gap:12px;min-height:108px;padding:12px 0}#iya-hikayeler .iya-card[hidden]{display:none!important}#iya-hikayeler .iya-story-photo{width:104px;height:80px;object-fit:cover;object-position:center;display:block;margin:0;border-radius:10px}#iya-hikayeler .iya-info{min-width:0;align-self:center}#iya-hikayeler .iya-info h2{line-height:1.28;margin:0;overflow-wrap:anywhere}#iya-hikayeler .iya-info p{margin:5px 0 0;line-height:1.4}#iya-hikayeler .iya-row-meta{width:auto;justify-self:end}#iya-hikayeler .iya-save-story{display:grid;place-items:center;width:36px;height:36px;min-width:36px;padding:0;margin:0;justify-self:center;align-self:center;z-index:2}#iya-hikayeler .iya-save-story svg{display:block;margin:0;flex:none}#iya-hikayeler .iya-card .iya-read{position:absolute;inset:0;opacity:0}#iya-hikayeler .iya-card:hover .iya-story-photo{transform:none}#iya-hikayeler .iya-card{content-visibility:auto;contain-intrinsic-size:auto 108px}@media(max-width:740px){#iya-hikayeler .iya-card{grid-template-columns:84px minmax(0,1fr) 34px;gap:9px;min-height:96px}#iya-hikayeler .iya-story-photo{width:84px;height:70px}#iya-hikayeler .iya-save-story{width:34px;min-width:34px;height:36px}#iya-hikayeler .iya-row-meta{display:none}}@media(max-width:350px){#iya-hikayeler .iya-card{grid-template-columns:70px minmax(0,1fr) 32px;gap:7px}#iya-hikayeler .iya-story-photo{width:70px;height:64px}}</style><style id="iya-initial-paint">html.iya-initializing body{visibility:hidden!important}</style><script>document.documentElement.classList.add('iya-initializing');document.addEventListener('DOMContentLoaded',function(){document.documentElement.classList.remove('iya-initializing')},{once:true});</script></head><body>
 <div id="iya-hikayeler" lang="tr"><main class="iya-list" id="iya-story-list">
 <header class="iya-library-head"><div><h1>İlham Veren<br>Hikâyeler</h1><p>Hayata farklı bir gözle bakmanı sağlayan öyküler.</p></div><button class="iya-saved-toggle" type="button" aria-pressed="false" aria-label="Kaydedilen hikâyeler"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4z"/></svg></button></header><aside class="iya-discover"><section class="iya-feature"><div class="iya-feature-copy"><div class="iya-feature-label"><span></span>Bu hafta öne çıkan</div><h2 id="iya-feature-title">Boş Dükkânın Işığı</h2><p id="iya-feature-desc">Mert, küçük dükkânını açtığı ilk gün akşama kadar yalnızca iki çay sattı.</p><a class="iya-feature-link" href="#iya-story-1"><span>Hikâyeyi oku</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div><img class="iya-editorial-cover" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1000&q=76" alt="" decoding="async"></section><button class="iya-resume" type="button" hidden><span class="iya-resume-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h5a3 3 0 0 1 3 3v14a4 4 0 0 0-4-3H5zm8 3a3 3 0 0 1 3-3h4v14h-4a3 3 0 0 0-3 3"/></svg></span><span class="iya-resume-copy"><small>Kaldığın yerden devam et</small><strong></strong><span class="iya-resume-meter"><i></i></span></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button><button type="button" class="iya-random"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h2c5 0 8 12 13 12h3m-4-4 4 4-4 4M3 18h2c2 0 4-2 5-4m4-4c1-2 2-4 4-4h3m-4-4 4 4-4 4"/></svg><span>Rastgele bir hikâye</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></aside><section class="iya-library"><div class="iya-library-tools"><label class="iya-search-label"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="iya-story-search" placeholder="Hikâyelerde ara" aria-label="Hikâyelerde ara" autocomplete="off"><button type="button" class="iya-search-clear" aria-label="Aramayı temizle" hidden>×</button></label><div class="iya-filter-line"><div class="iya-filters" role="group" aria-label="Hikâyeleri filtrele"><button type="button" data-filter="all" aria-pressed="true">Tümü</button><button type="button" data-filter="motivasyon" aria-pressed="false">Motivasyon</button><button type="button" data-filter="dayaniklilik" aria-pressed="false">Dayanıklılık</button><button type="button" data-filter="gelisim" aria-pressed="false">Gelişim</button><button type="button" data-filter="iyilik" aria-pressed="false">İyilik</button><button type="button" data-filter="started" aria-pressed="false">Yarım kalanlar</button><button type="button" data-filter="saved" aria-pressed="false">Kaydedilenler</button></div><span class="iya-story-count">50 hikâye</span></div></div><div class="iya-editorial-section"><h2>Diğer hikâyeler</h2><button type="button" class="iya-sort" aria-label="Hikâyeleri sırala" aria-pressed="false">Varsayılan <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></button></div><p class="iya-no-results" hidden>Henüz burada bir hikâye yok.</p><div class="iya-rows"><div class="iya-card" data-category="dayaniklilik" data-photo="photo-1501339847302-ac426a4a7cbb" style="--row-delay:0ms"><img class="iya-story-photo" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=320&q=76" alt="" loading="lazy" decoding="async"><div class="iya-info">
 <h2>Boş Dükkânın Işığı</h2>
@@ -1518,249 +1770,4 @@ var m=location.hash.match(/^#iya-story-(\d+)$/);if(m)openStory(Number(m[1])-1,fa
 </p>
 <p>
 
-</p><style id="iya-desktop-responsive">@media (min-width: 900px) and (hover: hover) and (pointer: fine){
-#iya-hikayeler{max-width:1240px;padding:24px 36px 40px}
-#iya-hikayeler .iya-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}
-#iya-hikayeler .iya-winter-head,#iya-hikayeler .iya-winter-hero,#iya-hikayeler .iya-winter-section{grid-column:1/-1;margin-bottom:0}
-#iya-hikayeler .iya-winter-hero{min-height:225px;padding:32px}
-#iya-hikayeler .iya-winter-section{padding:8px 0 2px}
-#iya-hikayeler .iya-card{margin:0;min-width:0;min-height:92px}
-#iya-hikayeler .iya-card:hover{border-color:#a4a4a4}
-#iya-hikayeler .iya-inner{max-width:790px;padding:38px 30px 52px}
-}</style><style id="iya-stories-premium-v2">
-html,body{background:#faf8f3!important;color:#20241f!important;color-scheme:light}
-#iya-hikayeler{--gold:#a17b50;--muted:#7c796f;max-width:1060px;background:#faf8f3;color:#20241f;padding:clamp(17px,3.8vw,38px);min-height:100vh}
-#iya-hikayeler .iya-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 14px}
-#iya-hikayeler .iya-premium-head,#iya-hikayeler .iya-premium-hero,#iya-hikayeler .iya-premium-section,#iya-hikayeler .iya-story-search,#iya-hikayeler .iya-no-results{grid-column:1/-1}
-#iya-hikayeler .iya-premium-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:4px 0 10px;animation:iya-premium-enter .45s both}
-#iya-hikayeler .iya-premium-head h1{font-size:clamp(21px,4vw,32px);font-weight:740;letter-spacing:-.9px;margin:0;line-height:1.25}
-#iya-hikayeler .iya-premium-head p{font-size:12px;color:#77776d;margin:5px 0 0}
-#iya-hikayeler .iya-search-toggle{width:46px;height:46px;display:grid;place-items:center;background:#fff;border:1px solid #e2ddd2;border-radius:50%;color:#232923;flex:none;transition:transform .2s,background .2s}
-#iya-hikayeler .iya-search-toggle:active{transform:scale(.94)}
-#iya-hikayeler .iya-search-toggle[aria-expanded=true]{background:#20352c;color:#fff;border-color:#20352c}
-#iya-hikayeler .iya-premium-hero{isolation:isolate;position:relative;overflow:hidden;background:#1a2726;min-height:250px;padding:clamp(21px,4vw,36px);border-radius:22px;display:flex;align-items:center;box-shadow:0 13px 28px #26392f1a;animation:iya-premium-enter .65s both}
-#iya-hikayeler .iya-scene{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
-#iya-hikayeler .iya-premium-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101c1bea,#15201db3 42%,transparent 86%)}
-#iya-hikayeler .iya-hero-text{max-width:58%;color:#fff}
-#iya-hikayeler .iya-eyebrow{font-size:10px;color:#edca9d;font-weight:750;letter-spacing:1.7px}
-#iya-hikayeler .iya-feature-title{font:normal clamp(27px,5vw,45px)/1.1 Georgia,serif;letter-spacing:-.7px;margin:13px 0 12px;color:white}
-#iya-hikayeler .iya-hero-text p{font-size:13px;color:#e6e0d3;margin:0 0 19px}
-#iya-hikayeler .iya-hero-link{display:inline-flex;align-items:center;gap:13px;text-decoration:none;background:#f7f1e5;color:#24332c;padding:12px 16px;font-size:13px;font-weight:700;border-radius:12px;transition:transform .2s,box-shadow .2s;white-space:nowrap}
-#iya-hikayeler .iya-hero-link svg{animation:iya-premium-arrow 2.5s ease-in-out infinite}
-#iya-hikayeler .iya-orb{transform-origin:730px 98px;animation:iya-premium-breath 6s ease-in-out infinite}
-#iya-hikayeler .iya-mist{animation:iya-premium-drift 12s ease-in-out infinite alternate}
-#iya-hikayeler .iya-star{animation:iya-premium-twinkle 4s ease-in-out infinite alternate}#iya-hikayeler .iya-star:nth-child(2n){animation-delay:-2s}
-#iya-hikayeler .iya-figure{animation:iya-premium-float 5s ease-in-out infinite}
-#iya-hikayeler .iya-premium-section{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 1px}
-#iya-hikayeler .iya-premium-section h2{font-size:19px;letter-spacing:-.4px;margin:0}
-#iya-hikayeler .iya-story-count{color:#77776d;font-size:12px}
-#iya-hikayeler .iya-story-search{width:100%;min-height:46px;padding:10px 14px;background:white;border:1px solid #ded9cd;border-radius:12px;color:#20241f;font:inherit;animation:iya-premium-enter .2s both}
-#iya-hikayeler .iya-no-results{color:#777;text-align:center}
-#iya-hikayeler .iya-card{background:#fff;border:1px solid #e9e5dc;border-radius:16px;min-height:85px;margin:0;padding:11px;gap:12px;transition:transform .24s,box-shadow .24s,border-color .24s;animation:iya-premium-enter .45s both;animation-delay:var(--iya-delay)}
-#iya-hikayeler .iya-thumb{width:58px;height:64px;flex:none;border-radius:11px;overflow:hidden;display:grid;place-items:center;background:var(--iya-thumb-bg);color:var(--iya-thumb-fg)}
-#iya-hikayeler .iya-thumb svg{width:100%;height:100%;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
-#iya-hikayeler .iya-info h2{font-size:14px;line-height:1.35;color:#20241f;font-weight:700;margin:0}
-#iya-hikayeler .iya-info p{font-size:11.5px;color:#77776f;margin:5px 0 0}
-#iya-hikayeler .iya-read{display:inline-flex;align-items:center;gap:7px;flex:none;min-width:70px;min-height:42px;padding:9px 11px;background:#f8f7f3;color:#26372e;border:1px solid #e8e5dd;border-radius:12px;font-size:12px;font-weight:700;transition:background .24s,color .24s,transform .18s,border-color .24s,box-shadow .24s}
-#iya-hikayeler .iya-read svg{width:15px;height:15px;transition:transform .24s}
-#iya-hikayeler .iya-read:active,#iya-hikayeler .iya-hero-link:active{transform:scale(.94)}
-@media(hover:hover){#iya-hikayeler .iya-card:hover{transform:translateY(-3px);border-color:#d4cdbf;box-shadow:0 8px 22px #312a1a0d}#iya-hikayeler .iya-card:hover .iya-thumb svg{transform:scale(1.09)}#iya-hikayeler .iya-read:hover{background:#25392f;color:#fff;border-color:#25392f;box-shadow:0 4px 10px #25392f24}#iya-hikayeler .iya-read:hover svg{transform:translateX(3px)}#iya-hikayeler .iya-hero-link:hover{transform:translateY(-2px);box-shadow:0 5px 20px #f6e2bc44}}
-#iya-hikayeler .iya-reader{background:#fdfbf5;color:#28251e}
-#iya-hikayeler .iya-reader.iya-active,#iya-hikayeler .iya-reader:target{animation:iya-premium-open .3s cubic-bezier(.2,.8,.2,1) both}
-#iya-hikayeler .iya-toolbar{background:#fdfbf5;border-bottom:1px solid #e9e3d8;padding-top:max(8px,env(safe-area-inset-top,0px));gap:8px}
-#iya-hikayeler .iya-tool{background:#fff;border-color:#e1dacd;color:#272921;transition:transform .2s,background .2s}
-#iya-hikayeler .iya-tool:active{transform:scale(.92)}
-#iya-hikayeler .iya-progress{height:3px;background:#e8e1d7}
-#iya-hikayeler .iya-progress>span{background:#a17b50}
-#iya-hikayeler .iya-inner{max-width:740px;padding:clamp(24px,5vw,52px)}
-#iya-hikayeler .iya-reader-title{color:#25231e!important;font-size:clamp(31px,6vw,48px);line-height:1.15}
-#iya-hikayeler .iya-rule{background:#a17b50}
-#iya-hikayeler .iya-content,#iya-hikayeler .iya-prose,#iya-hikayeler .iya-prose p{color:#38352d!important}
-#iya-hikayeler .iya-prose{line-height:1.85}
-#iya-hikayeler .iya-takeaway blockquote{color:#66523c}
-#iya-hikayeler .iya-takeaway .iya-quote{color:#a17b50}
-#iya-hikayeler .iya-nav{border-color:#e5ded1}
-#iya-hikayeler .iya-nav a.iya-nav-link{background:white;color:#282921;border-color:#e1d9cc;transition:transform .2s,background .2s}
-#iya-hikayeler .iya-nav-title{color:#282921}
-#iya-hikayeler .iya-nav-label{color:#88683e}
-#iya-hikayeler .iya-nav a:active{background:#f0e9dd;transform:scale(.98)}
-#iya-hikayeler .iya-reader.iya-active .iya-content{animation:iya-premium-enter .32s both}
-@keyframes iya-premium-enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes iya-premium-open{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-@keyframes iya-premium-arrow{50%{transform:translateX(4px)}}
-@keyframes iya-premium-breath{50%{transform:scale(1.13);opacity:.9}}
-@keyframes iya-premium-drift{to{transform:translateX(35px)}}
-@keyframes iya-premium-twinkle{from{opacity:.2}to{opacity:.9}}
-@keyframes iya-premium-float{50%{transform:translateY(-2px)}}
-@media(max-width:700px){#iya-hikayeler .iya-list{grid-template-columns:1fr}#iya-hikayeler .iya-premium-hero{min-height:234px}#iya-hikayeler .iya-hero-text{max-width:74%}#iya-hikayeler .iya-scene{width:125%;left:-4%}#iya-hikayeler .iya-card{padding:10px;gap:10px}#iya-hikayeler .iya-thumb{width:54px;height:60px}}
-@media(max-width:360px){#iya-hikayeler{padding:12px}#iya-hikayeler .iya-read{min-width:60px;padding:8px;gap:5px}#iya-hikayeler .iya-thumb{width:46px;height:54px}}
-@media(prefers-reduced-motion:reduce){#iya-hikayeler *,#iya-hikayeler *:before,#iya-hikayeler *:after{animation:none!important;transition:none!important}}
-</style><style id="iya-stories-library-v3">
-html,body{background:#fff!important;color:#171917!important}
-#iya-hikayeler{--gold:#536c57;--fs:19px;background:#fff;color:#171917;max-width:1190px;padding:clamp(18px,4vw,48px);min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
-#iya-hikayeler .iya-list{display:grid;grid-template-columns:minmax(240px,330px) minmax(0,1fr);gap:24px 44px;align-items:start}
-#iya-hikayeler .iya-library-head{grid-column:1/-1;padding:0 0 19px;border-bottom:1px solid #e8e9e5;animation:iya-library-in .35s both}
-#iya-hikayeler .iya-library-head h1{font-size:clamp(24px,3.3vw,35px);line-height:1.2;letter-spacing:-1.2px;font-weight:750;margin:0}
-#iya-hikayeler .iya-library-head p{font-size:13px;color:#797c76;margin:6px 0 0}
-#iya-hikayeler .iya-discover{display:flex;flex-direction:column;gap:11px;position:sticky;top:18px;min-width:0}
-#iya-hikayeler .iya-feature{position:relative;isolation:isolate;overflow:hidden;min-height:255px;display:flex;align-items:flex-end;padding:23px;background:#26382e;color:white;border-radius:15px;animation:iya-library-in .45s both}
-#iya-hikayeler .iya-feature-art{position:absolute;right:-17px;top:-18px;width:175px;height:218px;z-index:-2;opacity:.72}
-#iya-hikayeler .iya-feature:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#26382e 5%,#26382eec 36%,#26382e22 100%)}
-#iya-hikayeler .iya-feature-copy{width:100%}
-#iya-hikayeler .iya-feature-label{font-size:10px;font-weight:700;letter-spacing:1.4px;color:#cbd5c7;display:flex;align-items:center;gap:7px}
-#iya-hikayeler .iya-feature-label>span{width:6px;height:6px;background:#d3e0c2;border-radius:50%}
-#iya-hikayeler .iya-feature h2{font:500 clamp(25px,3vw,31px)/1.13 Georgia,serif;letter-spacing:-.6px;color:#fff;margin:11px 0 8px;max-width:93%}
-#iya-hikayeler .iya-feature p{font-size:12px;line-height:1.5;color:#d0d8cf;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:0 0 18px}
-#iya-hikayeler .iya-feature-link{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;width:100%;background:#f4f6ed;border-radius:8px;padding:11px 13px;color:#22352a;text-decoration:none;font-size:13px;font-weight:700;transition:background .2s,transform .2s}
-#iya-hikayeler .iya-feature-link svg{transition:transform .25s}
-#iya-hikayeler .iya-feature-link:hover svg{transform:translateX(3px)}
-#iya-hikayeler .iya-feature-link:active,#iya-hikayeler .iya-random:active,#iya-hikayeler .iya-resume:active{transform:scale(.98)}
-#iya-hikayeler .iya-orbit{transform-origin:113px 121px;animation:iya-orbit 28s linear infinite}
-#iya-hikayeler .iya-feature-sun{transform-origin:101px 103px;animation:iya-breathe 7s ease-in-out infinite}
-#iya-hikayeler .iya-resume,#iya-hikayeler .iya-random{display:flex;align-items:center;gap:11px;text-align:left;border:1px solid #e5e8e2;border-radius:11px;background:white;color:#26392e;padding:12px;min-height:54px;width:100%;transition:background .2s,transform .2s}
-#iya-hikayeler .iya-resume:hover,#iya-hikayeler .iya-random:hover{background:#f5f7f3}
-#iya-hikayeler .iya-resume-icon{display:grid;place-items:center;background:#eef2eb;width:39px;height:39px;border-radius:8px;flex:none}
-#iya-hikayeler .iya-resume-copy{display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
-#iya-hikayeler .iya-resume-copy small{font-size:10px;color:#737d70}
-#iya-hikayeler .iya-resume-copy strong{font-size:13px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#iya-hikayeler .iya-resume-meter,#iya-hikayeler .iya-row-progress{height:3px;background:#e6ebe3;display:block;border-radius:4px;overflow:hidden;width:100%}
-#iya-hikayeler .iya-resume-meter i,#iya-hikayeler .iya-row-progress i{display:block;height:100%;background:#71896d;border-radius:4px;transition:width .25s}
-#iya-hikayeler .iya-random span{font-size:13px;font-weight:650;flex:1}
-#iya-hikayeler .iya-library{min-width:0}
-#iya-hikayeler .iya-library-tools{background:#fff;padding:0 0 1px}
-#iya-hikayeler .iya-search-label{display:flex;align-items:center;gap:11px;min-height:47px;padding:0 13px;background:#f3f4f1;border-radius:10px;color:#777d73}
-#iya-hikayeler .iya-search-label:focus-within{outline:1px solid #a4b39e;background:#f8f9f7}
-#iya-hikayeler .iya-search-label input{min-width:0;width:100%;height:46px;border:0;background:transparent;outline:0;font:inherit;font-size:14px;color:#222}
-#iya-hikayeler .iya-search-label input::-webkit-search-cancel-button{display:none}
-#iya-hikayeler .iya-search-clear{font-size:22px;color:#666;background:transparent;border:0;line-height:1;width:30px;height:34px}
-#iya-hikayeler .iya-filter-line{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:13px;border-bottom:1px solid #e6e8e3}
-#iya-hikayeler .iya-filters{display:flex;align-items:center;gap:18px;min-width:0}
-#iya-hikayeler .iya-filters button{border:0;background:transparent;color:#777d74;padding:12px 1px 13px;font-size:13px;white-space:nowrap;position:relative;font-weight:600}
-#iya-hikayeler .iya-filters button[aria-pressed=true]{color:#26392e}
-#iya-hikayeler .iya-filters button:after{content:"";position:absolute;height:2px;left:0;right:0;bottom:-1px;background:#425d46;transform:scaleX(0);transition:transform .25s}
-#iya-hikayeler .iya-filters button[aria-pressed=true]:after{transform:scaleX(1)}
-#iya-hikayeler .iya-story-count{font-size:11px;white-space:nowrap;color:#797d77}
-#iya-hikayeler .iya-rows{display:flex;flex-direction:column}
-#iya-hikayeler .iya-card{display:flex;align-items:center;position:relative;min-height:77px;padding:16px 8px 16px 0;gap:12px;background:transparent;border:0;border-bottom:1px solid #e9ebe7;border-radius:0;margin:0;box-shadow:none;animation:none;transition:background .18s}
-#iya-hikayeler .iya-card:hover{transform:none;border-color:#e9ebe7;box-shadow:none;background:#f8f9f7}
-#iya-hikayeler .iya-info{flex:1;min-width:0}
-#iya-hikayeler .iya-info h2{font-size:15px;line-height:1.35;letter-spacing:-.16px;color:#171917;font-weight:670;margin:0}
-#iya-hikayeler .iya-info p{font-size:12px;color:#767a74;line-height:1.45;margin:5px 0 0;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
-#iya-hikayeler .iya-row-meta{width:43px;flex:none;display:flex;align-items:flex-end;flex-direction:column;gap:7px;color:#797d77;font-size:11px;text-align:right}
-#iya-hikayeler .iya-card .iya-read{position:static;flex:none;min-width:25px;min-height:38px;width:25px;padding:0;border:0;box-shadow:none;color:#737e71;background:transparent;border-radius:0}
-#iya-hikayeler .iya-card .iya-read:before{content:"";position:absolute;inset:0}
-#iya-hikayeler .iya-card .iya-read svg{width:18px;height:18px;transition:transform .23s}
-#iya-hikayeler .iya-card .iya-read:hover{color:#26392e;background:transparent;box-shadow:none}
-#iya-hikayeler .iya-card .iya-read:hover svg{transform:translateX(3px)}
-#iya-hikayeler .iya-card:has(.iya-read:focus-visible){outline:2px solid #839d7f;outline-offset:2px}
-#iya-hikayeler .iya-card:active{background:#edf1eb}
-#iya-hikayeler .iya-reader{background:#fff;color:#20211e}
-#iya-hikayeler .iya-toolbar{background:#fff;border-bottom-color:#e9ebe7}
-#iya-hikayeler .iya-tool{background:#f4f5f2;border:0;color:#333;border-radius:10px}
-#iya-hikayeler .iya-progress{background:#e9ebe7;height:2px}
-#iya-hikayeler .iya-progress>span{background:#536c57}
-#iya-hikayeler .iya-inner{max-width:710px;padding:clamp(25px,5vw,56px) clamp(22px,5vw,38px) 50px}
-#iya-hikayeler .iya-reader-title{color:#20211e!important;font:500 clamp(30px,5vw,47px)/1.18 Georgia,serif;letter-spacing:-.7px}
-#iya-hikayeler .iya-prose,#iya-hikayeler .iya-prose p{color:#2d302a!important;line-height:1.85}
-#iya-hikayeler .iya-takeaway blockquote{color:#425d46}
-#iya-hikayeler .iya-nav a.iya-nav-link{border-color:#e0e5dd;background:#f7f8f6;border-radius:9px}
-#iya-hikayeler .iya-nav-label{color:#536c57}
-#iya-hikayeler .iya-reader.iya-active{animation:iya-library-open .28s cubic-bezier(.2,.7,.2,1) both}
-#iya-hikayeler .iya-reader.iya-active .iya-content{animation:iya-library-in .32s ease-out both}
-@keyframes iya-library-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
-@keyframes iya-library-open{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-@keyframes iya-orbit{to{transform:rotate(360deg)}}
-@keyframes iya-breathe{50%{transform:scale(1.13);opacity:.8}}
-@media(max-width:740px){#iya-hikayeler{padding:18px 18px 34px}#iya-hikayeler .iya-list{grid-template-columns:1fr;gap:15px}#iya-hikayeler .iya-library-head{padding:0 0 5px;border:0}#iya-hikayeler .iya-library-head h1{font-size:25px}#iya-hikayeler .iya-library-head p{display:none}#iya-hikayeler .iya-discover{position:static;gap:9px}#iya-hikayeler .iya-feature{min-height:190px;padding:17px;align-items:center}#iya-hikayeler .iya-feature-copy{width:72%}#iya-hikayeler .iya-feature-art{width:151px;right:-17px;top:-10px;height:200px}#iya-hikayeler .iya-feature:after{background:linear-gradient(90deg,#26382e 3%,#26382eea 45%,#26382e00 100%)}#iya-hikayeler .iya-feature h2{font-size:27px;max-width:100%}#iya-hikayeler .iya-feature-link{width:max-content;gap:15px;min-height:40px}#iya-hikayeler .iya-feature p{margin-bottom:13px}#iya-hikayeler .iya-card{min-height:74px;padding:14px 1px;gap:8px}#iya-hikayeler .iya-info h2{font-size:14px}#iya-hikayeler .iya-info p{font-size:11.5px}#iya-hikayeler .iya-row-meta{width:36px}}
-@media(max-width:350px){#iya-hikayeler{padding:14px 12px}#iya-hikayeler .iya-filters{gap:11px}#iya-hikayeler .iya-filters button{font-size:12px}}
-@media(prefers-reduced-motion:reduce){#iya-hikayeler *,#iya-hikayeler *:before,#iya-hikayeler *:after{animation:none!important;transition:none!important}}
-</style><style id="iya-editorial-flow-v4">
-html,body{background:#faf4eb!important;color:#40291f!important;color-scheme:light}
-#iya-hikayeler{--gold:#964626;--fs:19px;background:#faf4eb;color:#40291f;max-width:1150px;padding:clamp(20px,4.4vw,48px)}
-#iya-hikayeler .iya-list{grid-template-columns:minmax(280px,390px) minmax(0,1fr);gap:22px 44px}
-#iya-hikayeler .iya-library-head{display:flex;align-items:flex-start;justify-content:space-between;border:0;padding:0 0 5px}
-#iya-hikayeler .iya-library-head h1{font:500 clamp(34px,5vw,56px)/1.02 Georgia,"Times New Roman",serif;letter-spacing:-1.6px;color:#41251b}
-#iya-hikayeler .iya-library-head p{display:block;font:italic 15px/1.45 Georgia,serif;color:#806c5e;margin:12px 0 0;max-width:330px}
-#iya-hikayeler .iya-library-head p:after{content:"";display:block;background:#ae7659;width:42px;height:1px;margin-top:12px}
-#iya-hikayeler .iya-saved-toggle{border:0;background:transparent;color:#663e2c;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;transition:background .2s,transform .2s}
-#iya-hikayeler .iya-saved-toggle[aria-pressed=true]{background:#ead9c7}#iya-hikayeler .iya-saved-toggle[aria-pressed=true] svg{fill:#9b512e;stroke:#9b512e}
-#iya-hikayeler .iya-feature{background:#69513d;min-height:335px;border-radius:13px;box-shadow:0 12px 28px #59412b19;align-items:flex-end;padding:22px;overflow:hidden;isolation:isolate}
-#iya-hikayeler .iya-editorial-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2;animation:iya-editorial-pan 16s ease-in-out infinite alternate}
-#iya-hikayeler .iya-feature:after{background:linear-gradient(0deg,#2a1d13e8 0%,#34251d85 46%,#49321c0a 92%)}
-#iya-hikayeler .iya-feature-copy{width:100%;position:relative}
-#iya-hikayeler .iya-feature-label{display:inline-flex;background:#fff1d9;color:#6c4329;border-radius:20px;padding:6px 11px;font-size:10px;letter-spacing:.05px;text-transform:none}
-#iya-hikayeler .iya-feature-label>span{display:none}
-#iya-hikayeler .iya-feature h2{font:500 clamp(29px,4vw,39px)/1.08 Georgia,serif;color:#fffaf2;max-width:85%;margin:13px 0 7px;letter-spacing:-.5px;text-shadow:0 2px 16px #0006}
-#iya-hikayeler .iya-feature p{font:14px/1.45 Georgia,serif;color:#f4e8d9;max-width:80%;margin:0 0 8px}
-#iya-hikayeler .iya-feature-link{position:absolute;bottom:0;right:0;min-height:44px;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;background:#ffedd3;color:#7c4328}
-#iya-hikayeler .iya-feature-link span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-#iya-hikayeler .iya-resume,#iya-hikayeler .iya-random{background:#f4e8d8;border:0;border-radius:9px;color:#71452e}
-#iya-hikayeler .iya-resume:hover,#iya-hikayeler .iya-random:hover{background:#edddc9}
-#iya-hikayeler .iya-resume-icon{background:#ebd8c3;color:#865537}
-#iya-hikayeler .iya-resume-copy small{color:#8a6d56}#iya-hikayeler .iya-resume-meter,#iya-hikayeler .iya-row-progress{background:#e6d8c9}
-#iya-hikayeler .iya-resume-meter i,#iya-hikayeler .iya-row-progress i{background:#a86442}
-#iya-hikayeler .iya-library-tools{background:transparent}
-#iya-hikayeler .iya-search-label{background:#f1e7da;color:#9a7a62;border-radius:9px}
-#iya-hikayeler .iya-search-label:focus-within{outline:1px solid #bd9a80;background:#fff8f0}
-#iya-hikayeler .iya-search-label input{color:#432e22}
-#iya-hikayeler .iya-filter-line{display:block;border:0;margin-top:12px;position:relative}
-#iya-hikayeler .iya-filters{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 0 6px}
-#iya-hikayeler .iya-filters::-webkit-scrollbar{display:none}
-#iya-hikayeler .iya-filters button{flex:none;border-radius:22px;padding:8px 13px;background:#f0e3d3;color:#745240;font-size:12px;line-height:1.35;font-weight:600;transition:background .22s,color .22s,transform .2s}
-#iya-hikayeler .iya-filters button[aria-pressed=true]{background:#873d23;color:#fff8ef}
-#iya-hikayeler .iya-filters button:after{display:none}
-#iya-hikayeler .iya-filters button:active{transform:scale(.94)}
-#iya-hikayeler .iya-story-count{display:block;text-align:right;color:#9b806b;margin:3px 0 0}
-#iya-hikayeler .iya-editorial-section{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 0;padding:0 0 8px}
-#iya-hikayeler .iya-editorial-section h2{margin:0;font:600 23px/1.2 Georgia,serif;color:#41291d;letter-spacing:-.5px}
-#iya-hikayeler .iya-sort{border:0;background:transparent;display:flex;align-items:center;gap:3px;color:#785d49;font-size:12px;min-height:40px}
-#iya-hikayeler .iya-sort svg{width:15px;height:15px}
-#iya-hikayeler .iya-card{min-height:105px;gap:13px;padding:12px 0;border-bottom:1px solid #e8dbcd;animation:iya-editorial-row .42s both;animation-delay:var(--row-delay);background:transparent}
-#iya-hikayeler .iya-card:hover{border-color:#e8dbcd;background:#f6ecdf}
-#iya-hikayeler .iya-story-photo{width:104px;height:79px;object-fit:cover;border-radius:8px;flex:none;background:linear-gradient(135deg,#d6bda2,#ad8b6c);transition:filter .24s,transform .24s}
-#iya-hikayeler .iya-info h2{font:600 19px/1.2 Georgia,serif;color:#442b20;letter-spacing:-.3px}
-#iya-hikayeler .iya-info p{font:13px/1.35 Georgia,serif;color:#7e6b5c;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:5px 0 0}
-#iya-hikayeler .iya-row-meta{width:32px;font-size:10px;color:#917763}
-#iya-hikayeler .iya-card .iya-read{position:absolute;inset:0;width:auto;height:auto;min-height:0;z-index:1;opacity:0}
-#iya-hikayeler .iya-card .iya-read:before{display:none}
-#iya-hikayeler .iya-card:has(.iya-read:focus-visible){outline:2px solid #9f5b38;outline-offset:2px}
-#iya-hikayeler .iya-save-story{position:relative;z-index:2;display:grid;place-items:center;flex:none;width:44px;height:44px;border:0;background:transparent;color:#946343;border-radius:8px;transition:transform .18s,background .2s}
-#iya-hikayeler .iya-save-story:active{transform:scale(.88)}
-#iya-hikayeler .iya-save-story[aria-pressed=true] svg{fill:#a25b37;stroke:#a25b37;animation:iya-mark .28s both}
-#iya-hikayeler .iya-card:hover .iya-story-photo{filter:saturate(1.1);transform:scale(1.025)}
-#iya-hikayeler .iya-reader{background:#faf4eb;color:#432e22}
-#iya-hikayeler .iya-toolbar{background:#faf4eb;border-bottom-color:#e9dccc;justify-content:flex-end;gap:7px}
-#iya-hikayeler .iya-tool{background:#f0e3d2;border-radius:50%;color:#804b31}
-#iya-hikayeler .iya-close{order:-1;margin-right:auto;background:transparent;border:0}
-#iya-hikayeler .iya-reader-theme[aria-pressed=true]{background:#d2a77f}
-#iya-hikayeler .iya-progress{height:3px;background:#eadccd}
-#iya-hikayeler .iya-progress>span{background:#ab633c}
-#iya-hikayeler .iya-inner{max-width:730px;padding:20px clamp(19px,4vw,38px) 45px}
-#iya-hikayeler .iya-reader-image{height:clamp(150px,34vw,285px);overflow:hidden;border-radius:10px;background:linear-gradient(135deg,#d6bda2,#937253);margin-bottom:16px}
-#iya-hikayeler .iya-reader-image img{display:block;width:100%;height:100%;object-fit:cover;animation:iya-editorial-image .6s both}
-#iya-hikayeler .iya-reader-meta{display:flex;align-items:center;gap:13px;margin-bottom:12px;font-size:12px;color:#8d705b}
-#iya-hikayeler .iya-reader-meta span:first-child{background:#efe1cf;padding:5px 10px;border-radius:20px;color:#94502e}
-#iya-hikayeler .iya-reader-title{color:#40291e!important;font:500 clamp(32px,5vw,48px)/1.08 Georgia,serif;letter-spacing:-.9px;margin-bottom:15px}
-#iya-hikayeler .iya-rule{background:#af7958;width:42px;margin-bottom:22px}
-#iya-hikayeler .iya-content,#iya-hikayeler .iya-prose,#iya-hikayeler .iya-prose p{color:#483329!important}
-#iya-hikayeler .iya-prose{line-height:1.8}
-#iya-hikayeler .iya-prose p:first-child::first-letter{color:#a45532}
-#iya-hikayeler .iya-takeaway blockquote{color:#8a4e31}
-#iya-hikayeler .iya-takeaway .iya-quote{color:#ae6f47}
-#iya-hikayeler .iya-nav{border-color:#e8d9c8}
-#iya-hikayeler .iya-nav a.iya-nav-link{background:#f1e5d6;border-color:#ebdbc8;color:#563a28}
-#iya-hikayeler .iya-nav-title{color:#563a28}#iya-hikayeler .iya-nav-label{color:#a45a35}
-#iya-hikayeler.iya-night .iya-reader,#iya-hikayeler.iya-night .iya-toolbar{background:#221b18;color:#f4e7d6;border-color:#443228}
-#iya-hikayeler.iya-night .iya-tool{background:#392b24;color:#f0d6b9}
-#iya-hikayeler.iya-night .iya-reader-title,#iya-hikayeler.iya-night .iya-prose,#iya-hikayeler.iya-night .iya-prose p,#iya-hikayeler.iya-night .iya-content{color:#f1e3d2!important}
-#iya-hikayeler.iya-night .iya-takeaway blockquote{color:#e4be91}
-#iya-hikayeler.iya-night .iya-nav a.iya-nav-link{background:#392c25;border-color:#5d4638}
-#iya-hikayeler.iya-night .iya-nav-title,#iya-hikayeler.iya-night .iya-nav-label{color:#e9c49e}
-@keyframes iya-editorial-pan{from{transform:scale(1)}to{transform:scale(1.1) translate(-1%,1%)}}
-@keyframes iya-editorial-row{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
-@keyframes iya-editorial-image{from{opacity:.5;transform:scale(1.025)}to{opacity:1;transform:none}}
-@keyframes iya-mark{50%{transform:scale(1.19)}}
-@media(max-width:740px){#iya-hikayeler{padding:20px 19px 32px}#iya-hikayeler .iya-list{grid-template-columns:1fr;gap:13px}#iya-hikayeler .iya-library-head h1{font-size:38px}#iya-hikayeler .iya-library-head p{font-size:14px}#iya-hikayeler .iya-feature{min-height:235px;padding:18px}#iya-hikayeler .iya-feature:after{background:linear-gradient(0deg,#2a1d13e8,#34251d75 55%,#49321c10)}#iya-hikayeler .iya-feature h2{font-size:32px}#iya-hikayeler .iya-feature-copy{width:100%}#iya-hikayeler .iya-feature-link{min-height:42px;width:42px;height:42px}#iya-hikayeler .iya-story-photo{width:88px;height:73px}#iya-hikayeler .iya-card{min-height:95px;gap:8px;padding:11px 0}#iya-hikayeler .iya-info h2{font-size:17px}#iya-hikayeler .iya-info p{font-size:12.5px}#iya-hikayeler .iya-row-meta{display:none}#iya-hikayeler .iya-discover{gap:9px}#iya-hikayeler .iya-random{min-height:42px;padding:8px 11px}}
-@media(max-width:350px){#iya-hikayeler{padding:15px 12px}#iya-hikayeler .iya-story-photo{width:72px;height:65px}#iya-hikayeler .iya-info h2{font-size:16px}}
-@media(prefers-reduced-motion:reduce){#iya-hikayeler *,#iya-hikayeler *:before,#iya-hikayeler *:after{animation:none!important;transition:none!important}}
-</style><style>#iya-hikayeler .iya-translation-pending{display:block;color:#96795f;font:10px/1.3 system-ui,sans-serif;margin-top:4px}#iya-hikayeler .iya-translation-note{font:12px/1.5 system-ui,sans-serif;color:#8e725d;background:#f0e4d4;border-radius:7px;padding:9px 11px;margin:8px 0 18px}#iya-hikayeler.iya-night .iya-translation-note{color:#e3c7ab;background:#392b24}</style><style id="iya-feature-arrow-center">#iya-hikayeler .iya-feature-link{box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:0;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;margin:0;line-height:1;border-radius:50%;flex:none}#iya-hikayeler .iya-feature-link>svg{display:block;width:20px;height:20px;flex:none;margin:0;padding:0;transform:none}#iya-hikayeler .iya-feature-link:hover>svg{transform:none}#iya-hikayeler .iya-feature-link>span{position:absolute;width:1px;height:1px;padding:0;margin:0;clip-path:inset(50%);overflow:hidden;white-space:nowrap;pointer-events:none}@media(max-width:740px){#iya-hikayeler .iya-feature-link{width:44px;height:44px;min-width:44px;min-height:44px}}</style><style id="iya-story-card-polish">#iya-hikayeler .iya-card{display:grid;grid-template-columns:104px minmax(0,1fr) 42px 36px;align-items:center;gap:12px;min-height:108px;padding:12px 0}#iya-hikayeler .iya-card[hidden]{display:none!important}#iya-hikayeler .iya-story-photo{width:104px;height:80px;object-fit:cover;object-position:center;display:block;margin:0;border-radius:10px}#iya-hikayeler .iya-info{min-width:0;align-self:center}#iya-hikayeler .iya-info h2{line-height:1.28;margin:0;overflow-wrap:anywhere}#iya-hikayeler .iya-info p{margin:5px 0 0;line-height:1.4}#iya-hikayeler .iya-row-meta{width:auto;justify-self:end}#iya-hikayeler .iya-save-story{display:grid;place-items:center;width:36px;height:36px;min-width:36px;padding:0;margin:0;justify-self:center;align-self:center;z-index:2}#iya-hikayeler .iya-save-story svg{display:block;margin:0;flex:none}#iya-hikayeler .iya-card .iya-read{position:absolute;inset:0;opacity:0}#iya-hikayeler .iya-card:hover .iya-story-photo{transform:none}#iya-hikayeler .iya-card{content-visibility:auto;contain-intrinsic-size:auto 108px}@media(max-width:740px){#iya-hikayeler .iya-card{grid-template-columns:84px minmax(0,1fr) 34px;gap:9px;min-height:96px}#iya-hikayeler .iya-story-photo{width:84px;height:70px}#iya-hikayeler .iya-save-story{width:34px;min-width:34px;height:36px}#iya-hikayeler .iya-row-meta{display:none}}@media(max-width:350px){#iya-hikayeler .iya-card{grid-template-columns:70px minmax(0,1fr) 32px;gap:7px}#iya-hikayeler .iya-story-photo{width:70px;height:64px}}</style><script>(()=>{const root=document.getElementById('iya-hikayeler');if(!root)return;const rows=Array.from(root.querySelectorAll('.iya-card[data-photo]'));const palettes=[['#8d6852','#dfc2a1','#f8e6cf'],['#657a70','#b5c5a9','#e6e8cf'],['#65718a','#b9c5d6','#eee9df'],['#8d7860','#d6b58c','#f3e5c9'],['#75667c','#c6b6cc','#f1e4df']];function fallback(img){if(img.dataset.fallbackApplied)return;img.dataset.fallbackApplied='1';const card=img.closest('.iya-card'),p=img.dataset.photo||card?.dataset.photo||rows.find(r=>img.src.includes(r.dataset.photo))?.dataset.photo;const idx=Math.max(0,rows.findIndex(r=>r.dataset.photo===p));const colors=palettes[idx%palettes.length],a=60+(idx*37)%200,b=35+(idx*19)%65;const title=rows[idx]?.querySelector('h2')?.textContent||'';const clean=title.replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[x]));const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="'+colors[0]+'"/><stop offset="1" stop-color="'+colors[1]+'"/></linearGradient></defs><rect width="320" height="220" fill="url(#g)"/><circle cx="'+a+'" cy="'+b+'" r="35" fill="'+colors[2]+'" opacity=".85"/><path d="M0 156Q80 '+(75+idx%35)+' 160 153T320 118V220H0Z" fill="'+colors[2]+'" opacity=".35"/><path d="M0 190Q100 '+(110+idx%47)+' 190 175T320 149V220H0Z" fill="'+colors[0]+'"/><text x="18" y="205" font-size="11" font-family="sans-serif" fill="#fff">'+clean+'</text></svg>';img.src='data:image/svg+xml,'+encodeURIComponent(svg)}root.addEventListener('error',e=>{if(e.target.matches?.('.iya-story-photo,.iya-editorial-cover,.iya-reader-image img'))fallback(e.target)},true);root.querySelectorAll('img[src]').forEach(img=>{if(img.complete&&!img.naturalWidth)fallback(img)});})();</script></body></html>
+</p><script>(()=>{const root=document.getElementById('iya-hikayeler');if(!root)return;const rows=Array.from(root.querySelectorAll('.iya-card[data-photo]'));const palettes=[['#8d6852','#dfc2a1','#f8e6cf'],['#657a70','#b5c5a9','#e6e8cf'],['#65718a','#b9c5d6','#eee9df'],['#8d7860','#d6b58c','#f3e5c9'],['#75667c','#c6b6cc','#f1e4df']];function fallback(img){if(img.dataset.fallbackApplied)return;img.dataset.fallbackApplied='1';const card=img.closest('.iya-card'),p=img.dataset.photo||card?.dataset.photo||rows.find(r=>img.src.includes(r.dataset.photo))?.dataset.photo;const idx=Math.max(0,rows.findIndex(r=>r.dataset.photo===p));const colors=palettes[idx%palettes.length],a=60+(idx*37)%200,b=35+(idx*19)%65;const title=rows[idx]?.querySelector('h2')?.textContent||'';const clean=title.replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[x]));const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="'+colors[0]+'"/><stop offset="1" stop-color="'+colors[1]+'"/></linearGradient></defs><rect width="320" height="220" fill="url(#g)"/><circle cx="'+a+'" cy="'+b+'" r="35" fill="'+colors[2]+'" opacity=".85"/><path d="M0 156Q80 '+(75+idx%35)+' 160 153T320 118V220H0Z" fill="'+colors[2]+'" opacity=".35"/><path d="M0 190Q100 '+(110+idx%47)+' 190 175T320 149V220H0Z" fill="'+colors[0]+'"/><text x="18" y="205" font-size="11" font-family="sans-serif" fill="#fff">'+clean+'</text></svg>';img.src='data:image/svg+xml,'+encodeURIComponent(svg)}root.addEventListener('error',e=>{if(e.target.matches?.('.iya-story-photo,.iya-editorial-cover,.iya-reader-image img'))fallback(e.target)},true);root.querySelectorAll('img[src]').forEach(img=>{if(img.complete&&!img.naturalWidth)fallback(img)});})();</script></body></html>
