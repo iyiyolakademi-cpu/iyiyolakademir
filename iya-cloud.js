@@ -1,0 +1,71 @@
+/* IYA account-scoped storage and cloud synchronization. No auth tokens or guest data are uploaded. */
+(()=>{
+'use strict';
+if(window.IYACloud)return;
+const KEYS=new Set(['iyaCustomWheel','odak-pomodoro-v1','kisilikArsiviResultsV3','iya-reader-premium-v1','iyt-favorites-2027','iya-active-days-v1','iya-activity-v1','iya-profile-v1','iya-streak-celebrated-v1','iya-todo-weekdays-v1','iya-todo-sounds-v1','iya-weight-welcome-v1','iya-weight-v1','iya-water-v1','iya-journal-v1','iya-breath-v1','iya-language']);
+const authKey='sb-jcnokkpduzdgymwvxuoh-auth-token',prefix='iya-cloud-v1:';
+const storage=window.localStorage,proto=Storage.prototype,nativeGet=proto.getItem,nativeSet=proto.setItem,nativeRemove=proto.removeItem;
+const get=k=>nativeGet.call(storage,k),set=(k,v)=>nativeSet.call(storage,k,v),remove=k=>nativeRemove.call(storage,k);
+const valid=id=>typeof id==='string'&&/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id);
+let scope=null;
+try{if(window.parent!==window&&window.parent.IYACloud)scope=window.parent.IYACloud.scope;else{const s=JSON.parse(get(authKey)||'null');if(valid(s?.user?.id))scope=s.user.id}}catch{}
+const dataKey=(id,k)=>prefix+id+':data:'+k,baseKey=(id,k)=>prefix+id+':base:'+k,dirtyKey=(id,k)=>prefix+id+':dirty:'+k;
+let client=null,active=null,timer=0,running=null,ready=false,problem='',conflicts=0;
+function status(message){problem=message;const el=document.getElementById('iya-cloud-status');if(el)el.textContent=message;window.dispatchEvent(new CustomEvent('iya-cloud-status',{detail:message}));}
+function mark(k){const id=scope;if(!id)return;set(dirtyKey(id,k),JSON.stringify({stamp:Date.now()+'-'+Math.random(),base:get(baseKey(id,k))}));try{if(parent!==window)parent.IYACloud?.schedule();else schedule()}catch{}}
+proto.getItem=function(k){k=String(k);return this===storage&&scope&&KEYS.has(k)?get(dataKey(scope,k)):nativeGet.call(this,k)};
+proto.setItem=function(k,v){k=String(k);v=String(v);if(this!==storage||!scope||!KEYS.has(k))return nativeSet.call(this,k,v);if(get(dataKey(scope,k))===v)return;set(dataKey(scope,k),v);mark(k)};
+proto.removeItem=function(k){k=String(k);if(this!==storage||!scope||!KEYS.has(k))return nativeRemove.call(this,k);remove(dataKey(scope,k));mark(k)};
+function pending(id,k){try{return JSON.parse(get(dirtyKey(id,k))||'null')}catch{return null}}
+function schedule(){if(window.parent!==window)return;if(!active||!ready)return;clearTimeout(timer);timer=setTimeout(()=>flush(),1500)}
+async function flush(){
+ if(running)return running;
+ if(!client||!active||!ready||scope!==active)return;
+ const id=active;
+ running=(async()=>{let failed=false;conflicts=0;
+ for(const k of KEYS){if(active!==id)break;const d=pending(id,k);if(!d)continue;
+ const raw=get(dataKey(id,k));const value={raw};if(raw!==null&&new TextEncoder().encode(raw).length>950000){failed=true;continue}
+ const updated_at=new Date().toISOString();let result;
+ try{if(d.base){result=await client.from('iya_account_state').update({value,updated_at}).eq('user_id',id).eq('feature_key',k).eq('updated_at',d.base).select('updated_at').maybeSingle()}
+ else{result=await client.from('iya_account_state').insert({user_id:id,feature_key:k,value,updated_at}).select('updated_at').single()}
+ if(result.error){if(result.error.code==='23505'){conflicts++;continue}failed=true;continue}
+ if(!result.data){conflicts++;continue}
+ const latest=pending(id,k),base=result.data.updated_at;set(baseKey(id,k),base);
+ if(latest?.stamp===d.stamp)remove(dirtyKey(id,k));else if(latest&&latest.base===d.base)set(dirtyKey(id,k),JSON.stringify({...latest,base}));
+ }catch{failed=true}
+ }
+ if(active===id)status(conflicts?'Bazı veriler başka cihazda değişti. Yerel kopya korundu; otomatik üzerine yazılmadı.':failed?'Bulut kaydı bekliyor. Veriler bu cihazda korundu.':'Bulut kaydı güncel.');
+ })().finally(()=>{running=null});return running;
+}
+async function connect(c,session,event){
+ if(window.parent!==window)return;
+ client=c;const id=valid(session?.user?.id)?session.user.id:null;
+ if(active===id&&ready)return;
+ active=id;ready=false;clearTimeout(timer);
+ if(!id){if(scope){location.reload()}else status('Misafir modu: veriler yalnızca bu cihazda.');return}
+ status('Bulut verileri yükleniyor…');
+ let changed=false;
+ try{
+ const result=await c.from('iya_account_state').select('feature_key,value,updated_at').eq('user_id',id);
+ if(active!==id)return;
+ if(result.error)throw result.error;
+ for(const row of result.data||[]){const k=row.feature_key;if(!KEYS.has(k)||!row.value||!Object.prototype.hasOwnProperty.call(row.value,'raw'))continue;
+ const dirty=pending(id,k),raw=row.value.raw;
+ if(dirty){if(get(dataKey(id,k))===raw){set(baseKey(id,k),row.updated_at);remove(dirtyKey(id,k))}
+ else if(!dirty.base){if(k==='iya-active-days-v1'){try{const union=[...new Set([...JSON.parse(raw||'[]'),...JSON.parse(get(dataKey(id,k))||'[]')])].sort();set(dataKey(id,k),JSON.stringify(union));set(baseKey(id,k),row.updated_at);set(dirtyKey(id,k),JSON.stringify({...dirty,base:row.updated_at}));changed=true}catch{}}}continue}
+ if(get(dataKey(id,k))!==raw){if(raw===null)remove(dataKey(id,k));else if(typeof raw==='string')set(dataKey(id,k),raw);changed=true}
+ set(baseKey(id,k),row.updated_at);
+ }
+ ready=true;status('Bulut bağlantısı aktif.');
+ if(scope!==id||changed){if(event==='PASSWORD_RECOVERY')return;location.reload();return}
+ await flush();
+ }catch{status('Bulut bağlantısı kurulamadı. Yerel veriler korundu.');if(scope!==id&&event!=='PASSWORD_RECOVERY')location.reload()}
+}
+window.IYACloud={scope,connect,flush,schedule,getStatus:()=>problem,keys:[...KEYS]};
+if(window.parent===window){
+ window.addEventListener('storage',e=>{if(active&&e.key?.startsWith(prefix+active+':dirty:'))schedule()});
+ window.addEventListener('online',()=>{if(ready)schedule()});
+ setInterval(()=>{if(active&&ready&&[...KEYS].some(k=>pending(active,k)))flush()},12000);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)flush()});
+}
+})();
