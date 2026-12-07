@@ -8,7 +8,7 @@
   ];
   const phases=[['Nefes al','Inhale'],['Tut','Hold'],['Nefes ver','Exhale'],['Bekle','Rest']];
   const translations=[...document.querySelectorAll('[data-copy]')].map(el=>[el,el.textContent]);
-  let lang='tr', mode=0, seconds=30, screen='library', run=null, timer=0, sea, audible=true, saved=false;
+  let lang='tr', mode=0, seconds=180, screen='library', run=null, timer=0, sea, audible=true, saved=false;
   const en=()=>lang==='en', t=pair=>pair[en()?1:0], custom=[4,0,6,0];
   const reduced=matchMedia('(prefers-reduced-motion:reduce)');
   function language(){
@@ -19,18 +19,18 @@
   }
   function labels(){
     const chosen=modes[mode];
-    $('modes').replaceChildren(...modes.map((m,i)=>{
-      const b=document.createElement('button');b.className='choice';
+    $('modes').replaceChildren(...modes.slice(0,3).map((m,i)=>{
+      const b=document.createElement('button');b.className='choice';b.dataset.mode=String(i);
       b.innerHTML='<span class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="'+m.icon+'"/></svg></span><span><strong></strong><small></small></span><span class="arrow" aria-hidden="true">›</span>';
-      b.querySelector('strong').textContent=t(m.name);b.querySelector('small').textContent=t(m.purpose);
-      b.onclick=()=>{mode=i;show('setup')};return b;
+      b.querySelector('strong').textContent=t([['Sakinleş','Relax'],['Odaklan','Focus'],['Uykuya hazırlan','Wind down']][i]);b.querySelector('small').textContent=t(m.purpose)+' · '+[3,4,5][i]+(en()?' min':' dk');
+      b.onclick=()=>{mode=i;seconds=[180,240,300][i];show('setup')};return b;
     }));
     $('title').textContent=$('mode').textContent=t(chosen.name);$('purpose').textContent=t(chosen.purpose);
     $('custom').hidden=mode!==3;$('custom').disabled=mode!==3;
     [...$('custom').querySelectorAll('label span')].forEach((el,i)=>el.textContent=t(phases[i]));
     $('rhythm').hidden=mode===3;
     $('rhythm').textContent=chosen.pattern.map((v,i)=>v?t(phases[i])+' '+v+(en()?' s':' sn'):'').filter(Boolean).join(' · ');
-    [...$('durations').children].forEach(b=>{b.textContent=b.value+(en()?' sec':' sn');b.setAttribute('aria-pressed',String(Number(b.value)===seconds))});
+    [...$('durations').children].forEach(b=>{b.textContent=Number(b.value)/60+(en()?' min':' dk');b.setAttribute('aria-pressed',String(Number(b.value)===seconds))});
     $('progress').setAttribute('aria-label',en()?'Session progress':'Seans ilerlemesi');
     if(screen==='done')$('summary').textContent=t(chosen.name)+' · '+seconds+(en()?' sec. ':' sn. ')+(saved?t(['Seansın istatistiklere eklendi.','Your session was added to statistics.']):t(['Seans tamamlandı. Bu tarayıcıda kayıt yapılamadı.','Session complete. This browser could not save it.']));
     if(run)draw();
@@ -91,7 +91,7 @@ function sound(play){
     input.type='number';input.required=true;input.min=i%2?'0':'1';input.max=i===2?'10':'8';input.value=custom[i];
     input.oninput=()=>custom[i]=input.valueAsNumber;label.append(span,input);$('custom').append(label);
   });
-  for(const value of [30,60,90]){
+  for(const value of [180,240,300]){
     const b=document.createElement('button');b.type='button';b.value=value;b.onclick=()=>{seconds=value;labels()};$('durations').append(b);
   }
   $('options').onsubmit=e=>{
