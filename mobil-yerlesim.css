@@ -55,3 +55,52 @@
   body[data-mobile-page=breathing] #custom {grid-template-columns:repeat(2,minmax(0,1fr))}
   body[data-mobile-page=breathing] #player {overflow-x:hidden}
 }
+
+/* Desktop workspace: two-column dashboards, without changing mobile layouts. */
+@media (min-width: 960px) {
+ body[data-mobile-page] main {box-sizing:border-box;width:100%;max-width:1320px!important;margin-inline:auto;padding:clamp(24px,3vw,48px)!important;min-height:0}
+ body[data-mobile-page] main>.card {margin:0;min-width:0;max-width:100%;padding:24px;align-self:stretch}
+ body[data-mobile-page=weight] main,body[data-mobile-page=water] main,body[data-mobile-page=journal] main {display:grid;grid-template-columns:minmax(300px,.85fr) minmax(0,1.35fr);gap:20px;align-items:start}
+ body[data-mobile-page=weight] main>.hero{grid-column:1;grid-row:1;min-height:200px;display:flex;flex-direction:column;justify-content:center;padding-right:36%}
+ body[data-mobile-page=weight] main>.card:nth-child(2){grid-column:1;grid-row:2;align-self:start}
+ body[data-mobile-page=weight] main>.insights{grid-column:2;grid-row:1 / span 2}
+ body[data-mobile-page=weight] main>.card:nth-child(4){grid-column:1/-1}
+ body[data-mobile-page=weight] .chart-card svg{height:clamp(160px,24vh,260px)}
+ body[data-mobile-page=weight] #periods button{font-size:13px}
+ body[data-mobile-page=weight] #measurement{grid-template-columns:minmax(0,1fr)}
+ body[data-mobile-page=weight] .weight-metrics b{font-size:18px}
+ body[data-mobile-page=weight] #history{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+ body[data-mobile-page=water] main>.hero{grid-column:1;grid-row:1 / span 2;min-height:460px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+ body[data-mobile-page=water] main>.card:nth-child(2){grid-column:2;grid-row:1}
+ body[data-mobile-page=water] main>.card:nth-child(3){grid-column:2;grid-row:2;min-height:150px}
+ body[data-mobile-page=water] main>.card:nth-child(4){grid-column:1/-1}
+ body[data-mobile-page=water] .glass{width:210px;height:240px}
+ body[data-mobile-page=water] .week .track{height:180px;width:clamp(24px,4vw,42px)}
+ body[data-mobile-page=water] .goalform{max-width:620px}
+ body[data-mobile-page=water] .quick button{min-height:60px}
+ body[data-mobile-page=journal] main>.hero{grid-column:1/-1;min-height:160px;margin:0!important;padding:26px 32px}
+ body[data-mobile-page=journal] .hero h2{font-size:30px}
+ body[data-mobile-page=journal] .hero p{max-width:none}
+ body[data-mobile-page=journal] #archive{grid-column:1;min-height:360px;margin:0}
+ body[data-mobile-page=journal] #insights{grid-column:2;margin:0}
+ body[data-mobile-page=journal] #editor{grid-column:1/-1;margin:0}
+ body[data-mobile-page=journal] #editor form{max-width:920px;margin:auto}
+ body[data-mobile-page=journal] #editor #body{min-height:320px}
+ body[data-mobile-page=journal] .track{height:160px}
+ body[data-mobile-page] main>p.notice{grid-column:1/-1;margin:0}
+ body[data-mobile-page] main>p.notice:empty{display:none}
+ body[data-mobile-page=stats] main{display:grid;grid-template-columns:minmax(250px,.65fr) minmax(0,1.6fr);gap:20px}
+ body[data-mobile-page=stats] main>.hero{min-height:240px;align-self:start;padding-right:115px}
+ body[data-mobile-page=stats] .iya-guide{width:115px;height:145px}
+ body[data-mobile-page=stats] #charts{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ body[data-mobile-page=stats] .bars{height:120px}
+ body[data-mobile-page=stats] .chart-card svg{height:125px}
+ body[data-mobile-page=breathing] #library header{min-height:270px;padding:34px!important}
+ body[data-mobile-page=breathing] #library #modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ body[data-mobile-page=breathing] #library #modes .choice{min-height:130px;padding:22px}
+ body[data-mobile-page=breathing] #library #modes .choice strong{font-size:20px}
+ body[data-mobile-page=breathing] #library #modes .choice small{font-size:14px}
+ body[data-mobile-page=breathing] #setup,body[data-mobile-page=breathing] #done{max-width:850px;margin:auto}
+ body[data-mobile-page=breathing] #setup .sheet{padding:36px}
+ body[data-mobile-page=breathing] #player #orb,body[data-mobile-page=breathing] #player #aura{width:min(30vw,38dvh,340px)}
+}
