@@ -9,6 +9,7 @@ const dictionary=Object.freeze({
   "İstatistikler": "Statistics",
   "Su Takipçisi": "Water Tracker",
   "Dijital Günlük": "Digital Journal",
+  "Ruh Hali Takibi": "Mood Tracker",
   "Nefes Egzersizleri": "Breathing Exercises",
   "Yeni": "New",
   "Yapılacaklar": "To-Do List",
