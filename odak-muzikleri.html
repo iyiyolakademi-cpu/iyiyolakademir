@@ -54,6 +54,7 @@ html,body{background:#fff!important;color-scheme:light}
 #iyawinter #iw-play svg{display:block;width:30px;height:30px;position:static;transform:none;margin:0;fill:currentColor;stroke:none}
 #iyawinter .iw-times,#iyawinter .iw-status{color:#646464}
 #iyawinter #iw-seek{accent-color:#202020}
+@media(max-width:640px){#iyawinter{padding:max(10px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}#iyawinter .iw-wrap{max-width:none;min-height:calc(100dvh - 36px)}#iyawinter .iw-art{width:min(100%,max(210px,55dvh));max-width:none}#iyawinter .iw-player{margin-block:auto}#iyawinter .iw-top{margin-bottom:8px}}
 </style>
 <div id="iyawinter" lang="tr"><main class="iw-wrap"><header class="iw-top"><button class="iw-icon" type="button" id="iw-open" aria-label="Tüm şarkılar" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h13"></path></svg></button>
 </header>
@@ -129,7 +130,7 @@ $('play').addEventListener('click',()=>audio.paused?play():pause());$('prev').ad
 
 select(0,false);volume();iwApply();window.addEventListener('iya-language-change',e=>iwChange(e.detail?.language));window.addEventListener('storage',e=>{if(e.key==='iya-language')iwChange(e.newValue)});
 // Browser/WebView may block audible autoplay. Start on first eligible gesture; never override an explicit pause.
-function unlock(e){if(started||manualOff||!audio.paused)return;if(e.target.closest('button,input,a,[role=dialog]'))return;play()}document.addEventListener('visibilitychange',()=>{if(document.hidden&&!audio.paused)pause()});window.addEventListener('pagehide',()=>{audio.pause()});
+function unlock(e){if(started||manualOff||!audio.paused)return;if(e.target.closest('button,input,a,[role=dialog]'))return;play()}document.addEventListener('visibilitychange',()=>{if((window.frameElement?window.parent.document.hidden:document.hidden)&&!audio.paused)pause()});window.addEventListener('pagehide',()=>{audio.pause()});
 })();
 </script>
 </body></html>

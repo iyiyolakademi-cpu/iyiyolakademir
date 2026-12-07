@@ -1,0 +1,34 @@
+@media (max-width: 700px) {
+  body[data-mobile-page] main {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 10px max(10px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left));
+  }
+  body[data-mobile-page] .card { min-width: 0; margin-block: 0 12px; }
+  body[data-mobile-page] .card:not(.hero) { padding-inline: clamp(13px, 3.4vw, 22px); }
+  body[data-mobile-page] input:not([type=checkbox]), body[data-mobile-page] textarea { max-width: 100%; min-width: 0; }
+  body[data-mobile-page=weight] .hero, body[data-mobile-page=stats] .hero {
+    display: flex; flex-direction: column; justify-content: center;
+    min-height: clamp(145px, 23dvh, 220px);
+  }
+  .weight-page #periods button, .stats-page #periods button { font-size: clamp(11px, 3.1vw, 14px); }
+  .weight-page .chart-card svg, .stats-page .chart-card svg { height: clamp(96px, 18dvh, 146px); }
+  .stats-page .bars { height: clamp(64px, 11dvh, 90px); }
+  body[data-mobile-page=breathing] main { display: flex; flex-direction: column; }
+  #library:not([hidden]), #setup:not([hidden]), #done:not([hidden]) { display: flex; flex-direction: column; flex: 1; }
+  #library #modes { flex: 1; grid-template-rows: repeat(4, minmax(min-content,1fr)); gap: 10px; }
+  #library .choice { padding: clamp(14px,3.6vw,23px); }
+  #library .choice strong { font-size: clamp(17px,4.4vw,22px); }
+  #library .choice small { font-size: clamp(14px,3.5vw,17px); }
+  #setup > .back { align-self: flex-start; }
+  #setup .sheet, #done .finish { flex: 1; display: flex; flex-direction: column; }
+  #setup #options { flex: 1; display: flex; flex-direction: column; }
+  #setup .primary { margin-top: auto; min-height: 48px; }
+  #setup .toggle:last-of-type { margin-bottom: 18px; }
+  #done .finish { margin: 0; justify-content: center; }
+  #player #orb, #player #aura { width: min(56vw,34dvh,265px); }
+  body[data-mobile-page=water] .hero { padding-block: clamp(16px,3dvh,27px); }
+}
