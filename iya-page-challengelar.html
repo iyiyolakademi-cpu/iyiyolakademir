@@ -1,4 +1,4 @@
-<!doctype html><html lang="tr"><head><script src="./iya-cloud.js?v=20261207-stability"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Challenge’lar | İyi Yol Akademi</title><style>html,body{margin:0;padding:0;min-height:100%;width:100%}body{overflow-x:hidden}body>p:empty{display:none;margin:0}html{scrollbar-width:thin}button,a,input,select,textarea{touch-action:manipulation}</style></head><body><style>
+<!doctype html><html lang="tr"><head><script src="./iya-cloud.js?v=20261207-stability"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Challenge’lar | İyi Yol Akademi</title><style>html,body{margin:0;padding:0;min-height:100%;width:100%}body{overflow-x:hidden}body>p:empty{display:none;margin:0}html{scrollbar-width:thin}button,a,input,select,textarea{touch-action:manipulation}</style><style>
     html,body{background:#fff;}
     #iyaChallenges{
       --blue-1:#4facfe;
@@ -379,6 +379,85 @@ html,body{margin:0;padding:0;min-height:100%;background:#101713;color:#fff7e9;ov
 @media(max-width:360px){#iyaChallenges .iya-card .iya-icon{width:46px;height:46px;min-width:46px;border-radius:13px}#iyaChallenges .iya-card .iya-icon svg,#iyaChallenges .iya-card.iya-featured .iya-icon svg{width:30px;height:30px}#iyaChallenges .iya-detail-symbol{width:34px;height:34px;min-width:34px}#iyaChallenges .iya-detail-symbol svg{width:24px;height:24px}}
 
 </style>
+<style id="iya-desktop-responsive">@media (min-width: 900px) and (hover: hover) and (pointer: fine){
+#iyaChallenges .iya-shell{max-width:1160px;padding:14px 36px 40px}
+#iyaChallenges .iya-home-head{padding:32px;min-height:180px}
+#iyaChallenges .iya-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#iyaChallenges .iya-card{min-width:0;min-height:108px}
+#iyaChallenges .iya-card.iya-featured{grid-column:1/-1;min-height:116px;padding:18px}
+#iyaChallenges .iya-card:hover{border-color:#ac9165}
+#iyaChallenges #iyaDetails{max-width:720px;margin:0 auto}
+}</style>
+<style id="iya-soft-08">
+@property --p{syntax:"<number>";inherits:false;initial-value:0}
+html,body{background:#fff;color:#20232a;color-scheme:light}
+#iyaChallenges{--accent:#25282b;--accent-dark:#1e2023;--ink:#20232a;--ink-soft:#73767c;--panel:#ededf0;background:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+#iyaChallenges .iya-shell{max-width:760px;padding:28px 24px 40px}
+#iyaChallenges .iya-screen.active{animation:soft-enter .36s cubic-bezier(.2,.75,.25,1) both}
+#iyaChallenges .iya-home-head{background:none;border:0;border-radius:0;min-height:0;padding:0;margin:0 0 20px;text-align:left;overflow:visible}
+#iyaChallenges h1{color:#181a1f;letter-spacing:-1.3px;font-size:clamp(30px,5vw,40px);line-height:1.15;font-weight:780;margin:0}
+#iyaChallenges .iya-list-head{color:#31343a;font-size:14px;margin:0 0 14px}
+#iyaChallenges .iya-list-head small{color:#85878c;font-size:11px}
+#iyaChallenges .iya-grid{display:flex;flex-direction:column;gap:12px;padding:0}
+#iyaChallenges [data-open="hedef2027"],#iyaChallenges [data-screen="hedef2027"]{--soft-bg:#e7ebdf;--soft-ink:#475c37;--soft-accent:#798e62;--soft-light:#f5f8ef}
+#iyaChallenges [data-open="ingilizce"],#iyaChallenges [data-screen="ingilizce"]{--soft-bg:#eae5f7;--soft-ink:#59477f;--soft-accent:#8a76b9;--soft-light:#f8f5ff}
+#iyaChallenges [data-open="ders"],#iyaChallenges [data-screen="ders"]{--soft-bg:#e3ecf8;--soft-ink:#3c5b82;--soft-accent:#7396c1;--soft-light:#f5f9ff}
+#iyaChallenges [data-open="yuz"],#iyaChallenges [data-screen="yuz"]{--soft-bg:#f7e6e9;--soft-ink:#8b485d;--soft-accent:#bc8191;--soft-light:#fff6f8}
+#iyaChallenges [data-open="kitap"],#iyaChallenges [data-screen="kitap"]{--soft-bg:#e5eedc;--soft-ink:#4c623a;--soft-accent:#849c6b;--soft-light:#f6f9f1}
+#iyaChallenges [data-open="ev"],#iyaChallenges [data-screen="ev"]{--soft-bg:#f5ebd9;--soft-ink:#795b2e;--soft-accent:#bd985f;--soft-light:#fff9ef}
+#iyaChallenges [data-open="odak"],#iyaChallenges [data-screen="odak"]{--soft-bg:#e7edf3;--soft-ink:#495f76;--soft-accent:#8299ae;--soft-light:#f6f9fc}
+#iyaChallenges .iya-card,#iyaChallenges .iya-card:nth-child(even),#iyaChallenges .iya-card.iya-featured{display:flex;align-items:center;gap:15px;min-height:108px;width:100%;padding:14px;border:1px solid #ffffff80;border-radius:21px;background:var(--soft-bg);color:var(--soft-ink);box-shadow:0 3px 8px #15203005;position:relative;overflow:hidden;isolation:isolate;transition:transform .2s,box-shadow .2s;animation:soft-enter .48s cubic-bezier(.2,.8,.25,1) both;text-align:left}
+#iyaChallenges .iya-card:nth-child(2){animation-delay:.055s}#iyaChallenges .iya-card:nth-child(3){animation-delay:.11s}#iyaChallenges .iya-card:nth-child(4){animation-delay:.165s}#iyaChallenges .iya-card:nth-child(5){animation-delay:.22s}#iyaChallenges .iya-card:nth-child(6){animation-delay:.275s}#iyaChallenges .iya-card:nth-child(7){animation-delay:.33s}
+#iyaChallenges .iya-card::after{content:"";position:absolute;width:65%;height:180%;top:-40%;left:-90%;background:linear-gradient(90deg,transparent,#ffffff60,transparent);transform:skewX(-22deg);pointer-events:none}
+#iyaChallenges .iya-card:active{transform:scale(.978);animation:none}
+#iyaChallenges .iya-card:active::after{animation:soft-sweep .5s ease}
+#iyaChallenges .iya-card .iya-icon,#iyaChallenges .iya-card:nth-child(even) .iya-icon,#iyaChallenges .iya-card.iya-featured .iya-icon{width:72px;height:72px;min-width:72px;display:grid;place-items:center;background:linear-gradient(145deg,#ffffffc9,#ffffff55)!important;border:1px solid #ffffffd9;box-shadow:0 4px 9px #1720300a,inset 0 1px 1px #fff;border-radius:19px;color:var(--soft-ink);overflow:hidden}
+#iyaChallenges .iya-card .iya-icon::before,#iyaChallenges .iya-detail-symbol::before{display:none}
+#iyaChallenges .iya-card .iya-icon svg,#iyaChallenges .iya-card.iya-featured .iya-icon svg{width:60px;height:60px;filter:none;transition:transform .24s cubic-bezier(.2,.7,.2,1)}
+#iyaChallenges .iya-card:active .iya-icon svg{transform:scale(.88) rotate(-5deg)}
+#iyaChallenges .iya-card-title,#iyaChallenges .iya-featured .iya-card-title{font-size:16px;line-height:1.35;letter-spacing:-.25px;font-weight:750;color:var(--soft-ink)}
+#iyaChallenges .iya-card-info{gap:5px;min-width:0}
+#iyaChallenges .iya-meta,#iyaChallenges .iya-featured .iya-meta{font-size:12px;font-weight:550;color:var(--soft-ink);opacity:.83}
+#iyaChallenges .iya-new-label{color:var(--soft-ink);background:#ffffff8c;border:0;border-radius:6px;padding:3px 6px;font-size:9px;letter-spacing:0}
+#iyaChallenges .iya-arrow{display:grid;place-items:center;flex:none;width:35px;height:35px;border-radius:50%;color:var(--soft-ink);background:#ffffffa8;opacity:1;transition:transform .2s,background .2s}
+#iyaChallenges .iya-arrow svg{transform:translateX(-1px)}
+#iyaChallenges .iya-detail-head{padding:13px 53px 6px;color:#222;min-height:80px}
+#iyaChallenges .iya-detail-head h2{font-size:clamp(18px,4.5vw,24px);color:var(--soft-ink)}
+#iyaChallenges .iya-subtitle{color:#686d74;font-size:13px;line-height:1.5}
+#iyaChallenges .iya-detail-symbol,#iyaChallenges [data-screen="hedef2027"] .iya-detail-symbol,#iyaChallenges [data-screen="ders"] .iya-detail-symbol,#iyaChallenges [data-screen="kitap"] .iya-detail-symbol{width:45px;height:45px;min-width:45px;background:var(--soft-bg)!important;border:0;box-shadow:none;border-radius:12px}
+#iyaChallenges .iya-detail-symbol svg{width:38px;height:38px;filter:none}
+#iyaChallenges .iya-back{background:#f3f4f5;border:1px solid #eee;color:#30343a}
+#iyaChallenges .iya-start{background:var(--soft-ink);color:#fff;border:0;box-shadow:none}
+#iyaChallenges .iya-start:active,#iyaChallenges .iya-back:active{transform:scale(.92)}
+#iyaChallenges .iya-timer-wrap{width:218px;height:218px;margin:28px auto}
+#iyaChallenges .iya-timer,#iyaChallenges [data-screen="hedef2027"] .iya-timer{width:218px;height:218px;padding:9px;background:conic-gradient(var(--soft-accent) calc(var(--p)*1%),var(--soft-bg) 0);box-shadow:0 0 0 7px var(--soft-light);transition:--p .45s linear;position:relative}
+#iyaChallenges .iya-timer-inner{background:#fff;color:var(--soft-ink);font-size:48px;letter-spacing:-2px;font-weight:730}
+#iyaChallenges .iya-timer.soft-running:after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--soft-accent);animation:soft-pulse 2s ease-out infinite;pointer-events:none}
+#iyaChallenges .iya-tasks,#iyaChallenges [data-screen="hedef2027"] .iya-tasks{padding:14px;background:var(--soft-light);border:1px solid var(--soft-bg);border-radius:21px}
+#iyaChallenges .iya-task,#iyaChallenges [data-screen="hedef2027"] .iya-task{background:#fff;border:1px solid var(--soft-bg);color:#32353b;border-radius:14px;padding:13px;min-height:65px;transition:background .24s,transform .24s,opacity .24s}
+#iyaChallenges .iya-task.done,#iyaChallenges [data-screen="hedef2027"] .iya-task.done{background:var(--soft-bg);border-color:var(--soft-accent);opacity:.78;animation:soft-check .36s ease both}
+#iyaChallenges .iya-done{background:var(--soft-ink);color:#fff;border-radius:10px;transition:transform .15s}
+#iyaChallenges .iya-done:active{transform:scale(.92)}
+#iyaChallenges .iya-toast{background:#303b2d;color:#fff;box-shadow:0 9px 30px #0002}
+#iyaChallenges .iya-toast.show{animation:soft-toast .35s ease both}
+#iyaChallenges .iya-overlay{background:#17202a65;backdrop-filter:blur(5px)}
+#iyaChallenges .iya-modal{background:#fff;border:0;color:#222;box-shadow:0 18px 50px #17202a26;border-radius:23px}
+#iyaChallenges .iya-overlay.open .iya-modal{animation:soft-check .4s ease both}
+#iyaChallenges .iya-stop{background:#272b31;color:#fff}
+#iyaChallenges button:focus-visible{outline:2px solid #5f6b73;outline-offset:3px}
+#iyaChallenges .soft-burst{position:fixed;width:0;height:0;pointer-events:none;z-index:1000000}
+#iyaChallenges .soft-burst i{position:absolute;width:7px;height:11px;border-radius:2px;animation:soft-confetti .7s cubic-bezier(.12,.6,.3,1) both}
+@keyframes soft-enter{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+@keyframes soft-sweep{from{left:-90%}to{left:135%}}
+@keyframes soft-pulse{0%{transform:scale(1);opacity:.65}100%{transform:scale(1.13);opacity:0}}
+@keyframes soft-check{0%{transform:scale(.96)}55%{transform:scale(1.018)}100%{transform:scale(1)}}
+@keyframes soft-toast{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+@keyframes soft-confetti{0%{opacity:1;transform:translate(0,0) rotate(0)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--spin))}}
+@media(hover:hover){#iyaChallenges .iya-card:hover{transform:translateY(-3px);box-shadow:0 9px 22px #26364912;border-color:#ffffffb0}#iyaChallenges .iya-card:hover .iya-icon svg{transform:scale(1.07) rotate(-3deg)}#iyaChallenges .iya-card:hover .iya-arrow{background:#fff;transform:translateX(2px)}}
+@media(min-width:900px){#iyaChallenges .iya-shell{max-width:1100px;padding:36px 36px 48px}#iyaChallenges .iya-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}#iyaChallenges .iya-card.iya-featured{grid-column:1/-1}#iyaChallenges #iyaDetails{max-width:660px}}
+@media(max-width:420px){#iyaChallenges .iya-shell{padding:24px 17px 36px}#iyaChallenges .iya-card,#iyaChallenges .iya-card.iya-featured{padding:12px;gap:11px;min-height:100px}#iyaChallenges .iya-card .iya-icon,#iyaChallenges .iya-card.iya-featured .iya-icon{width:65px;height:65px;min-width:65px;border-radius:17px}#iyaChallenges .iya-card .iya-icon svg,#iyaChallenges .iya-card.iya-featured .iya-icon svg{width:55px;height:55px}#iyaChallenges .iya-card-title,#iyaChallenges .iya-featured .iya-card-title{font-size:15px}#iyaChallenges .iya-arrow{width:31px;height:31px}}
+@media(prefers-reduced-motion:reduce){#iyaChallenges *,#iyaChallenges *::before,#iyaChallenges *::after{animation:none!important;transition:none!important}}
+</style><style id="iya-initial-paint">html.iya-initializing body{visibility:hidden!important}</style><script>document.documentElement.classList.add('iya-initializing');document.addEventListener('DOMContentLoaded',function(){document.documentElement.classList.remove('iya-initializing')},{once:true});</script></head><body>
 <div id="iyaChallenges">
 <div class="iya-shell">
 
@@ -709,81 +788,4 @@ html,body{margin:0;padding:0;min-height:100%;background:#101713;color:#fff7e9;ov
   })();
   </script>
 
-</div><style id="iya-desktop-responsive">@media (min-width: 900px) and (hover: hover) and (pointer: fine){
-#iyaChallenges .iya-shell{max-width:1160px;padding:14px 36px 40px}
-#iyaChallenges .iya-home-head{padding:32px;min-height:180px}
-#iyaChallenges .iya-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-#iyaChallenges .iya-card{min-width:0;min-height:108px}
-#iyaChallenges .iya-card.iya-featured{grid-column:1/-1;min-height:116px;padding:18px}
-#iyaChallenges .iya-card:hover{border-color:#ac9165}
-#iyaChallenges #iyaDetails{max-width:720px;margin:0 auto}
-}</style><style id="iya-soft-08">
-@property --p{syntax:"<number>";inherits:false;initial-value:0}
-html,body{background:#fff;color:#20232a;color-scheme:light}
-#iyaChallenges{--accent:#25282b;--accent-dark:#1e2023;--ink:#20232a;--ink-soft:#73767c;--panel:#ededf0;background:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-#iyaChallenges .iya-shell{max-width:760px;padding:28px 24px 40px}
-#iyaChallenges .iya-screen.active{animation:soft-enter .36s cubic-bezier(.2,.75,.25,1) both}
-#iyaChallenges .iya-home-head{background:none;border:0;border-radius:0;min-height:0;padding:0;margin:0 0 20px;text-align:left;overflow:visible}
-#iyaChallenges h1{color:#181a1f;letter-spacing:-1.3px;font-size:clamp(30px,5vw,40px);line-height:1.15;font-weight:780;margin:0}
-#iyaChallenges .iya-list-head{color:#31343a;font-size:14px;margin:0 0 14px}
-#iyaChallenges .iya-list-head small{color:#85878c;font-size:11px}
-#iyaChallenges .iya-grid{display:flex;flex-direction:column;gap:12px;padding:0}
-#iyaChallenges [data-open="hedef2027"],#iyaChallenges [data-screen="hedef2027"]{--soft-bg:#e7ebdf;--soft-ink:#475c37;--soft-accent:#798e62;--soft-light:#f5f8ef}
-#iyaChallenges [data-open="ingilizce"],#iyaChallenges [data-screen="ingilizce"]{--soft-bg:#eae5f7;--soft-ink:#59477f;--soft-accent:#8a76b9;--soft-light:#f8f5ff}
-#iyaChallenges [data-open="ders"],#iyaChallenges [data-screen="ders"]{--soft-bg:#e3ecf8;--soft-ink:#3c5b82;--soft-accent:#7396c1;--soft-light:#f5f9ff}
-#iyaChallenges [data-open="yuz"],#iyaChallenges [data-screen="yuz"]{--soft-bg:#f7e6e9;--soft-ink:#8b485d;--soft-accent:#bc8191;--soft-light:#fff6f8}
-#iyaChallenges [data-open="kitap"],#iyaChallenges [data-screen="kitap"]{--soft-bg:#e5eedc;--soft-ink:#4c623a;--soft-accent:#849c6b;--soft-light:#f6f9f1}
-#iyaChallenges [data-open="ev"],#iyaChallenges [data-screen="ev"]{--soft-bg:#f5ebd9;--soft-ink:#795b2e;--soft-accent:#bd985f;--soft-light:#fff9ef}
-#iyaChallenges [data-open="odak"],#iyaChallenges [data-screen="odak"]{--soft-bg:#e7edf3;--soft-ink:#495f76;--soft-accent:#8299ae;--soft-light:#f6f9fc}
-#iyaChallenges .iya-card,#iyaChallenges .iya-card:nth-child(even),#iyaChallenges .iya-card.iya-featured{display:flex;align-items:center;gap:15px;min-height:108px;width:100%;padding:14px;border:1px solid #ffffff80;border-radius:21px;background:var(--soft-bg);color:var(--soft-ink);box-shadow:0 3px 8px #15203005;position:relative;overflow:hidden;isolation:isolate;transition:transform .2s,box-shadow .2s;animation:soft-enter .48s cubic-bezier(.2,.8,.25,1) both;text-align:left}
-#iyaChallenges .iya-card:nth-child(2){animation-delay:.055s}#iyaChallenges .iya-card:nth-child(3){animation-delay:.11s}#iyaChallenges .iya-card:nth-child(4){animation-delay:.165s}#iyaChallenges .iya-card:nth-child(5){animation-delay:.22s}#iyaChallenges .iya-card:nth-child(6){animation-delay:.275s}#iyaChallenges .iya-card:nth-child(7){animation-delay:.33s}
-#iyaChallenges .iya-card::after{content:"";position:absolute;width:65%;height:180%;top:-40%;left:-90%;background:linear-gradient(90deg,transparent,#ffffff60,transparent);transform:skewX(-22deg);pointer-events:none}
-#iyaChallenges .iya-card:active{transform:scale(.978);animation:none}
-#iyaChallenges .iya-card:active::after{animation:soft-sweep .5s ease}
-#iyaChallenges .iya-card .iya-icon,#iyaChallenges .iya-card:nth-child(even) .iya-icon,#iyaChallenges .iya-card.iya-featured .iya-icon{width:72px;height:72px;min-width:72px;display:grid;place-items:center;background:linear-gradient(145deg,#ffffffc9,#ffffff55)!important;border:1px solid #ffffffd9;box-shadow:0 4px 9px #1720300a,inset 0 1px 1px #fff;border-radius:19px;color:var(--soft-ink);overflow:hidden}
-#iyaChallenges .iya-card .iya-icon::before,#iyaChallenges .iya-detail-symbol::before{display:none}
-#iyaChallenges .iya-card .iya-icon svg,#iyaChallenges .iya-card.iya-featured .iya-icon svg{width:60px;height:60px;filter:none;transition:transform .24s cubic-bezier(.2,.7,.2,1)}
-#iyaChallenges .iya-card:active .iya-icon svg{transform:scale(.88) rotate(-5deg)}
-#iyaChallenges .iya-card-title,#iyaChallenges .iya-featured .iya-card-title{font-size:16px;line-height:1.35;letter-spacing:-.25px;font-weight:750;color:var(--soft-ink)}
-#iyaChallenges .iya-card-info{gap:5px;min-width:0}
-#iyaChallenges .iya-meta,#iyaChallenges .iya-featured .iya-meta{font-size:12px;font-weight:550;color:var(--soft-ink);opacity:.83}
-#iyaChallenges .iya-new-label{color:var(--soft-ink);background:#ffffff8c;border:0;border-radius:6px;padding:3px 6px;font-size:9px;letter-spacing:0}
-#iyaChallenges .iya-arrow{display:grid;place-items:center;flex:none;width:35px;height:35px;border-radius:50%;color:var(--soft-ink);background:#ffffffa8;opacity:1;transition:transform .2s,background .2s}
-#iyaChallenges .iya-arrow svg{transform:translateX(-1px)}
-#iyaChallenges .iya-detail-head{padding:13px 53px 6px;color:#222;min-height:80px}
-#iyaChallenges .iya-detail-head h2{font-size:clamp(18px,4.5vw,24px);color:var(--soft-ink)}
-#iyaChallenges .iya-subtitle{color:#686d74;font-size:13px;line-height:1.5}
-#iyaChallenges .iya-detail-symbol,#iyaChallenges [data-screen="hedef2027"] .iya-detail-symbol,#iyaChallenges [data-screen="ders"] .iya-detail-symbol,#iyaChallenges [data-screen="kitap"] .iya-detail-symbol{width:45px;height:45px;min-width:45px;background:var(--soft-bg)!important;border:0;box-shadow:none;border-radius:12px}
-#iyaChallenges .iya-detail-symbol svg{width:38px;height:38px;filter:none}
-#iyaChallenges .iya-back{background:#f3f4f5;border:1px solid #eee;color:#30343a}
-#iyaChallenges .iya-start{background:var(--soft-ink);color:#fff;border:0;box-shadow:none}
-#iyaChallenges .iya-start:active,#iyaChallenges .iya-back:active{transform:scale(.92)}
-#iyaChallenges .iya-timer-wrap{width:218px;height:218px;margin:28px auto}
-#iyaChallenges .iya-timer,#iyaChallenges [data-screen="hedef2027"] .iya-timer{width:218px;height:218px;padding:9px;background:conic-gradient(var(--soft-accent) calc(var(--p)*1%),var(--soft-bg) 0);box-shadow:0 0 0 7px var(--soft-light);transition:--p .45s linear;position:relative}
-#iyaChallenges .iya-timer-inner{background:#fff;color:var(--soft-ink);font-size:48px;letter-spacing:-2px;font-weight:730}
-#iyaChallenges .iya-timer.soft-running:after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--soft-accent);animation:soft-pulse 2s ease-out infinite;pointer-events:none}
-#iyaChallenges .iya-tasks,#iyaChallenges [data-screen="hedef2027"] .iya-tasks{padding:14px;background:var(--soft-light);border:1px solid var(--soft-bg);border-radius:21px}
-#iyaChallenges .iya-task,#iyaChallenges [data-screen="hedef2027"] .iya-task{background:#fff;border:1px solid var(--soft-bg);color:#32353b;border-radius:14px;padding:13px;min-height:65px;transition:background .24s,transform .24s,opacity .24s}
-#iyaChallenges .iya-task.done,#iyaChallenges [data-screen="hedef2027"] .iya-task.done{background:var(--soft-bg);border-color:var(--soft-accent);opacity:.78;animation:soft-check .36s ease both}
-#iyaChallenges .iya-done{background:var(--soft-ink);color:#fff;border-radius:10px;transition:transform .15s}
-#iyaChallenges .iya-done:active{transform:scale(.92)}
-#iyaChallenges .iya-toast{background:#303b2d;color:#fff;box-shadow:0 9px 30px #0002}
-#iyaChallenges .iya-toast.show{animation:soft-toast .35s ease both}
-#iyaChallenges .iya-overlay{background:#17202a65;backdrop-filter:blur(5px)}
-#iyaChallenges .iya-modal{background:#fff;border:0;color:#222;box-shadow:0 18px 50px #17202a26;border-radius:23px}
-#iyaChallenges .iya-overlay.open .iya-modal{animation:soft-check .4s ease both}
-#iyaChallenges .iya-stop{background:#272b31;color:#fff}
-#iyaChallenges button:focus-visible{outline:2px solid #5f6b73;outline-offset:3px}
-#iyaChallenges .soft-burst{position:fixed;width:0;height:0;pointer-events:none;z-index:1000000}
-#iyaChallenges .soft-burst i{position:absolute;width:7px;height:11px;border-radius:2px;animation:soft-confetti .7s cubic-bezier(.12,.6,.3,1) both}
-@keyframes soft-enter{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
-@keyframes soft-sweep{from{left:-90%}to{left:135%}}
-@keyframes soft-pulse{0%{transform:scale(1);opacity:.65}100%{transform:scale(1.13);opacity:0}}
-@keyframes soft-check{0%{transform:scale(.96)}55%{transform:scale(1.018)}100%{transform:scale(1)}}
-@keyframes soft-toast{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
-@keyframes soft-confetti{0%{opacity:1;transform:translate(0,0) rotate(0)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--spin))}}
-@media(hover:hover){#iyaChallenges .iya-card:hover{transform:translateY(-3px);box-shadow:0 9px 22px #26364912;border-color:#ffffffb0}#iyaChallenges .iya-card:hover .iya-icon svg{transform:scale(1.07) rotate(-3deg)}#iyaChallenges .iya-card:hover .iya-arrow{background:#fff;transform:translateX(2px)}}
-@media(min-width:900px){#iyaChallenges .iya-shell{max-width:1100px;padding:36px 36px 48px}#iyaChallenges .iya-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}#iyaChallenges .iya-card.iya-featured{grid-column:1/-1}#iyaChallenges #iyaDetails{max-width:660px}}
-@media(max-width:420px){#iyaChallenges .iya-shell{padding:24px 17px 36px}#iyaChallenges .iya-card,#iyaChallenges .iya-card.iya-featured{padding:12px;gap:11px;min-height:100px}#iyaChallenges .iya-card .iya-icon,#iyaChallenges .iya-card.iya-featured .iya-icon{width:65px;height:65px;min-width:65px;border-radius:17px}#iyaChallenges .iya-card .iya-icon svg,#iyaChallenges .iya-card.iya-featured .iya-icon svg{width:55px;height:55px}#iyaChallenges .iya-card-title,#iyaChallenges .iya-featured .iya-card-title{font-size:15px}#iyaChallenges .iya-arrow{width:31px;height:31px}}
-@media(prefers-reduced-motion:reduce){#iyaChallenges *,#iyaChallenges *::before,#iyaChallenges *::after{animation:none!important;transition:none!important}}
-</style><script src="./iya-programs.js?v=20261207-feedback"></script></body></html>
+</div><script src="./iya-programs.js?v=20261207-feedback"></script></body></html>
