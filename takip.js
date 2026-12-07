@@ -17,6 +17,7 @@
       localStorage.setItem(weightsKey, JSON.stringify(values));
       $('message').textContent = kg === null ? t('Ölçüm silindi.','Measurement removed.') : t('Ölçüm kaydedildi.','Measurement saved.');
       render();
+      if(kg!==null&&!matchMedia('(prefers-reduced-motion:reduce)').matches) $('latest').animate([{opacity:.45,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:320});
     } catch { $('message').textContent=t('Ölçüm saklanamadı.','Could not save changes.'); }
   }
   let period = $('measurement') ? 1 : 0;
@@ -90,7 +91,7 @@
     const now=new Date(today+'T12:00:00'), week=new Date(now);week.setDate(week.getDate()-6);
     const start=[today,localDay(week),today.slice(0,7)+'-01',today.slice(0,4)+'-01-01',dates[0]][period];
     $('range').textContent=start===today?dateLabel(today):dateLabel(start)+' – '+dateLabel(today);
-    const holder=$('periods');holder.setAttribute('aria-label',t('Dönem','Period'));
+    const holder=$('periods');holder.style.setProperty('--selected',period);holder.setAttribute('aria-label',t('Dönem','Period'));
     if(!holder.children.length) periods.forEach((pair,i)=>{
       const btn=el('button');btn.type='button';btn.onclick=()=>{period=i;render()};holder.append(btn);
     });
@@ -131,6 +132,12 @@
     const latest=entries[0];
     renderInsights(today,entries);
     if (!$('measurement')) return;
+    document.querySelector('.needle').style.transform='rotate('+(latest ? (latest[1]%10-5)*12 : -60)+'deg)';
+    document.querySelectorAll('[data-step]').forEach(b=>{
+      const up=b.dataset.step==='1';b.setAttribute('aria-label',up?t('0,1 kg artır','Increase by 0.1 kg'):t('0,1 kg azalt','Decrease by 0.1 kg'));
+      b.onclick=()=>{const input=$('kg');if(!input.value && !latest){input.focus();return;}
+        const base=input.valueAsNumber||latest?.[1]||0;input.value=Math.max(.1,Math.round(base*10+Number(b.dataset.step))/10);};
+    });
     $('date').max=today;
     if(!$('date').value) $('date').value=today;
     $('latest').textContent=latest ? latest[1].toLocaleString(lang)+' kg' : '— kg';
