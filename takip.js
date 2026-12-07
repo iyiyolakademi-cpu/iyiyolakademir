@@ -131,7 +131,7 @@
     const latest=entries[0];
     renderInsights(today,entries);
     if (!$('measurement')) return;
-    document.querySelector('.needle').style.transform='rotate('+(latest ? (latest[1]%10-5)*12 : -60)+'deg)';
+    if(document.querySelector('.needle')) document.querySelector('.needle').style.transform='rotate('+(latest ? (latest[1]%10-5)*12 : -60)+'deg)';
     document.querySelectorAll('[data-step]').forEach(b=>{
       const up=b.dataset.step==='1';b.setAttribute('aria-label',up?t('0,1 kg artır','Increase by 0.1 kg'):t('0,1 kg azalt','Decrease by 0.1 kg'));
       b.onclick=()=>{const input=$('kg');if(!input.value && !latest){input.focus();return;}
