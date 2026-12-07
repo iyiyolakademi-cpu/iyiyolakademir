@@ -8,6 +8,7 @@ function add(d,k){if(typeof d!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(d)||d>toda
 const types={'journey-advice':'advice','journey-book':'book','journey-wheel':'wheel','journey-mood':'mood','journey-test':'test','journey-tree-day':'tree'};
 for(const e of events){if(e&&types[e.type])add(e.day,types[e.type])}
 for(const [d,v] of Object.entries(read('iya-mood-v1',{})||{}))if(v?.mood)add(d,'mood');
+for(const x of read('iya-journal-v1',[])||[])if(Number.isInteger(x?.mood)&&x.mood>=0&&x.mood<5)add(x.date,'mood');
 for(const v of Object.values(read('kisilikArsiviResultsV3',{})||{}))if(v?.date){const d=new Date(v.date);if(!isNaN(d))add(day(d),'test')}
 for(const set of days.values())if(set.has('tree'))for(const k of ['mood','advice','test','book','wheel'])set.add(k);
 let xp=0,leaves=0;const points=set=>{if(!set)return 0;const n=['mood','advice','test','book','wheel'].filter(k=>set.has(k)).length;return 10*n+(n===5?50:0)};
