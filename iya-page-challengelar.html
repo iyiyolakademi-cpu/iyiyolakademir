@@ -1,0 +1,789 @@
+<!doctype html><html lang="tr"><head><script src="./iya-cloud.js?v=20261207-stability"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Challenge’lar | İyi Yol Akademi</title><style>html,body{margin:0;padding:0;min-height:100%;width:100%}body{overflow-x:hidden}body>p:empty{display:none;margin:0}html{scrollbar-width:thin}button,a,input,select,textarea{touch-action:manipulation}</style></head><body><style>
+    html,body{background:#fff;}
+    #iyaChallenges{
+      --blue-1:#4facfe;
+      --blue-2:#00f2fe;
+      --accent:#007BFF;
+      --accent-dark:#0056b3;
+      --ink:#003366;
+      --ink-soft:#004080;
+      --panel:#e0eaff;
+      width:100%;
+      min-height:100vh;
+      margin:0;
+      padding:18px 12px;
+      box-sizing:border-box;
+      font-family:Arial,Helvetica,sans-serif;
+      background:#fff;
+      color:var(--ink);
+    }
+    #iyaChallenges *{box-sizing:border-box}
+    #iyaChallenges button{font:inherit}
+    #iyaChallenges .iya-shell{
+      width:100%;
+      max-width:420px;
+      min-height:680px;
+      margin:0 auto;
+      background:#fff;
+      border-radius:28px;
+      box-shadow:0 18px 38px rgba(0,0,80,.16);
+      overflow:hidden;
+      position:relative;
+    }
+    #iyaChallenges .iya-screen{display:none}
+    #iyaChallenges .iya-screen.active{display:block}
+    #iyaChallenges .iya-home-head{
+      padding:30px 22px 14px;
+      text-align:center;
+    }
+    #iyaChallenges .iya-eyebrow{
+      font-size:11px;
+      font-weight:800;
+      letter-spacing:2px;
+      text-transform:uppercase;
+      color:var(--accent);
+      opacity:.8;
+    }
+    #iyaChallenges h1{
+      margin:7px 0 5px;
+      font-size:28px;
+      color:var(--ink);
+    }
+    #iyaChallenges .iya-home-head p{
+      margin:0;
+      font-size:14px;
+      font-style:italic;
+      color:var(--ink-soft);
+      opacity:.85;
+    }
+    #iyaChallenges .iya-grid{
+      padding:10px 18px 24px;
+      display:flex;
+      flex-direction:column;
+      gap:13px;
+    }
+    #iyaChallenges .iya-card{
+      width:100%;
+      display:flex;
+      align-items:center;
+      gap:13px;
+      position:relative;
+      border:0;
+      border-radius:20px;
+      padding:16px;
+      text-align:left;
+      background:var(--panel);
+      box-shadow:0 6px 16px rgba(0,123,255,.14);
+      cursor:pointer;
+      color:var(--ink);
+    }
+    #iyaChallenges .iya-card:active{transform:scale(.985)}
+    #iyaChallenges .iya-icon{
+      width:52px;
+      height:52px;
+      min-width:52px;
+      border-radius:16px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:24px;
+      color:#fff;
+      box-shadow:0 6px 14px rgba(0,0,0,.12);
+    }
+    #iyaChallenges .iya-card-info{flex:1}
+    #iyaChallenges .iya-card-title{
+      margin:0 0 4px;
+      font-size:17px;
+      font-weight:800;
+    }
+    #iyaChallenges .iya-meta{
+      font-size:13px;
+      font-weight:700;
+      opacity:.7;
+      color:var(--ink-soft);
+    }
+    #iyaChallenges .iya-arrow{
+      font-size:26px;
+      color:var(--accent);
+      opacity:.55;
+    }
+
+    #iyaChallenges .iya-detail-head{
+      position:relative;
+      padding:24px 65px 4px;
+      text-align:center;
+    }
+    #iyaChallenges .iya-detail-head h2{
+      margin:0;
+      font-size:22px;
+    }
+    #iyaChallenges .iya-subtitle{
+      margin:6px 0 0;
+      font-size:13px;
+      line-height:1.35;
+      font-style:italic;
+      color:var(--ink-soft);
+      opacity:.85;
+    }
+    #iyaChallenges .iya-back,
+    #iyaChallenges .iya-start{
+      position:absolute;
+      top:18px;
+      border:0;
+      cursor:pointer;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:900;
+    }
+    #iyaChallenges .iya-back{
+      left:16px;
+      width:42px;
+      height:42px;
+      border-radius:50%;
+      color:var(--accent);
+      background:#f0f4ff;
+      font-size:20px;
+    }
+    #iyaChallenges .iya-start{
+      right:16px;
+      width:48px;
+      height:48px;
+      border-radius:50%;
+      color:#fff;
+      background:var(--accent);
+      box-shadow:0 8px 20px rgba(0,123,255,.45);
+      font-size:18px;
+    }
+    #iyaChallenges .iya-start:disabled{opacity:.55}
+
+    #iyaChallenges .iya-timer-wrap{
+      width:160px;
+      height:160px;
+      margin:24px auto 18px;
+    }
+    #iyaChallenges .iya-timer{
+      --p:0;
+      width:160px;
+      height:160px;
+      border-radius:50%;
+      padding:10px;
+      background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--panel) 0);
+      box-shadow:0 10px 28px rgba(0,123,255,.25);
+    }
+    #iyaChallenges .iya-timer-inner{
+      width:100%;
+      height:100%;
+      border-radius:50%;
+      background:#fff;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:38px;
+      font-weight:900;
+      color:#111;
+    }
+    #iyaChallenges .iya-tasks{
+      padding:20px 18px 24px;
+      background:rgba(224,234,255,.96);
+      border-radius:28px 28px 0 0;
+      min-height:330px;
+    }
+    #iyaChallenges .iya-task{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      background:#fff;
+      border-radius:15px;
+      padding:13px 14px;
+      margin-bottom:11px;
+      box-shadow:0 5px 12px rgba(0,123,255,.12);
+      font-size:14px;
+      font-weight:700;
+    }
+    #iyaChallenges .iya-task.done{
+      background:#cce0ff;
+      text-decoration:line-through;
+      opacity:.75;
+    }
+    #iyaChallenges .iya-done{
+      border:0;
+      border-radius:999px;
+      background:var(--accent);
+      color:#fff;
+      padding:7px 12px;
+      font-size:12px;
+      font-weight:800;
+      cursor:pointer;
+      white-space:nowrap;
+    }
+    #iyaChallenges .iya-done:disabled{opacity:.45}
+
+    #iyaChallenges .iya-toast{
+      position:fixed;
+      left:50%;
+      bottom:24px;
+      transform:translateX(-50%);
+      z-index:999999;
+      display:none;
+      background:var(--accent);
+      color:#fff;
+      border-radius:999px;
+      padding:11px 18px;
+      font-weight:800;
+      box-shadow:0 8px 24px rgba(0,0,0,.22);
+      white-space:nowrap;
+      max-width:90%;
+      text-align:center;
+    }
+    #iyaChallenges .iya-toast.show{display:block}
+
+    #iyaChallenges .iya-overlay{
+      position:absolute;
+      inset:0;
+      z-index:50;
+      display:none;
+      align-items:center;
+      justify-content:center;
+      padding:18px;
+      background:rgba(0,20,60,.38);
+    }
+    #iyaChallenges .iya-overlay.open{display:flex}
+    #iyaChallenges .iya-modal{
+      width:100%;
+      max-width:340px;
+      background:#fff;
+      border-radius:20px;
+      padding:18px;
+      text-align:center;
+      box-shadow:0 18px 50px rgba(0,0,60,.25);
+    }
+    #iyaChallenges .iya-modal h3{margin:3px 0 7px}
+    #iyaChallenges .iya-modal p{
+      margin:0 0 14px;
+      font-size:14px;
+      color:var(--ink-soft);
+    }
+    #iyaChallenges .iya-stop{
+      width:100%;
+      border:0;
+      border-radius:14px;
+      padding:12px;
+      background:#ef4444;
+      color:#fff;
+      font-weight:900;
+      cursor:pointer;
+    }
+
+    @media(max-width:480px){
+      #iyaChallenges{padding:0;min-height:100vh}
+      #iyaChallenges .iya-shell{
+        max-width:none;
+        min-height:100vh;
+        border-radius:0;
+        box-shadow:none;
+      }
+    }
+  
+/* 2027 — Kış ve yeni yıl koleksiyonu */
+html,body{margin:0;padding:0;min-height:100%;background:#101713;color:#fff7e9;overflow-x:hidden}
+#iyaChallenges{--accent:#e5c17e;--accent-dark:#bb9350;--ink:#fff8ee;--ink-soft:#bfcac1;--panel:#24372d;min-height:100vh;min-height:100dvh;padding:0;background:radial-gradient(ellipse at top,#2e4034 0,transparent 48%),#101713;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden;line-height:1.5}
+#iyaChallenges .iya-shell{max-width:540px;min-height:100vh;min-height:100dvh;border:0;border-radius:0;box-shadow:none;background:transparent;padding:0 max(14px,env(safe-area-inset-right,0px)) calc(22px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));overflow:visible}
+#iyaChallenges .iya-winter-bar{display:flex;align-items:center;justify-content:space-between;padding: max(13px,env(safe-area-inset-top,0px)) 2px 12px;gap:10px;color:#e7c98e;font-size:10px;font-weight:800;letter-spacing:1.5px}
+#iyaChallenges .iya-home-head{position:relative;isolation:isolate;overflow:hidden;text-align:left;border:1px solid #68563e;border-radius:24px;padding:25px 20px 23px;margin:0 0 22px;background:radial-gradient(ellipse at right top,#53644a66,transparent 60%),linear-gradient(145deg,#263b30,#19241e 75%)}
+#iyaChallenges .iya-home-head .iya-head-copy{position:relative;z-index:2;max-width:76%}
+#iyaChallenges .iya-eyebrow{color:#f1cf8a;opacity:1;font-size:10px;letter-spacing:1.8px}
+#iyaChallenges h1{font-size:clamp(27px,7vw,36px);line-height:1.12;margin:10px 0;color:#fff9ec;letter-spacing:-1px}
+#iyaChallenges .iya-home-head p{font-style:normal;font-size:13px;line-height:1.55;color:#d0d8cf;opacity:1}
+#iyaChallenges .iya-year{font-size:12px;color:#e8c98c;margin-bottom:4px;font-weight:700}
+#iyaChallenges .iya-tree{position:absolute;right:8px;bottom:0;width:106px;height:150px;z-index:1;opacity:.92;pointer-events:none}
+#iyaChallenges .iya-snow{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+#iyaChallenges .iya-snow i{position:absolute;left:var(--x);top:-10px;color:#fff;font-style:normal;font-size:var(--size);opacity:0;animation:iyaChallengeSnow var(--dur) linear var(--delay) infinite}
+@keyframes iyaChallengeSnow{0%{transform:translate(0,-10px);opacity:0}12%,75%{opacity:.65}100%{transform:translate(20px,210px);opacity:0}}
+#iyaChallenges .iya-list-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 2px 11px;color:#f8f1e6;font-weight:800;font-size:16px}
+#iyaChallenges .iya-list-head small{font-size:11px;color:#a9b9ac;font-weight:600}
+#iyaChallenges .iya-grid{padding:0;gap:10px}
+#iyaChallenges .iya-card{gap:13px;border:1px solid #3b4b3e;border-radius:17px;padding:14px;background:linear-gradient(120deg,#26352b,#1b2921);box-shadow:none;min-height:82px;color:var(--ink)}
+#iyaChallenges .iya-card:nth-child(even){background:linear-gradient(120deg,#352925,#241e1a);border-color:#554037}
+#iyaChallenges .iya-icon{width:48px;height:48px;min-width:48px;border-radius:14px;font-size:23px;box-shadow:none;background:#3e5442!important;border:1px solid #62725c}
+#iyaChallenges .iya-card:nth-child(even) .iya-icon{background:#64352f!important;border-color:#8b5548}
+#iyaChallenges .iya-card-info{min-width:0;display:flex;flex-direction:column;gap:3px}
+#iyaChallenges .iya-card-title{font-size:16px;line-height:1.3;margin:0;color:#fff8ef}
+#iyaChallenges .iya-meta{font-size:12px;color:#c7d0c5;opacity:1;font-weight:500}
+#iyaChallenges .iya-arrow{opacity:1;color:#e5c17e}
+#iyaChallenges .iya-detail-head{padding:15px 53px 5px;min-height:80px}
+#iyaChallenges .iya-detail-head h2{font-size:clamp(17px,5vw,23px);line-height:1.3}
+#iyaChallenges .iya-subtitle{font-style:normal;opacity:1;color:#c2cec3;font-size:12px}
+#iyaChallenges .iya-back,#iyaChallenges .iya-start{top:12px;width:44px;height:44px;border-radius:14px;box-shadow:none}
+#iyaChallenges .iya-back{left:0;background:#27372c;border:1px solid #516052;color:#f1ce8b}
+#iyaChallenges .iya-start{right:0;background:#e5c17e;color:#1b241d}
+#iyaChallenges .iya-timer-wrap{width:174px;height:174px;margin:24px auto}
+#iyaChallenges .iya-timer{width:174px;height:174px;background:conic-gradient(#e7c78a calc(var(--p)*1%),#34483a 0);box-shadow:0 0 30px #d6b26b18;padding:9px}
+#iyaChallenges .iya-timer-inner{background:#19261e;color:#fff4da;font-size:38px;font-variant-numeric:tabular-nums;letter-spacing:-1px}
+#iyaChallenges .iya-tasks{padding:14px;background:#1b2921;border:1px solid #3e4c3f;border-radius:20px;min-height:0}
+#iyaChallenges .iya-task{background:#26362c;border:1px solid #405345;border-radius:13px;padding:11px;box-shadow:none;color:#fff7ec;min-height:62px;font-size:13px;line-height:1.45;font-weight:650}
+#iyaChallenges .iya-task:last-child{margin-bottom:0}
+#iyaChallenges .iya-task>span{min-width:0;overflow-wrap:anywhere}
+#iyaChallenges .iya-task.done{background:#344839;opacity:.75}
+#iyaChallenges .iya-done{flex:none;min-height:42px;background:#e5c17e;color:#19251c;padding:8px 13px;border-radius:11px}
+#iyaChallenges .iya-toast{white-space:normal;width:max-content;bottom:calc(20px + env(safe-area-inset-bottom,0px));background:#e5c17e;color:#1a251c;font-size:13px}
+#iyaChallenges .iya-overlay{position:fixed;background:#090e0bcf;z-index:999990}
+#iyaChallenges .iya-modal{background:#26352b;border:1px solid #8d7550;color:#fff8ee;padding:23px;box-shadow:0 18px 50px #0008}
+#iyaChallenges .iya-stop{background:#9a3739;color:#fff;min-height:46px}
+#iyaChallenges button:focus-visible{outline:2px solid #f5d38e;outline-offset:3px}
+@media(max-width:360px){#iyaChallenges .iya-shell{padding-left:10px;padding-right:10px}#iyaChallenges .iya-home-head{padding:22px 14px}#iyaChallenges .iya-tree{width:88px;right:1px}#iyaChallenges .iya-card{padding:12px;gap:10px}#iyaChallenges .iya-tasks{padding:9px}}
+@media(prefers-reduced-motion:reduce){#iyaChallenges .iya-snow{display:none}#iyaChallenges *{scroll-behavior:auto!important}}
+
+
+/* Yeni challenge'lar — 2027 özel kartı */
+#iyaChallenges .iya-title-row{display:flex;align-items:center;gap:6px 8px;flex-wrap:wrap;min-width:0}
+#iyaChallenges .iya-title-row .iya-card-title{min-width:0;overflow-wrap:anywhere}
+#iyaChallenges .iya-new-label{display:inline-block;flex:none;color:#ffe5a5;background:#47391e;border:1px solid #9b7840;border-radius:6px;padding:2px 7px;font-size:10px;font-weight:800;line-height:1.4;letter-spacing:.15px}
+#iyaChallenges .iya-card.iya-featured{position:relative;isolation:isolate;overflow:hidden;min-height:112px;padding:15px 13px;background:radial-gradient(ellipse at 100% 0%,#b58d4930,transparent 66%),linear-gradient(135deg,#512c31,#291c20 80%);border:1px solid #b99459;box-shadow:0 8px 24px #08080640}
+#iyaChallenges .iya-featured .iya-icon{background:#704039!important;border-color:#b88a58;width:50px;height:50px;min-width:50px}
+#iyaChallenges .iya-featured .iya-card-title{color:#fff5dd;font-size:17px}
+#iyaChallenges .iya-featured .iya-meta{color:#e9d1ad}
+#iyaChallenges .iya-featured-kicker{font-size:9px;font-weight:800;letter-spacing:1.2px;color:#f0cf8e}
+#iyaChallenges [data-screen="hedef2027"] .iya-timer{background:conic-gradient(#f3ce85 calc(var(--p)*1%),#563238 0)}
+#iyaChallenges [data-screen="hedef2027"] .iya-tasks{background:#2e2225;border-color:#77534a}
+#iyaChallenges [data-screen="hedef2027"] .iya-task{background:#392b2d;border-color:#63474a}
+#iyaChallenges [data-screen="hedef2027"] .iya-task.done{background:#344839;border-color:#536c54}
+@media(max-width:360px){#iyaChallenges .iya-featured .iya-card-title{font-size:15px}#iyaChallenges .iya-featured .iya-icon{width:42px;height:42px;min-width:42px}#iyaChallenges .iya-title-row{gap:4px 6px}#iyaChallenges .iya-card-title{font-size:15px}}
+
+#iyaChallenges .iya-icon{display:flex;align-items:center;justify-content:center;color:#f5e8c7}
+#iyaChallenges .iya-icon svg,#iyaChallenges .iya-detail-symbol svg{width:24px;height:24px;display:block;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#iyaChallenges .iya-featured .iya-icon svg{width:26px;height:26px}
+#iyaChallenges .iya-detail-head h2{display:flex;align-items:center;justify-content:center;gap:10px}
+#iyaChallenges .iya-detail-symbol{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;min-width:34px;border-radius:11px;background:#2d3f33;border:1px solid #5f735f;color:#f3d191;box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+#iyaChallenges [data-screen="hedef2027"] .iya-detail-symbol{background:#5b3735;border-color:#ad8657;color:#ffe2aa}
+#iyaChallenges [data-screen="ders"] .iya-detail-symbol,#iyaChallenges [data-screen="kitap"] .iya-detail-symbol{background:#3d2f2d;border-color:#7e5a52}
+@media(max-width:360px){#iyaChallenges .iya-icon svg,#iyaChallenges .iya-detail-symbol svg{width:22px;height:22px}#iyaChallenges .iya-detail-symbol{width:32px;height:32px;min-width:32px}}
+
+
+/* Premium özel vektör ikon ailesi */
+#iyaChallenges .iya-card .iya-icon,#iyaChallenges .iya-detail-symbol{
+  position:relative;isolation:isolate;overflow:hidden;flex:none;
+  background:linear-gradient(145deg,#4c604c,#293c30 85%)!important;
+  border:1px solid #7e8b6b;box-shadow:inset 0 1px 0 #ffffff17,0 4px 9px #0003;
+  width:52px;height:52px;min-width:52px;border-radius:15px;
+}
+#iyaChallenges .iya-card:nth-child(even) .iya-icon{background:linear-gradient(145deg,#67463b,#3d2b28 85%)!important;border-color:#95745c}
+#iyaChallenges .iya-card.iya-featured .iya-icon,#iyaChallenges [data-screen="hedef2027"] .iya-detail-symbol{background:linear-gradient(145deg,#805347,#4d2829 85%)!important;border-color:#c7a471}
+#iyaChallenges .iya-card .iya-icon::before,#iyaChallenges .iya-detail-symbol::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 25% 8%,#fff4c31c,transparent 70%);pointer-events:none;z-index:-1}
+#iyaChallenges .iya-card .iya-icon svg,#iyaChallenges .iya-detail-symbol svg{width:34px;height:34px;stroke:none;fill:none;filter:drop-shadow(0 2px 1px #0003);flex:none}
+#iyaChallenges .iya-card.iya-featured .iya-icon svg{width:36px;height:36px}
+#iyaChallenges .iya-detail-symbol{width:40px;height:40px;min-width:40px;border-radius:12px}
+#iyaChallenges .iya-detail-symbol svg{width:26px;height:26px}
+#iyaChallenges .iya-detail-head h2>span:last-child{min-width:0;overflow-wrap:anywhere}
+@media(max-width:360px){#iyaChallenges .iya-card .iya-icon{width:46px;height:46px;min-width:46px;border-radius:13px}#iyaChallenges .iya-card .iya-icon svg,#iyaChallenges .iya-card.iya-featured .iya-icon svg{width:30px;height:30px}#iyaChallenges .iya-detail-symbol{width:34px;height:34px;min-width:34px}#iyaChallenges .iya-detail-symbol svg{width:24px;height:24px}}
+
+</style>
+<div id="iyaChallenges">
+<div class="iya-shell">
+
+
+<section class="iya-screen active" data-screen="home">
+<div class="iya-home-head"><h1>Challenge’lar</h1></div><div class="iya-list-head">Bugünkü görevler <small>7 challenge</small></div>
+<div class="iya-grid"><button class="iya-card iya-featured" type="button" data-open="hedef2027"><span class="iya-icon" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><ellipse cx="32" cy="55" rx="23" ry="4" fill="#9ca68a" opacity=".24"/><circle cx="29" cy="32" r="23" fill="#a2b18b"/><circle cx="29" cy="32" r="18" fill="#f9fbf3" stroke="#71825b" stroke-width="2"/><circle cx="29" cy="32" r="12" fill="#b7c5a1"/><circle cx="29" cy="32" r="6" fill="#63784e"/><path d="m29 32 23-23" stroke="#344b31" stroke-width="4" stroke-linecap="round"/><path d="m44 17 1-10 9-4 0 8 7 1-8 8z" fill="#586f42"/><path d="M9 12v6m-3-3h6M53 37v6m-3-3h6" stroke="#7c9263" stroke-width="2" stroke-linecap="round"/></svg></span><span class="iya-card-info"><span class="iya-title-row"><span class="iya-card-title">2027 Hedeflerini Belirle</span><span class="iya-new-label">Yeni</span></span><span class="iya-meta">15 dk · 5 görev</span></span><span class="iya-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17"><path d="m9 5 11 7-11 7z" fill="currentColor"/></svg></span></button><button class="iya-card" type="button" data-open="ingilizce"><span class="iya-icon" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><ellipse cx="32" cy="55" rx="23" ry="4" fill="#8e7ab9" opacity=".19"/><path d="M23 23h26a8 8 0 0 1 8 8v11a8 8 0 0 1-8 8h-4v7l-10-7H23a8 8 0 0 1-8-8V31a8 8 0 0 1 8-8Z" fill="#8876bf"/><path d="M11 6h29a8 8 0 0 1 8 8v15a8 8 0 0 1-8 8H23l-12 9v-9a8 8 0 0 1-8-8V14a8 8 0 0 1 8-8Z" fill="#fcfbff" stroke="#7564ab" stroke-width="1.8"/><path d="m14 27 6-15 6 15m-10-5h8m5 5V15h5a4 4 0 0 1 0 8h-5" fill="none" stroke="#6b56a3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 34h11m-9 6h8" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></span><span class="iya-card-info"><span class="iya-title-row"><span class="iya-card-title">İngilizce Öğrenme</span><span class="iya-new-label">Yeni</span></span><span class="iya-meta">20 dk · 5 görev</span></span><span class="iya-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17"><path d="m9 5 11 7-11 7z" fill="currentColor"/></svg></span></button><button class="iya-card" type="button" data-open="ders"><span class="iya-icon" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><ellipse cx="31" cy="56" rx="24" ry="4" fill="#6b91c2" opacity=".18"/><rect x="7" y="8" width="39" height="46" rx="6" fill="#6d97c7"/><rect x="11" y="5" width="35" height="46" rx="5" fill="#f9fcff" stroke="#7295bd" stroke-width="1.5"/><path d="M17 5v46" stroke="#a0b9d9" stroke-width="3"/><path d="M22 15h16M22 22h13M22 29h14M22 36h8" stroke="#8aa6ca" stroke-width="2.5" stroke-linecap="round"/><path d="m36 41 15-26 7 4-15 26-9 6z" fill="#e1ac54" stroke="#ac7a36" stroke-width="1.5" stroke-linejoin="round"/><path d="m51 15 2-4a3 3 0 0 1 4-1l2 1a3 3 0 0 1 1 4l-2 4z" fill="#efb1a7"/><path d="m36 41 7 4-9 6z" fill="#f8ebcd"/><path d="m34 51 4-2-3-2z" fill="#53616d"/></svg></span><span class="iya-card-info"><span class="iya-title-row"><span class="iya-card-title">Ders Çalışma</span><span class="iya-new-label">Yeni</span></span><span class="iya-meta">40 dk · 5 görev</span></span><span class="iya-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17"><path d="m9 5 11 7-11 7z" fill="currentColor"/></svg></span></button><button class="iya-card" type="button" data-open="yuz"><span class="iya-icon" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><ellipse cx="31" cy="55" rx="24" ry="4" fill="#c9909c" opacity=".22"/><rect x="10" y="22" width="25" height="32" rx="8" fill="#c78596"/><rect x="12" y="23" width="19" height="28" rx="6" fill="#e3a9b5"/><rect x="16" y="13" width="13" height="10" rx="2" fill="#fdf1f2"/><path d="M20 9h17v5h-8v4h-9z" fill="#965666"/><rect x="14" y="31" width="17" height="15" rx="4" fill="#fff6f7"/><path d="M22 34c-3 4-4 5-4 7a4 4 0 0 0 8 0c0-2-1-3-4-7z" fill="#bd768a"/><circle cx="46" cy="21" r="7" fill="#fff" opacity=".9"/><circle cx="51" cy="37" r="4" fill="#fff"/><path d="M45 5v10m-5-5h10M46 44v10m-5-5h10" stroke="#b56c80" stroke-width="2.2" stroke-linecap="round"/></svg></span><span class="iya-card-info"><span class="iya-card-title">Yüz Temizliği</span><span class="iya-meta">5 dk</span></span><span class="iya-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17"><path d="m9 5 11 7-11 7z" fill="currentColor"/></svg></span></button><button class="iya-card" type="button" data-open="kitap"><span class="iya-icon" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><ellipse cx="32" cy="54" rx="25" ry="4" fill="#83976a" opacity=".23"/><path d="M5 14q15-5 27 5 12-10 27-5v36q-15-4-27 5Q20 46 5 50Z" fill="#7d9465"/><path d="M6 9q14-3 26 6v34Q19 41 6 45Z" fill="#fffdf5"/><path d="M32 15q12-9 26-6v36q-13-4-26 4Z" fill="#e4ebd7"/><path d="M32 15v34" stroke="#82966d" stroke-width="1.6"/><path d="M12 20q7-1 14 3m-14 4q7-1 14 3m-14 4q7-1 14 3m12-14q7-4 14-3m-14 10q7-4 14-3m-14 10q7-4 14-3" stroke="#99aa86" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M45 10v17l4-4 4 4V9" fill="#ac7754"/></svg></span><span class="iya-card-info"><span class="iya-card-title">Kitap Okuma</span><span class="iya-meta">20 dk</span></span><span class="iya-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17"><path d="m9 5 11 7-11 7z" fill="currentColor"/></svg></span></button><button class="iya-card" type="button" data-open="ev"><span class="iya-icon" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><ellipse cx="32" cy="55" rx="24" ry="4" fill="#ba9a64" opacity=".2"/><path d="M5 29 30 8l25 21v24H5Z" fill="#e4c58d"/><path d="m2 28 28-24 29 24" fill="none" stroke="#a17a42" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="12" y="31" width="15" height="13" rx="2" fill="#fff8e8"/><path d="M19.5 31v13M12 37.5h15" stroke="#b28e58" stroke-width="1.4"/><rect x="35" y="32" width="12" height="21" rx="3" fill="#b28e58"/><path d="m45 44 13-26" stroke="#8d673c" stroke-width="4" stroke-linecap="round"/><path d="m41 40 12 6-5 13-16-8z" fill="#c49a59" stroke="#986f3b" stroke-width="1.5"/><path d="m39 46-3 6m8-4-3 7" stroke="#f8e4bf" stroke-width="1.6" stroke-linecap="round"/><path d="M54 5v8m-4-4h8" stroke="#b28e58" stroke-width="2" stroke-linecap="round"/></svg></span><span class="iya-card-info"><span class="iya-card-title">Ev Temizliği</span><span class="iya-meta">20 dk</span></span><span class="iya-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17"><path d="m9 5 11 7-11 7z" fill="currentColor"/></svg></span></button><button class="iya-card" type="button" data-open="odak"><span class="iya-icon" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><ellipse cx="32" cy="56" rx="23" ry="4" fill="#869bb0" opacity=".2"/><rect x="7" y="7" width="50" height="50" rx="14" fill="#aebdcd"/><rect x="11" y="10" width="42" height="42" rx="11" fill="#f9fbfd" stroke="#7d91a5" stroke-width="1.5"/><path d="M20 26v-6h6m12 0h6v6m0 12v6h-6m-12 0h-6v-6" stroke="#60788f" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="32" r="9" fill="#c8d5e1"/><circle cx="32" cy="32" r="4.5" fill="#526b83"/><path d="M32 14v3m0 30v3M14 32h3m30 0h3" stroke="#849bb0" stroke-width="2" stroke-linecap="round"/></svg></span><span class="iya-card-info"><span class="iya-card-title">Odaklanma</span><span class="iya-meta">25 dk</span></span><span class="iya-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17"><path d="m9 5 11 7-11 7z" fill="currentColor"/></svg></span></button></div>
+</section>
+<div id="iyaDetails"></div>
+<div class="iya-overlay" id="iyaOverlay">
+<div class="iya-modal">
+<h3>Rutin tamamlandı 🎉</h3>
+<p>Süre bitti. Dilersen sesi kapatabilirsin.</p>
+<button class="iya-stop" type="button" id="iyaStopSound">Sesi Kapat</button></div>
+</div>
+</div>
+<div class="iya-toast" id="iyaToast">Tüm görevler tamamlandı! 💪</div>
+<script>
+  (function(){
+    var root = document.getElementById('iyaChallenges');
+    if(!root) return;
+
+    var DATA = {
+      hedef2027:{"icon": "hedef2027", "title": "2027 Hedeflerini Belirle", "subtitle": "Yeni yıla güçlü bir başlangıç yap; hedeflerini somut adımlara dönüştür.", "seconds": 900, "tasks": ["Geçen yıl yaptıklarını değerlendir.", "2027 için en büyük 3 hedefini yaz.", "Bırakmak istediğin alışkanlıkları belirle.", "Kazanmak istediğin alışkanlıkları yaz.", "Hedeflerin için ilk adımını belirle."]},
+      ingilizce:{"icon": "ingilizce", "title": "İngilizce Öğrenme", "subtitle": "Her gün küçük adımlarla İngilizceni geliştir.", "seconds": 1200, "tasks": ["10 yeni kelime öğren.", "Kelimelerin telaffuzlarını dinle.", "Öğrendiğin kelimelerle cümle kur.", "Kısa bir İngilizce metin oku.", "Öğrendiklerini tekrar et."]},
+      ders:{"icon": "ders", "title": "Ders Çalışma", "subtitle": "Bir konuya odaklan, öğrendiklerini pekiştir.", "seconds": 2400, "tasks": ["Çalışma masanı hazırla.", "Çalışacağın konuyu belirle.", "Konu tekrarı yap.", "Soru çöz.", "Yanlışlarını kontrol et."]},
+      yuz:{
+        icon:'yuz', title:'Yüz Temizliği',
+        subtitle:'Adım adım yüz bakımını uygula ve her zaman temiz kal.',
+        seconds:300,
+        tasks:['Temizleyici jel veya köpük','Peeling','Tonik','Serum','Nemlendirici']
+      },
+      kitap:{
+        icon:'kitap', title:'Kitap Okuma',
+        subtitle:'Ekranı bırak, birkaç sayfa oku, kendine zaman ayır.',
+        seconds:1200,
+        tasks:['Telefonu sessize al','Kitabı ve işaretçiyi hazırla','En az 10 sayfa oku','Aklında kalanları not al']
+      },
+      ev:{
+        icon:'ev', title:'Ev Temizliği',
+        subtitle:'Hızlı bir tur ile evini toparla, ferahla.',
+        seconds:1200,
+        tasks:['Ortalığı topla','Toz al','Süpür / elektrikli süpürge çek','Yerleri sil','Çöpü çıkar']
+      },
+      odak:{
+        icon:'odak', title:'Odaklanma',
+        subtitle:'Tek bir işe kilitlen, dikkat dağıtıcıları kapat.',
+        seconds:1500,
+        tasks:['Telefonu başka odaya koy / sessize al','Bugünkü tek hedefi yaz','25 dakika kesintisiz çalış','Bitirince kısa bir mola ver']
+      }
+    };
+
+    var languageKey='iya-language';
+    var translations=Object.freeze({"Challenge’lar":"Challenges","YENİ YIL · YENİ HEDEFLER":"NEW YEAR · NEW GOALS","Bir challenge seç, süreni başlat, ertelemeden hallet!":"Choose a challenge, start the timer and get it done!","Bugünkü görevler":"Today's tasks","7 challenge":"7 challenges","2027 YILBAŞINA ÖZEL":"2027 NEW YEAR SPECIAL","Yeni":"New","15 dk · 5 görev":"15 min · 5 tasks","20 dk · 5 görev":"20 min · 5 tasks","40 dk · 5 görev":"40 min · 5 tasks","5 dk":"5 min","20 dk":"20 min","25 dk":"25 min","2027 Hedeflerini Belirle":"Set Your 2027 Goals","Yeni yıla güçlü bir başlangıç yap; hedeflerini somut adımlara dönüştür.":"Start the new year strong by turning your goals into concrete steps.","Geçen yıl yaptıklarını değerlendir.":"Reflect on what you accomplished last year.","2027 için en büyük 3 hedefini yaz.":"Write down your three biggest goals for 2027.","Bırakmak istediğin alışkanlıkları belirle.":"Identify the habits you want to break.","Kazanmak istediğin alışkanlıkları yaz.":"Write down the habits you want to build.","Hedeflerin için ilk adımını belirle.":"Identify the first step toward your goals.","İngilizce Öğrenme":"Learn English","Her gün küçük adımlarla İngilizceni geliştir.":"Improve your English in small steps every day.","10 yeni kelime öğren.":"Learn 10 new words.","Kelimelerin telaffuzlarını dinle.":"Listen to how the words are pronounced.","Öğrendiğin kelimelerle cümle kur.":"Make sentences using the words you learned.","Kısa bir İngilizce metin oku.":"Read a short English text.","Öğrendiklerini tekrar et.":"Review what you learned.","Ders Çalışma":"Study Session","Bir konuya odaklan, öğrendiklerini pekiştir.":"Focus on one subject and reinforce what you have learned.","Çalışma masanı hazırla.":"Prepare your study space.","Çalışacağın konuyu belirle.":"Choose the topic you will study.","Konu tekrarı yap.":"Review the topic.","Soru çöz.":"Answer practice questions.","Yanlışlarını kontrol et.":"Review your mistakes.","Yüz Temizliği":"Facial Cleansing","Adım adım yüz bakımını uygula ve her zaman temiz kal.":"Follow your facial care routine step by step.","Temizleyici jel veya köpük":"Cleansing gel or foam","Peeling":"Exfoliation","Tonik":"Toner","Serum":"Serum","Nemlendirici":"Moisturizer","Kitap Okuma":"Book Reading","Ekranı bırak, birkaç sayfa oku, kendine zaman ayır.":"Step away from the screen, read a few pages and make time for yourself.","Telefonu sessize al":"Silence your phone","Kitabı ve işaretçiyi hazırla":"Prepare your book and bookmark","En az 10 sayfa oku":"Read at least 10 pages","Aklında kalanları not al":"Write down what stood out to you","Ev Temizliği":"Home Cleaning","Hızlı bir tur ile evini toparla, ferahla.":"Refresh your home with a quick cleaning session.","Ortalığı topla":"Tidy up","Toz al":"Dust surfaces","Süpür / elektrikli süpürge çek":"Sweep or vacuum","Yerleri sil":"Mop the floors","Çöpü çıkar":"Take out the trash","Odaklanma":"Focus Session","Tek bir işe kilitlen, dikkat dağıtıcıları kapat.":"Focus on one task and remove distractions.","Telefonu başka odaya koy / sessize al":"Put your phone in another room or silence it","Bugünkü tek hedefi yaz":"Write down your one goal for today","25 dakika kesintisiz çalış":"Work without interruptions for 25 minutes","Bitirince kısa bir mola ver":"Take a short break when you finish","Rutin tamamlandı 🎉":"Routine complete 🎉","Süre bitti. Dilersen sesi kapatabilirsin.":"Time is up. You can turn off the sound now.","Sesi Kapat":"Stop Sound","Tüm görevler tamamlandı! 💪":"All tasks completed! 💪","Bitti":"Done","Geri":"Back","Başlat":"Start","Sayaç çalışıyor":"Timer running","Tamamlandı":"Completed","Jingle Bells müziğini başlat":"Play Jingle Bells","Jingle Bells müziğini aç":"Play Jingle Bells","Jingle Bells müziğini kapat":"Pause Jingle Bells","Müziği başlat":"Play music","Müziği aç":"Play music","Müziği kapat":"Pause music","Challenge’lar | İyi Yol Akademi":"Challenges | İyi Yol Akademi"});
+    function initialLanguage(){
+      try{var parentLang=window.parent!==window&&window.parent.IYALanguage&&window.parent.IYALanguage.get();if(parentLang==='tr'||parentLang==='en')return parentLang;}catch(e){}
+      try{var saved=localStorage.getItem(languageKey);if(saved==='tr'||saved==='en')return saved;}catch(e){}
+      return /^en(?:-|$)/i.test(navigator.language||'')?'en':'tr';
+    }
+    var language=initialLanguage(), staticText=[];
+    function t(value){return language==='en'&&Object.prototype.hasOwnProperty.call(translations,value)?translations[value]:value;}
+    function collectText(){
+      var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),node;
+      while((node=walker.nextNode())){
+        var source=node.nodeValue,key=source.trim();
+        if(node.parentElement&&!node.parentElement.closest('script,style,svg,[data-time],[data-start]')&&Object.prototype.hasOwnProperty.call(translations,key))staticText.push({node:node,source:source,key:key});
+      }
+    }
+    function syncStart(id){
+      var st=state[id],btn=root.querySelector('[data-start="'+id+'"]');
+      var circle=root.querySelector('[data-circle="'+id+'"]');if(circle)circle.classList.toggle('soft-running',st.running);
+      if(btn){var label=t(st.done===st.totalTasks?'Tamamlandı':st.running?'Sayaç çalışıyor':'Başlat');btn.setAttribute('aria-label',label);btn.title=label;}
+    }
+    function refreshLanguage(){
+      document.documentElement.lang=language;
+      document.title=t('Challenge’lar | İyi Yol Akademi');
+      staticText.forEach(function(item){item.node.nodeValue=item.source.replace(item.key,function(){return t(item.key);});});
+      Object.keys(state).forEach(syncStart);
+      root.querySelectorAll('[data-back]').forEach(function(b){b.setAttribute('aria-label',t('Geri'));b.title=t('Geri');});
+      root.querySelectorAll('[data-done]').forEach(function(b){b.setAttribute('aria-label',t(b.disabled?'Tamamlandı':'Bitti'));});
+    }
+    function changeLanguage(code){if((code!=='tr'&&code!=='en')||code===language)return;language=code;refreshLanguage();}
+    window.IYAChallengeLanguage=Object.freeze({t:t,get:function(){return language;}});
+    var state = {};
+    var progressKey='iya-challenge-progress-v1';
+    var savedProgress={};try{savedProgress=JSON.parse(localStorage.getItem(progressKey)||'{}')||{}}catch(e){}
+    function saveProgress(id){var st=state[id];if(!st)return;var completed=Array.from(root.querySelectorAll('[data-done="'+id+'"]')).filter(function(b){return b.disabled}).map(function(b){return Number(b.dataset.index)});savedProgress[id]={completed:completed,left:st.left,updatedAt:new Date().toISOString()};try{localStorage.setItem(progressKey,JSON.stringify(savedProgress))}catch(e){}showProgress(id)}
+    function showProgress(id){var st=state[id],card=root.querySelector('[data-open="'+id+'"]');if(!card)return;var label=card.querySelector('.iya-saved-progress');if(!label){label=document.createElement('small');label.className='iya-saved-progress';label.style.cssText='display:block;font-size:11px;margin-top:5px;opacity:.8';(card.querySelector('.iya-card-title')||card).appendChild(label)}label.textContent=st.done+' / '+st.totalTasks+' · '+Math.round(st.done/st.totalTasks*100)+'%'}
+    function restoreProgress(){Object.keys(state).forEach(function(id){var st=state[id],p=savedProgress[id];if(p&&Array.isArray(p.completed)){var indices=new Set(p.completed.filter(function(i){return Number.isInteger(i)&&i>=0&&i<st.totalTasks}));indices.forEach(function(i){var b=root.querySelector('[data-done="'+id+'"][data-index="'+i+'"]');if(b){b.disabled=true;b.closest('[data-task]').classList.add('done')}});st.done=indices.size;if(Number.isFinite(p.left))st.left=Math.max(0,Math.min(st.total,Math.floor(p.left)));renderTimer(id);if(st.done===st.totalTasks){var b=root.querySelector('[data-start="'+id+'"]');if(b){b.disabled=true;b.textContent='✓'}}syncStart(id)}showProgress(id)})}
+    
+    var details = root.querySelector('#iyaDetails');
+    var overlay = root.querySelector('#iyaOverlay');
+    var toast = root.querySelector('#iyaToast');
+    var audioCtx=null;
+    var activeNodes=[];
+    var chimeLoopTimer=null;
+
+    function fmt(n){
+      var m=Math.floor(n/60), s=n%60;
+      return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+    }
+
+    function tickSound(){
+      try{
+        var C=window.AudioContext||window.webkitAudioContext;
+        if(!C) return;
+        audioCtx=audioCtx||new C();
+        if(audioCtx.state==='suspended') audioCtx.resume();
+
+        var o=audioCtx.createOscillator();
+        var g=audioCtx.createGain();
+
+        o.type='sine';
+        o.frequency.setValueAtTime(1050,audioCtx.currentTime);
+        o.frequency.exponentialRampToValueAtTime(1350,audioCtx.currentTime+0.045);
+
+        g.gain.setValueAtTime(0.0001,audioCtx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.09,audioCtx.currentTime+0.006);
+        g.gain.exponentialRampToValueAtTime(0.0001,audioCtx.currentTime+0.075);
+
+        o.connect(g);
+        g.connect(audioCtx.destination);
+        o.start(audioCtx.currentTime);
+        o.stop(audioCtx.currentTime+0.08);
+      }catch(e){}
+    }
+
+    function stopSound(){
+      if(chimeLoopTimer){ clearTimeout(chimeLoopTimer); chimeLoopTimer=null; }
+      activeNodes.forEach(function(o){
+        try{ o.stop(); o.disconnect(); }catch(e){}
+      });
+      activeNodes=[];
+      overlay.classList.remove('open');
+    }
+
+    // Güzel, klasik "cın cın" çalar saat / bildirim çanı sesi:
+    // dört nota, hafif inharmonik üst tonla çan gibi çınlayan bir ezgi.
+    // Kullanıcı "Sesi Kapat"a basana kadar döngü halinde tekrar çalar.
+    function playChimeOnce(){
+      try{
+        var C=window.AudioContext||window.webkitAudioContext;
+        if(!C) return;
+        audioCtx=audioCtx||new C();
+        if(audioCtx.state==='suspended') audioCtx.resume();
+
+        var notes=[987.77, 1318.51, 1567.98, 1975.53]; // B5, E6, G6, B6 - parlak, çan benzeri çınlama
+        notes.forEach(function(freq, i){
+          var start = audioCtx.currentTime + i*0.16;
+          var dur = 0.95;
+
+          var fundamental = audioCtx.createOscillator();
+          var overtone = audioCtx.createOscillator();
+          var overtoneGain = audioCtx.createGain();
+          var mainGain = audioCtx.createGain();
+
+          fundamental.type='sine';
+          overtone.type='sine';
+          fundamental.frequency.value = freq;
+          overtone.frequency.value = freq*2.756; // çan benzeri inharmonik üst ton
+
+          overtoneGain.gain.value = 0.22;
+          overtone.connect(overtoneGain);
+          overtoneGain.connect(mainGain);
+          fundamental.connect(mainGain);
+          mainGain.connect(audioCtx.destination);
+
+          mainGain.gain.setValueAtTime(0.0001, start);
+          mainGain.gain.exponentialRampToValueAtTime(0.28, start+0.012);
+          mainGain.gain.exponentialRampToValueAtTime(0.0001, start+dur);
+
+          fundamental.start(start);
+          overtone.start(start);
+          fundamental.stop(start+dur+0.05);
+          overtone.stop(start+dur+0.05);
+
+          activeNodes.push(fundamental, overtone);
+        });
+      }catch(e){}
+    }
+
+    function beep(){
+      stopSound();
+      overlay.classList.add('open');
+      playChimeOnce();
+      var sequenceLength = 4*160 + 950 + 300; // 4 nota arası gecikme + son notanın süresi + tekrar öncesi boşluk
+      chimeLoopTimer = setTimeout(function loop(){
+        activeNodes=[];
+        playChimeOnce();
+        chimeLoopTimer = setTimeout(loop, sequenceLength);
+      }, sequenceLength);
+    }
+
+    function showHome(){
+      Array.prototype.forEach.call(root.querySelectorAll('.iya-screen'),function(s){
+        s.classList.remove('active');
+      });
+      root.querySelector('[data-screen="home"]').classList.add('active');
+      window.scrollTo(0,0);
+    }
+
+    function openScreen(id){
+      Array.prototype.forEach.call(root.querySelectorAll('.iya-screen'),function(s){
+        s.classList.remove('active');
+      });
+      var screen=root.querySelector('[data-screen="'+id+'"]');
+      if(screen){screen.classList.add('active');window.scrollTo(0,0);}
+    }
+
+    function finish(id){
+      var st=state[id];
+      parent.IYAActivity?.log('challenge',id,st.total);
+      if(st.timer) clearInterval(st.timer);
+      st.timer=null;
+      st.running=false;
+      var btn=root.querySelector('[data-start="'+id+'"]');
+      if(btn){btn.disabled=false;btn.textContent='▶';}
+      syncStart(id);
+      saveProgress(id);
+      beep();
+    }
+
+    function startTimer(id){
+      var st=state[id];
+      if(st.running) return;
+      if(st.left<=0){st.left=st.total;renderTimer(id);}
+      try{var C=window.AudioContext||window.webkitAudioContext;if(C){audioCtx=audioCtx||new C();if(audioCtx.state==='suspended')audioCtx.resume().catch(function(){});}}catch(e){}
+      st.running=true;
+      saveProgress(id);
+
+      var btn=root.querySelector('[data-start="'+id+'"]');
+      if(btn){btn.disabled=true;btn.textContent='⏳';}
+      syncStart(id);
+
+      st.timer=setInterval(function(){
+        st.left--;
+        if(st.left<0) st.left=0;
+        renderTimer(id);
+        if(st.left%15===0)saveProgress(id);
+        if(st.left<=0) finish(id);
+      },1000);
+    }
+
+    function renderTimer(id){
+      var st=state[id];
+      var t=root.querySelector('[data-time="'+id+'"]');
+      var c=root.querySelector('[data-circle="'+id+'"]');
+      if(t)t.textContent=fmt(st.left);
+      if(c)c.style.setProperty('--p',((st.total-st.left)/st.total)*100);
+    }
+
+    function iconMarkup(name){var icons={"hedef2027":"<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><ellipse cx=\"32\" cy=\"55\" rx=\"23\" ry=\"4\" fill=\"#9ca68a\" opacity=\".24\"/><circle cx=\"29\" cy=\"32\" r=\"23\" fill=\"#a2b18b\"/><circle cx=\"29\" cy=\"32\" r=\"18\" fill=\"#f9fbf3\" stroke=\"#71825b\" stroke-width=\"2\"/><circle cx=\"29\" cy=\"32\" r=\"12\" fill=\"#b7c5a1\"/><circle cx=\"29\" cy=\"32\" r=\"6\" fill=\"#63784e\"/><path d=\"m29 32 23-23\" stroke=\"#344b31\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"m44 17 1-10 9-4 0 8 7 1-8 8z\" fill=\"#586f42\"/><path d=\"M9 12v6m-3-3h6M53 37v6m-3-3h6\" stroke=\"#7c9263\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>","ingilizce":"<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><ellipse cx=\"32\" cy=\"55\" rx=\"23\" ry=\"4\" fill=\"#8e7ab9\" opacity=\".19\"/><path d=\"M23 23h26a8 8 0 0 1 8 8v11a8 8 0 0 1-8 8h-4v7l-10-7H23a8 8 0 0 1-8-8V31a8 8 0 0 1 8-8Z\" fill=\"#8876bf\"/><path d=\"M11 6h29a8 8 0 0 1 8 8v15a8 8 0 0 1-8 8H23l-12 9v-9a8 8 0 0 1-8-8V14a8 8 0 0 1 8-8Z\" fill=\"#fcfbff\" stroke=\"#7564ab\" stroke-width=\"1.8\"/><path d=\"m14 27 6-15 6 15m-10-5h8m5 5V15h5a4 4 0 0 1 0 8h-5\" fill=\"none\" stroke=\"#6b56a3\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M38 34h11m-9 6h8\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></svg>","ders":"<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><ellipse cx=\"31\" cy=\"56\" rx=\"24\" ry=\"4\" fill=\"#6b91c2\" opacity=\".18\"/><rect x=\"7\" y=\"8\" width=\"39\" height=\"46\" rx=\"6\" fill=\"#6d97c7\"/><rect x=\"11\" y=\"5\" width=\"35\" height=\"46\" rx=\"5\" fill=\"#f9fcff\" stroke=\"#7295bd\" stroke-width=\"1.5\"/><path d=\"M17 5v46\" stroke=\"#a0b9d9\" stroke-width=\"3\"/><path d=\"M22 15h16M22 22h13M22 29h14M22 36h8\" stroke=\"#8aa6ca\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"m36 41 15-26 7 4-15 26-9 6z\" fill=\"#e1ac54\" stroke=\"#ac7a36\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"m51 15 2-4a3 3 0 0 1 4-1l2 1a3 3 0 0 1 1 4l-2 4z\" fill=\"#efb1a7\"/><path d=\"m36 41 7 4-9 6z\" fill=\"#f8ebcd\"/><path d=\"m34 51 4-2-3-2z\" fill=\"#53616d\"/></svg>","yuz":"<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><ellipse cx=\"31\" cy=\"55\" rx=\"24\" ry=\"4\" fill=\"#c9909c\" opacity=\".22\"/><rect x=\"10\" y=\"22\" width=\"25\" height=\"32\" rx=\"8\" fill=\"#c78596\"/><rect x=\"12\" y=\"23\" width=\"19\" height=\"28\" rx=\"6\" fill=\"#e3a9b5\"/><rect x=\"16\" y=\"13\" width=\"13\" height=\"10\" rx=\"2\" fill=\"#fdf1f2\"/><path d=\"M20 9h17v5h-8v4h-9z\" fill=\"#965666\"/><rect x=\"14\" y=\"31\" width=\"17\" height=\"15\" rx=\"4\" fill=\"#fff6f7\"/><path d=\"M22 34c-3 4-4 5-4 7a4 4 0 0 0 8 0c0-2-1-3-4-7z\" fill=\"#bd768a\"/><circle cx=\"46\" cy=\"21\" r=\"7\" fill=\"#fff\" opacity=\".9\"/><circle cx=\"51\" cy=\"37\" r=\"4\" fill=\"#fff\"/><path d=\"M45 5v10m-5-5h10M46 44v10m-5-5h10\" stroke=\"#b56c80\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>","kitap":"<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><ellipse cx=\"32\" cy=\"54\" rx=\"25\" ry=\"4\" fill=\"#83976a\" opacity=\".23\"/><path d=\"M5 14q15-5 27 5 12-10 27-5v36q-15-4-27 5Q20 46 5 50Z\" fill=\"#7d9465\"/><path d=\"M6 9q14-3 26 6v34Q19 41 6 45Z\" fill=\"#fffdf5\"/><path d=\"M32 15q12-9 26-6v36q-13-4-26 4Z\" fill=\"#e4ebd7\"/><path d=\"M32 15v34\" stroke=\"#82966d\" stroke-width=\"1.6\"/><path d=\"M12 20q7-1 14 3m-14 4q7-1 14 3m-14 4q7-1 14 3m12-14q7-4 14-3m-14 10q7-4 14-3m-14 10q7-4 14-3\" stroke=\"#99aa86\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M45 10v17l4-4 4 4V9\" fill=\"#ac7754\"/></svg>","ev":"<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><ellipse cx=\"32\" cy=\"55\" rx=\"24\" ry=\"4\" fill=\"#ba9a64\" opacity=\".2\"/><path d=\"M5 29 30 8l25 21v24H5Z\" fill=\"#e4c58d\"/><path d=\"m2 28 28-24 29 24\" fill=\"none\" stroke=\"#a17a42\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"12\" y=\"31\" width=\"15\" height=\"13\" rx=\"2\" fill=\"#fff8e8\"/><path d=\"M19.5 31v13M12 37.5h15\" stroke=\"#b28e58\" stroke-width=\"1.4\"/><rect x=\"35\" y=\"32\" width=\"12\" height=\"21\" rx=\"3\" fill=\"#b28e58\"/><path d=\"m45 44 13-26\" stroke=\"#8d673c\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"m41 40 12 6-5 13-16-8z\" fill=\"#c49a59\" stroke=\"#986f3b\" stroke-width=\"1.5\"/><path d=\"m39 46-3 6m8-4-3 7\" stroke=\"#f8e4bf\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M54 5v8m-4-4h8\" stroke=\"#b28e58\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>","odak":"<svg viewBox=\"0 0 64 64\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><ellipse cx=\"32\" cy=\"56\" rx=\"23\" ry=\"4\" fill=\"#869bb0\" opacity=\".2\"/><rect x=\"7\" y=\"7\" width=\"50\" height=\"50\" rx=\"14\" fill=\"#aebdcd\"/><rect x=\"11\" y=\"10\" width=\"42\" height=\"42\" rx=\"11\" fill=\"#f9fbfd\" stroke=\"#7d91a5\" stroke-width=\"1.5\"/><path d=\"M20 26v-6h6m12 0h6v6m0 12v6h-6m-12 0h-6v-6\" stroke=\"#60788f\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"32\" cy=\"32\" r=\"9\" fill=\"#c8d5e1\"/><circle cx=\"32\" cy=\"32\" r=\"4.5\" fill=\"#526b83\"/><path d=\"M32 14v3m0 30v3M14 32h3m30 0h3\" stroke=\"#849bb0\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"};return icons[name]||icons.odak;}
+
+    Object.keys(DATA).forEach(function(id){
+      var ch=DATA[id];
+      state[id]={total:ch.seconds,left:ch.seconds,done:0,totalTasks:ch.tasks.length,running:false,timer:null};
+
+      var sec=document.createElement('section');
+      sec.className='iya-screen';
+      sec.setAttribute('data-screen',id);
+
+      var taskHtml='';
+      ch.tasks.forEach(function(task,i){
+        taskHtml+='<div class="iya-task" data-task="'+id+'-'+i+'"><span>'+task+'</span><button class="iya-done" type="button" data-done="'+id+'" data-index="'+i+'">Bitti</button></div>';
+      });
+
+      sec.innerHTML=
+        '<div class="iya-detail-head">'+
+          '<button class="iya-back" type="button" data-back>←</button>'+
+          '<h2><span class="iya-detail-symbol" aria-hidden="true">'+iconMarkup(ch.icon)+'</span><span>'+ch.title+'</span></h2>'+
+          '<p class="iya-subtitle">'+ch.subtitle+'</p>'+
+          '<button class="iya-start" type="button" data-start="'+id+'">▶</button>'+
+        '</div>'+
+        '<div class="iya-timer-wrap">'+
+          '<div class="iya-timer" data-circle="'+id+'"><div class="iya-timer-inner" data-time="'+id+'">'+fmt(ch.seconds)+'</div></div>'+
+        '</div>'+
+        '<div class="iya-tasks">'+taskHtml+'</div>';
+
+      details.appendChild(sec);
+    });
+
+    restoreProgress();
+    window.addEventListener('pagehide',function(){Object.keys(state).forEach(function(id){if(state[id].running)saveProgress(id)})});
+    function softCelebrate(anchor,large){if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var rect=anchor.getBoundingClientRect(),layer=document.createElement('div');layer.className='soft-burst';layer.style.left=(rect.left+rect.width/2)+'px';layer.style.top=(rect.top+rect.height/2)+'px';var colors=['#8876bf','#7295bd','#c78596','#7d9465','#d1a357'];var n=large?26:9;for(var i=0;i<n;i++){var dot=document.createElement('i'),angle=i/n*Math.PI*2,dist=(large?85:32)+(i%4)*12;dot.style.setProperty('--dx',Math.cos(angle)*dist+'px');dot.style.setProperty('--dy',Math.sin(angle)*dist+'px');dot.style.setProperty('--spin',(i%2?1:-1)*(90+i*17)+'deg');dot.style.background=colors[i%colors.length];dot.style.animationDelay=(i%4*22)+'ms';layer.appendChild(dot)}root.appendChild(layer);setTimeout(function(){layer.remove()},950);}
+    root.addEventListener('click',function(e){
+      var open=e.target.closest('[data-open]');
+      if(open){openScreen(open.getAttribute('data-open'));return;}
+
+      var back=e.target.closest('[data-back]');
+      if(back){showHome();return;}
+
+      var start=e.target.closest('[data-start]');
+      if(start){startTimer(start.getAttribute('data-start'));return;}
+
+      var done=e.target.closest('[data-done]');
+      if(done && !done.disabled){
+        var id=done.getAttribute('data-done');
+        var idx=done.getAttribute('data-index');
+        var task=root.querySelector('[data-task="'+id+'-'+idx+'"]');
+        if(task && !task.classList.contains('done')){
+          task.classList.add('done');softCelebrate(done,false);
+          tickSound();
+          done.disabled=true;
+          done.setAttribute('aria-label',t('Tamamlandı'));
+          state[id].done++;
+          saveProgress(id);
+
+          if(state[id].done===state[id].totalTasks){
+            if(state[id].timer) clearInterval(state[id].timer);
+            state[id].timer=null;
+            state[id].running=false;
+            var sb=root.querySelector('[data-start="'+id+'"]');
+            if(sb){sb.disabled=true;sb.textContent='✓';}
+            syncStart(id);
+            toast.classList.add('show');softCelebrate(task,true);
+            setTimeout(function(){toast.classList.remove('show');},3000);
+          }
+        }
+      }
+    });
+
+    root.querySelector('#iyaStopSound').addEventListener('click',stopSound);
+    overlay.addEventListener('click',function(e){if(e.target===overlay)stopSound();});
+    collectText();refreshLanguage();
+    window.addEventListener('iya-language-change',function(e){changeLanguage(e.detail&&e.detail.language);});
+    window.addEventListener('storage',function(e){if(e.key===languageKey)changeLanguage(e.newValue);});
+    window.addEventListener('pageshow',function(){try{var parentLang=window.parent!==window&&window.parent.IYALanguage&&window.parent.IYALanguage.get();if(parentLang)changeLanguage(parentLang);}catch(e){}});
+  })();
+  </script>
+
+</div><style id="iya-desktop-responsive">@media (min-width: 900px) and (hover: hover) and (pointer: fine){
+#iyaChallenges .iya-shell{max-width:1160px;padding:14px 36px 40px}
+#iyaChallenges .iya-home-head{padding:32px;min-height:180px}
+#iyaChallenges .iya-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#iyaChallenges .iya-card{min-width:0;min-height:108px}
+#iyaChallenges .iya-card.iya-featured{grid-column:1/-1;min-height:116px;padding:18px}
+#iyaChallenges .iya-card:hover{border-color:#ac9165}
+#iyaChallenges #iyaDetails{max-width:720px;margin:0 auto}
+}</style><style id="iya-soft-08">
+@property --p{syntax:"<number>";inherits:false;initial-value:0}
+html,body{background:#fff;color:#20232a;color-scheme:light}
+#iyaChallenges{--accent:#25282b;--accent-dark:#1e2023;--ink:#20232a;--ink-soft:#73767c;--panel:#ededf0;background:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+#iyaChallenges .iya-shell{max-width:760px;padding:28px 24px 40px}
+#iyaChallenges .iya-screen.active{animation:soft-enter .36s cubic-bezier(.2,.75,.25,1) both}
+#iyaChallenges .iya-home-head{background:none;border:0;border-radius:0;min-height:0;padding:0;margin:0 0 20px;text-align:left;overflow:visible}
+#iyaChallenges h1{color:#181a1f;letter-spacing:-1.3px;font-size:clamp(30px,5vw,40px);line-height:1.15;font-weight:780;margin:0}
+#iyaChallenges .iya-list-head{color:#31343a;font-size:14px;margin:0 0 14px}
+#iyaChallenges .iya-list-head small{color:#85878c;font-size:11px}
+#iyaChallenges .iya-grid{display:flex;flex-direction:column;gap:12px;padding:0}
+#iyaChallenges [data-open="hedef2027"],#iyaChallenges [data-screen="hedef2027"]{--soft-bg:#e7ebdf;--soft-ink:#475c37;--soft-accent:#798e62;--soft-light:#f5f8ef}
+#iyaChallenges [data-open="ingilizce"],#iyaChallenges [data-screen="ingilizce"]{--soft-bg:#eae5f7;--soft-ink:#59477f;--soft-accent:#8a76b9;--soft-light:#f8f5ff}
+#iyaChallenges [data-open="ders"],#iyaChallenges [data-screen="ders"]{--soft-bg:#e3ecf8;--soft-ink:#3c5b82;--soft-accent:#7396c1;--soft-light:#f5f9ff}
+#iyaChallenges [data-open="yuz"],#iyaChallenges [data-screen="yuz"]{--soft-bg:#f7e6e9;--soft-ink:#8b485d;--soft-accent:#bc8191;--soft-light:#fff6f8}
+#iyaChallenges [data-open="kitap"],#iyaChallenges [data-screen="kitap"]{--soft-bg:#e5eedc;--soft-ink:#4c623a;--soft-accent:#849c6b;--soft-light:#f6f9f1}
+#iyaChallenges [data-open="ev"],#iyaChallenges [data-screen="ev"]{--soft-bg:#f5ebd9;--soft-ink:#795b2e;--soft-accent:#bd985f;--soft-light:#fff9ef}
+#iyaChallenges [data-open="odak"],#iyaChallenges [data-screen="odak"]{--soft-bg:#e7edf3;--soft-ink:#495f76;--soft-accent:#8299ae;--soft-light:#f6f9fc}
+#iyaChallenges .iya-card,#iyaChallenges .iya-card:nth-child(even),#iyaChallenges .iya-card.iya-featured{display:flex;align-items:center;gap:15px;min-height:108px;width:100%;padding:14px;border:1px solid #ffffff80;border-radius:21px;background:var(--soft-bg);color:var(--soft-ink);box-shadow:0 3px 8px #15203005;position:relative;overflow:hidden;isolation:isolate;transition:transform .2s,box-shadow .2s;animation:soft-enter .48s cubic-bezier(.2,.8,.25,1) both;text-align:left}
+#iyaChallenges .iya-card:nth-child(2){animation-delay:.055s}#iyaChallenges .iya-card:nth-child(3){animation-delay:.11s}#iyaChallenges .iya-card:nth-child(4){animation-delay:.165s}#iyaChallenges .iya-card:nth-child(5){animation-delay:.22s}#iyaChallenges .iya-card:nth-child(6){animation-delay:.275s}#iyaChallenges .iya-card:nth-child(7){animation-delay:.33s}
+#iyaChallenges .iya-card::after{content:"";position:absolute;width:65%;height:180%;top:-40%;left:-90%;background:linear-gradient(90deg,transparent,#ffffff60,transparent);transform:skewX(-22deg);pointer-events:none}
+#iyaChallenges .iya-card:active{transform:scale(.978);animation:none}
+#iyaChallenges .iya-card:active::after{animation:soft-sweep .5s ease}
+#iyaChallenges .iya-card .iya-icon,#iyaChallenges .iya-card:nth-child(even) .iya-icon,#iyaChallenges .iya-card.iya-featured .iya-icon{width:72px;height:72px;min-width:72px;display:grid;place-items:center;background:linear-gradient(145deg,#ffffffc9,#ffffff55)!important;border:1px solid #ffffffd9;box-shadow:0 4px 9px #1720300a,inset 0 1px 1px #fff;border-radius:19px;color:var(--soft-ink);overflow:hidden}
+#iyaChallenges .iya-card .iya-icon::before,#iyaChallenges .iya-detail-symbol::before{display:none}
+#iyaChallenges .iya-card .iya-icon svg,#iyaChallenges .iya-card.iya-featured .iya-icon svg{width:60px;height:60px;filter:none;transition:transform .24s cubic-bezier(.2,.7,.2,1)}
+#iyaChallenges .iya-card:active .iya-icon svg{transform:scale(.88) rotate(-5deg)}
+#iyaChallenges .iya-card-title,#iyaChallenges .iya-featured .iya-card-title{font-size:16px;line-height:1.35;letter-spacing:-.25px;font-weight:750;color:var(--soft-ink)}
+#iyaChallenges .iya-card-info{gap:5px;min-width:0}
+#iyaChallenges .iya-meta,#iyaChallenges .iya-featured .iya-meta{font-size:12px;font-weight:550;color:var(--soft-ink);opacity:.83}
+#iyaChallenges .iya-new-label{color:var(--soft-ink);background:#ffffff8c;border:0;border-radius:6px;padding:3px 6px;font-size:9px;letter-spacing:0}
+#iyaChallenges .iya-arrow{display:grid;place-items:center;flex:none;width:35px;height:35px;border-radius:50%;color:var(--soft-ink);background:#ffffffa8;opacity:1;transition:transform .2s,background .2s}
+#iyaChallenges .iya-arrow svg{transform:translateX(-1px)}
+#iyaChallenges .iya-detail-head{padding:13px 53px 6px;color:#222;min-height:80px}
+#iyaChallenges .iya-detail-head h2{font-size:clamp(18px,4.5vw,24px);color:var(--soft-ink)}
+#iyaChallenges .iya-subtitle{color:#686d74;font-size:13px;line-height:1.5}
+#iyaChallenges .iya-detail-symbol,#iyaChallenges [data-screen="hedef2027"] .iya-detail-symbol,#iyaChallenges [data-screen="ders"] .iya-detail-symbol,#iyaChallenges [data-screen="kitap"] .iya-detail-symbol{width:45px;height:45px;min-width:45px;background:var(--soft-bg)!important;border:0;box-shadow:none;border-radius:12px}
+#iyaChallenges .iya-detail-symbol svg{width:38px;height:38px;filter:none}
+#iyaChallenges .iya-back{background:#f3f4f5;border:1px solid #eee;color:#30343a}
+#iyaChallenges .iya-start{background:var(--soft-ink);color:#fff;border:0;box-shadow:none}
+#iyaChallenges .iya-start:active,#iyaChallenges .iya-back:active{transform:scale(.92)}
+#iyaChallenges .iya-timer-wrap{width:218px;height:218px;margin:28px auto}
+#iyaChallenges .iya-timer,#iyaChallenges [data-screen="hedef2027"] .iya-timer{width:218px;height:218px;padding:9px;background:conic-gradient(var(--soft-accent) calc(var(--p)*1%),var(--soft-bg) 0);box-shadow:0 0 0 7px var(--soft-light);transition:--p .45s linear;position:relative}
+#iyaChallenges .iya-timer-inner{background:#fff;color:var(--soft-ink);font-size:48px;letter-spacing:-2px;font-weight:730}
+#iyaChallenges .iya-timer.soft-running:after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--soft-accent);animation:soft-pulse 2s ease-out infinite;pointer-events:none}
+#iyaChallenges .iya-tasks,#iyaChallenges [data-screen="hedef2027"] .iya-tasks{padding:14px;background:var(--soft-light);border:1px solid var(--soft-bg);border-radius:21px}
+#iyaChallenges .iya-task,#iyaChallenges [data-screen="hedef2027"] .iya-task{background:#fff;border:1px solid var(--soft-bg);color:#32353b;border-radius:14px;padding:13px;min-height:65px;transition:background .24s,transform .24s,opacity .24s}
+#iyaChallenges .iya-task.done,#iyaChallenges [data-screen="hedef2027"] .iya-task.done{background:var(--soft-bg);border-color:var(--soft-accent);opacity:.78;animation:soft-check .36s ease both}
+#iyaChallenges .iya-done{background:var(--soft-ink);color:#fff;border-radius:10px;transition:transform .15s}
+#iyaChallenges .iya-done:active{transform:scale(.92)}
+#iyaChallenges .iya-toast{background:#303b2d;color:#fff;box-shadow:0 9px 30px #0002}
+#iyaChallenges .iya-toast.show{animation:soft-toast .35s ease both}
+#iyaChallenges .iya-overlay{background:#17202a65;backdrop-filter:blur(5px)}
+#iyaChallenges .iya-modal{background:#fff;border:0;color:#222;box-shadow:0 18px 50px #17202a26;border-radius:23px}
+#iyaChallenges .iya-overlay.open .iya-modal{animation:soft-check .4s ease both}
+#iyaChallenges .iya-stop{background:#272b31;color:#fff}
+#iyaChallenges button:focus-visible{outline:2px solid #5f6b73;outline-offset:3px}
+#iyaChallenges .soft-burst{position:fixed;width:0;height:0;pointer-events:none;z-index:1000000}
+#iyaChallenges .soft-burst i{position:absolute;width:7px;height:11px;border-radius:2px;animation:soft-confetti .7s cubic-bezier(.12,.6,.3,1) both}
+@keyframes soft-enter{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+@keyframes soft-sweep{from{left:-90%}to{left:135%}}
+@keyframes soft-pulse{0%{transform:scale(1);opacity:.65}100%{transform:scale(1.13);opacity:0}}
+@keyframes soft-check{0%{transform:scale(.96)}55%{transform:scale(1.018)}100%{transform:scale(1)}}
+@keyframes soft-toast{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+@keyframes soft-confetti{0%{opacity:1;transform:translate(0,0) rotate(0)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--spin))}}
+@media(hover:hover){#iyaChallenges .iya-card:hover{transform:translateY(-3px);box-shadow:0 9px 22px #26364912;border-color:#ffffffb0}#iyaChallenges .iya-card:hover .iya-icon svg{transform:scale(1.07) rotate(-3deg)}#iyaChallenges .iya-card:hover .iya-arrow{background:#fff;transform:translateX(2px)}}
+@media(min-width:900px){#iyaChallenges .iya-shell{max-width:1100px;padding:36px 36px 48px}#iyaChallenges .iya-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}#iyaChallenges .iya-card.iya-featured{grid-column:1/-1}#iyaChallenges #iyaDetails{max-width:660px}}
+@media(max-width:420px){#iyaChallenges .iya-shell{padding:24px 17px 36px}#iyaChallenges .iya-card,#iyaChallenges .iya-card.iya-featured{padding:12px;gap:11px;min-height:100px}#iyaChallenges .iya-card .iya-icon,#iyaChallenges .iya-card.iya-featured .iya-icon{width:65px;height:65px;min-width:65px;border-radius:17px}#iyaChallenges .iya-card .iya-icon svg,#iyaChallenges .iya-card.iya-featured .iya-icon svg{width:55px;height:55px}#iyaChallenges .iya-card-title,#iyaChallenges .iya-featured .iya-card-title{font-size:15px}#iyaChallenges .iya-arrow{width:31px;height:31px}}
+@media(prefers-reduced-motion:reduce){#iyaChallenges *,#iyaChallenges *::before,#iyaChallenges *::after{animation:none!important;transition:none!important}}
+</style><script src="./iya-programs.js?v=1"></script></body></html>
