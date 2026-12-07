@@ -73,10 +73,10 @@
     const weights=entries.map(e=>e[1]),min=Math.min(...weights),max=Math.max(...weights);
     const span=dayNumber(end)-dayNumber(start);
     const points=entries.slice().reverse().map(([day,kg])=>[span?5+290*(dayNumber(day)-dayNumber(start))/span:150,max===min?36:63-54*(kg-min)/(max-min)]);
-    for(const y of [10,36,63])graph.append(svgNode('line',{x1:0,x2:300,y1:y,y2:y,stroke:'#dae4da','stroke-dasharray':'2 4'}));
-    graph.append(svgNode('polyline',{points:points.map(p=>p.join(',')).join(' '),fill:'none',stroke:'#477356','stroke-width':2.3,'stroke-linejoin':'round'}));
+    for(const y of [10,36,63])graph.append(svgNode('line',{x1:0,x2:300,y1:y,y2:y,stroke:'#e0eaf2','stroke-dasharray':'2 4'}));
+    graph.append(svgNode('polyline',{points:points.map(p=>p.join(',')).join(' '),fill:'none',stroke:'#1679d3','stroke-width':2.3,'stroke-linejoin':'round'}));
     for(const [i,[x,y]] of points.entries()){
-      const dot=svgNode('circle',{cx:x,cy:y,r:points.length>60?1.4:3,fill:'#315b40'});
+      const dot=svgNode('circle',{cx:x,cy:y,r:points.length>60?1.4:3,fill:'#075ba8'});
       const caption=svgNode('title',{}),[day,kg]=entries[entries.length-1-i];caption.textContent=dateLabel(day)+' · '+formatNumber(kg)+' kg';dot.append(caption);graph.append(dot);
     }
     const axis=el('div',undefined,'axis');axis.append(el('small',dateLabel(start)),el('small',start===end?'':dateLabel(end)));
