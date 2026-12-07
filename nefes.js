@@ -61,6 +61,7 @@
     const fraction=run.pattern[i]>0?pos/run.pattern[i]:0, left=Math.ceil(seconds-elapsed);
     const scale=[.86+.38*fraction,1.24,1.24-.38*fraction,.86][i];
     $('orb').style.transform='scale('+(reduced.matches?1:scale)+')';
+    const mascot=$('breath-mascot');if(mascot){const breath=(scale-.86)/.38;mascot.style.transform=reduced.matches?'none':'scale('+(1+.06*breath)+','+(1+.10*breath)+')';const body=mascot.querySelector('.pingo-body');if(body)body.style.transform=reduced.matches?'none':'scale('+(1+.035*breath)+','+(1+.025*breath)+')';const beak=mascot.querySelector('.pingo-beak');if(beak)beak.style.transform=reduced.matches?'none':'scaleY('+(i===2?1+.18*(1-fraction):1)+')';}
     const phase=run.paused?t(['Duraklatıldı','Paused']):t(phases[i]);if($('phase').textContent!==phase)$('phase').textContent=phase;
     $('count').textContent=run.paused?'':Math.ceil(run.pattern[i]-pos);
     $('clock').textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');
