@@ -37,6 +37,8 @@ const dictionary=Object.freeze({
   "Günün sözü": "Quote of the day",
   "Kitaplar dünyanın saklı servetidir.": "Books are the world's hidden treasure.",
   "Bugünün küçük bir çabası, yarının büyük bir değişimine dönüşebilir.": "A small effort today can grow into a great change tomorrow.",
+  "İnsanları rahatsız eden şeyler değil, o şeyler hakkındaki düşünceleridir.": "Men are disturbed not by things, but by the views which they take of things.",
+  "Epiktetos": "Epictetus",
   "Günün Tavsiyesi ↗": "Daily Advice ↗",
   "Günün ilginç bilgisi": "Interesting Fact of the Day",
   "Ahtapotların üç kalbi vardır; ikisi solungaçlara, biri vücudun geri kalanına kan pompalar.": "Octopuses have three hearts: two pump blood to the gills, and one pumps it to the rest of the body.",
