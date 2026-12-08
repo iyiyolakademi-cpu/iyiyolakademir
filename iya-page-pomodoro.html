@@ -697,10 +697,9 @@ html,body{background:#000!important;margin:0!important}
     pause();
     let nextMode, msg;
     if(state.mode === 'work'){
-      parent.IYAActivity?.log('focus','',(+els.work.value||25)*60);
       const th = +els.threshold.value || 4;
-      state.streak += 1;
-      const willBeLong = state.streak % th === 0;
+      if(focusComplete){try{parent.IYAActivity?.log('focus','',state.total)}catch{}state.streak += 1;}
+      const willBeLong = focusComplete && state.streak % th === 0;
       nextMode = willBeLong ? 'long' : 'short';
       msg = willBeLong ? 'Harika iş çıkardın! Uzun mola zamanı.' : 'Odak turu bitti. Kısa mola zamanı.';
     } else {
@@ -708,6 +707,7 @@ html,body{background:#000!important;margin:0!important}
       nextMode = 'work';
       msg = 'Mola bitti. Haydi tekrar odağa dön.';
     }
+    if(!completed){setMode(nextMode);if(els.autoNext.checked)start();return;}
     startChimeLoop();
     openModal('Süre tamamlandı', msg);
     buddyReward.hidden=!focusComplete;
