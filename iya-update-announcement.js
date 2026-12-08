@@ -1,0 +1,33 @@
+(()=>{'use strict';
+const seenKey='iya-update-announcement-20261208-v1';let seen=false;try{seen=localStorage.getItem(seenKey)==='1'}catch{}
+if(seen)return;
+let panel=null,timer=0,delay=0,finished=false;
+const tr=(a,b)=>document.documentElement.lang==='en'?b:a;
+const isGuest=()=>typeof window.IYAMembership?.signedIn==='function'?!window.IYAMembership.signedIn():!window.IYACloud?.scope;
+const eligible=()=>{const home=document.getElementById('iya-home-host');return home&&!home.hidden&&!document.hidden&&!document.body.classList.contains('menu-open')&&!document.querySelector('dialog[open]')&&!document.documentElement.classList.contains('iya-keyboard-open')};
+const style=document.createElement('style');style.textContent=`
+#iya-update-announcement{position:fixed;z-index:995;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:min(440px,calc(100% - 24px));box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:13px 34px 13px 10px;border:1px solid #e5e8e5;border-radius:19px;background:#fff;color:#202522;box-shadow:0 10px 36px #15211925;transform:translateX(-50%);font:14px/1.45 system-ui,sans-serif;animation:iyaAnnouncementEnter .42s cubic-bezier(.2,.8,.2,1) both}
+html.iya-app-mode body:not(.iya-nav-hidden) #iya-update-announcement{bottom:calc(var(--iya-nav-height,76px) + 12px)}
+#iya-update-announcement[hidden],body.menu-open #iya-update-announcement,body:has(dialog[open]) #iya-update-announcement,html.iya-keyboard-open #iya-update-announcement{display:none!important}
+#iya-update-announcement .iya-update-mascot{width:66px;height:72px;flex:0 0 66px;display:grid;place-items:center;background:#f0f3ef;border-radius:14px;overflow:hidden}
+#iya-update-announcement .iya-update-mascot svg{width:64px;height:auto;animation:iyaAnnouncementWave 2.3s ease-in-out 2}
+#iya-update-announcement .iya-update-copy{flex:1;min-width:0}
+#iya-update-announcement strong{display:block;font-size:14px;line-height:1.35;letter-spacing:-.15px}
+#iya-update-announcement p{margin:4px 0 0;color:#5e665f;font-size:12px;line-height:1.45;overflow-wrap:anywhere}
+#iya-update-announcement .iya-update-signup{display:inline-block;margin:5px 0 0;padding:4px 0;border:0;background:none;color:#273e32;font:700 12px system-ui,sans-serif;text-align:left;cursor:pointer;min-height:30px;text-decoration:underline;text-underline-offset:3px}
+#iya-update-announcement .iya-update-signup[hidden]{display:none!important}
+#iya-update-announcement .iya-update-close{position:absolute;right:6px;top:6px;width:28px;height:28px;border:0;border-radius:50%;background:#f2f3f1;color:#515751;display:grid;place-items:center;font:20px/1 system-ui,sans-serif;cursor:pointer}
+#iya-update-announcement button:focus-visible{outline:2px solid #526b5b;outline-offset:2px}
+@keyframes iyaAnnouncementEnter{from{opacity:0;transform:translate(-50%,24px)}to{opacity:1;transform:translate(-50%,0)}}
+@keyframes iyaAnnouncementWave{0%,100%{transform:rotate(0)}25%{transform:rotate(-6deg) translateY(-2px)}65%{transform:rotate(4deg)}}
+@media(max-width:360px){#iya-update-announcement{gap:8px;padding-left:8px}#iya-update-announcement .iya-update-mascot{width:50px;height:60px;flex-basis:50px}#iya-update-announcement .iya-update-mascot svg{width:50px}}
+@media(prefers-reduced-motion:reduce){#iya-update-announcement,#iya-update-announcement .iya-update-mascot svg{animation:none}}
+`;document.head.append(style);
+function paint(){if(!panel)return;const guest=isGuest();panel.querySelector('strong').textContent=tr('Uygulama güncellendi!','The app has been updated!');panel.querySelector('p').textContent=tr('Yeni özellikler seni bekliyor!'+(guest?' Üye olmayı unutma.':''),'New features are waiting for you!'+(guest?' Don’t forget to sign up.':''));const btn=panel.querySelector('.iya-update-signup');btn.hidden=!guest;btn.textContent=tr('Ücretsiz üye ol','Sign up for free');panel.querySelector('.iya-update-close').setAttribute('aria-label',tr('Duyuruyu kapat','Dismiss announcement'))}
+function dismiss(){finished=true;clearTimeout(timer);clearTimeout(delay);panel?.remove();panel=null;observer.disconnect();document.removeEventListener('iya-home-route',route);document.removeEventListener('visibilitychange',route);window.removeEventListener('hashchange',route);window.removeEventListener('iya-language-change',paint)}
+function countdown(){clearTimeout(timer);timer=setTimeout(()=>{if(panel&&!panel.matches(':hover')&&!panel.contains(document.activeElement))dismiss();else countdown()},14000)}
+function show(){delay=0;if(finished||panel||!eligible())return;const source=document.querySelector('#iyaRobot svg');if(!source)return;panel=document.createElement('aside');panel.id='iya-update-announcement';panel.setAttribute('data-iya-no-translate','');panel.innerHTML='<div class="iya-update-mascot" aria-hidden="true"></div><div class="iya-update-copy"><div role="status" aria-live="polite"><strong></strong><p></p></div><button type="button" class="iya-update-signup"></button></div><button type="button" class="iya-update-close">×</button>';const clone=source.cloneNode(true);const ids=new Map();clone.querySelectorAll('[id]').forEach(el=>{const old=el.id,next='iya-announcement-'+old;ids.set(old,next);el.id=next});for(const el of [clone,...clone.querySelectorAll('*')])for(const at of [...el.attributes]){let value=at.value;for(const [old,next] of ids){value=value.replaceAll('url(#'+old+')','url(#'+next+')');if(value==='#'+old)value='#'+next}if(value!==at.value)el.setAttribute(at.name,value)}panel.querySelector('.iya-update-mascot').append(clone);panel.querySelector('.iya-update-close').onclick=dismiss;panel.querySelector('.iya-update-signup').onclick=()=>{dismiss();window.IYAMembership?.openSignup()};paint();document.body.append(panel);try{localStorage.setItem(seenKey,'1')}catch{}countdown()}
+function route(){if(finished)return;if(panel){if(!document.getElementById('iya-home-host')||document.getElementById('iya-home-host').hidden){dismiss();return}paint();return}if(!eligible()){clearTimeout(delay);delay=0;return}if(!delay)delay=setTimeout(show,1200)}
+const observer=new MutationObserver(route);observer.observe(document.documentElement,{attributes:true,attributeFilter:['lang','class']});observer.observe(document.body,{attributes:true,attributeFilter:['class']});const signup=document.getElementById('iya-auth-signup');if(signup)observer.observe(signup,{attributes:true,attributeFilter:['hidden']});for(const dialog of document.querySelectorAll('dialog'))observer.observe(dialog,{attributes:true,attributeFilter:['open']});
+document.addEventListener('iya-home-route',route);document.addEventListener('visibilitychange',route);window.addEventListener('hashchange',route);window.addEventListener('iya-language-change',paint);route();
+})();
