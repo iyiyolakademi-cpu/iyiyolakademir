@@ -74,7 +74,7 @@ function renderFilters(){
 function renderCards(){
  const query=current.query.trim().toLocaleLowerCase("tr-TR");
  const matched=lib.tests.filter(t=>(current.category==="all"||t.category===current.category)&&
-  (!query||(t.title+" "+t.description+" "+(categories[t.category]||"")).toLocaleLowerCase("tr-TR").includes(query)));
+  (!query||(t.title+" "+t.description+" "+(categories[t.category]||"")).toLocaleLowerCase("tr-TR").includes(query))).reverse();
  count.textContent=matched.length+" test";
  cards.innerHTML=matched.map(t=>'<article class="pt-card">'+
   '<div class="pt-card-head"><span class="pt-card-symbol" aria-hidden="true">'+esc(t.icon)+'</span><span class="pt-card-label">'+esc(categories[t.category]||"Keşif")+'</span></div>'+
