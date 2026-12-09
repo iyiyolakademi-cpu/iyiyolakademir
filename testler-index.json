@@ -598,5 +598,215 @@
     "category": "beyin",
     "title": "Bilgi İşleme Tarzın Ne Kadar Sistematik?",
     "categoryName": "Zihin"
+  },
+  {
+    "id": 101,
+    "category": "karakter",
+    "title": "Sözünün Arkasında Durabiliyor musun?",
+    "categoryName": "Karakter"
+  },
+  {
+    "id": 102,
+    "category": "iliski",
+    "title": "Birlikte Karar Alma Tarzın Nasıl?",
+    "categoryName": "İlişki"
+  },
+  {
+    "id": 103,
+    "category": "sosyal",
+    "title": "Yeni Ortamlarda Sohbet Başlatma Tarzın",
+    "categoryName": "Sosyal Yaşam"
+  },
+  {
+    "id": 104,
+    "category": "kariyer",
+    "title": "Geri Bildirimi Kullanma Alışkanlığın",
+    "categoryName": "Kariyer"
+  },
+  {
+    "id": 105,
+    "category": "beyin",
+    "title": "Öğrenirken Bilgiyi Düzenleme Alışkanlığın",
+    "categoryName": "Zihin"
+  },
+  {
+    "id": 106,
+    "category": "karakter",
+    "title": "Öz Güvenin Ne Kadar Sağlam?",
+    "categoryName": "Karakter"
+  },
+  {
+    "id": 107,
+    "category": "karakter",
+    "title": "Belirsizliğe Ne Kadar Tahammül Edebiliyorsun?",
+    "categoryName": "Karakter"
+  },
+  {
+    "id": 108,
+    "category": "karakter",
+    "title": "Sorumluluk Alma Düzeyin Nedir?",
+    "categoryName": "Karakter"
+  },
+  {
+    "id": 109,
+    "category": "karakter",
+    "title": "Stres Altında Ne Kadar Sakinsin?",
+    "categoryName": "Karakter"
+  },
+  {
+    "id": 110,
+    "category": "iliski",
+    "title": "Güven Vermede Ne Kadar İyisin?",
+    "categoryName": "İlişki"
+  },
+  {
+    "id": 111,
+    "category": "iliski",
+    "title": "Duygularını Açık İfade Edebiliyor musun?",
+    "categoryName": "İlişki"
+  },
+  {
+    "id": 112,
+    "category": "iliski",
+    "title": "İlişkide Çatışma Yönetimin Nasıl?",
+    "categoryName": "İlişki"
+  },
+  {
+    "id": 113,
+    "category": "iliski",
+    "title": "Romantik Uyum Düzeyin Nedir?",
+    "categoryName": "İlişki"
+  },
+  {
+    "id": 114,
+    "category": "sosyal",
+    "title": "Yeni Ortamlara Uyumun Nasıl?",
+    "categoryName": "Sosyal Yaşam"
+  },
+  {
+    "id": 115,
+    "category": "sosyal",
+    "title": "Topluluk Önünde Kendini İfade Edebiliyor musun?",
+    "categoryName": "Sosyal Yaşam"
+  },
+  {
+    "id": 116,
+    "category": "sosyal",
+    "title": "Arkadaşlıkta Ne Kadar Sadıksın?",
+    "categoryName": "Sosyal Yaşam"
+  },
+  {
+    "id": 117,
+    "category": "sosyal",
+    "title": "Sosyal Medyada Kendin misin?",
+    "categoryName": "Sosyal Yaşam"
+  },
+  {
+    "id": 118,
+    "category": "kariyer",
+    "title": "Girişimci Ruhun Ne Kadar Güçlü?",
+    "categoryName": "Kariyer"
+  },
+  {
+    "id": 119,
+    "category": "kariyer",
+    "title": "Zaman Yönetimin Ne Kadar İyi?",
+    "categoryName": "Kariyer"
+  },
+  {
+    "id": 120,
+    "category": "kariyer",
+    "title": "Görev Devretme Becerin Nasıl?",
+    "categoryName": "Kariyer"
+  },
+  {
+    "id": 121,
+    "category": "kariyer",
+    "title": "İş Disiplini Seviyen Nedir?",
+    "categoryName": "Kariyer"
+  },
+  {
+    "id": 122,
+    "category": "beyin",
+    "title": "Odak Süren Ne Kadar Güçlü?",
+    "categoryName": "Zihin"
+  },
+  {
+    "id": 123,
+    "category": "beyin",
+    "title": "Analitik Düşünme Seviyen Nedir?",
+    "categoryName": "Zihin"
+  },
+  {
+    "id": 124,
+    "category": "beyin",
+    "title": "Bilgiyi Yeni Durumlara Aktarabiliyor musun?",
+    "categoryName": "Zihin"
+  },
+  {
+    "id": 125,
+    "category": "beyin",
+    "title": "Zihinsel Yorgunluğunu Fark Edebiliyor musun?",
+    "categoryName": "Zihin"
+  },
+  {
+    "id": 126,
+    "category": "karakter",
+    "title": "Kendi Değerlerine Göre Yaşayabiliyor musun?",
+    "categoryName": "Karakter"
+  },
+  {
+    "id": 127,
+    "category": "karakter",
+    "title": "Merak Duygun Ne Kadar Canlı?",
+    "categoryName": "Karakter"
+  },
+  {
+    "id": 128,
+    "category": "karakter",
+    "title": "Kendine Karşı Ne Kadar Anlayışlısın?",
+    "categoryName": "Karakter"
+  },
+  {
+    "id": 129,
+    "category": "karakter",
+    "title": "Gündelik Hayatta Şükran Duyabiliyor musun?",
+    "categoryName": "Karakter"
+  },
+  {
+    "id": 130,
+    "category": "karakter",
+    "title": "Yardım İstemekte Ne Kadar Rahatsın?",
+    "categoryName": "Karakter"
+  },
+  {
+    "id": 131,
+    "category": "iliski",
+    "title": "İlişkide Kaliteli Zaman Yaratabiliyor musun?",
+    "categoryName": "İlişki"
+  },
+  {
+    "id": 132,
+    "category": "iliski",
+    "title": "İlişkide Takdirini Gösterebiliyor musun?",
+    "categoryName": "İlişki"
+  },
+  {
+    "id": 133,
+    "category": "iliski",
+    "title": "İlişkide Dijital Sınırlara Saygı Gösteriyor musun?",
+    "categoryName": "İlişki"
+  },
+  {
+    "id": 134,
+    "category": "iliski",
+    "title": "İlişkide Ortak Gelecek Planları Yapıyor musun?",
+    "categoryName": "İlişki"
+  },
+  {
+    "id": 135,
+    "category": "iliski",
+    "title": "İlişkide Günlük İşleri Adil Paylaşıyor musun?",
+    "categoryName": "İlişki"
   }
 ]
