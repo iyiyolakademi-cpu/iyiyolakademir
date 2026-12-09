@@ -123,3 +123,7 @@ tasks-simple.css, eski günlük görevlerin verisini koruyarak görev listesini 
 ### Teknik sınırlar ve veri koruma
 
 Bu sürüm, kullanıcıya özel içerikleri tarayıcı localStorage alanında saklar. Farklı cihazlarla eşitleme yoktur. Mektuplar, günlükler ve JSON yedekleri şifrelenmiş değildir. Gelecek tarihli mektup kilidi yalnızca arayüzdedir. Sayfa kapalıyken site tek başına bildirim gönderemez: .ics dosyaları takvim uygulamasına içe aktarılmalı ve cihazda takvim alarm izinleri etkin olmalıdır. Tarayıcı bildirimleri yalnızca sayfa açıkken çalışır; haricî takvimle oluşturulan hatırlatmalar, takvim uygulamasının şartlarına bağlıdır.
+
+## İçerik yayınlama kuralı — en yeni önce
+
+Yeni eklenen testler, blog yazıları, kitap özetleri, hikâyeler, tarifler, programlar ve diğer katalog içerikleri kendi listelerinde varsayılan olarak en üstte gösterilir. Kullanıcının seçtiği alternatif sıralamalar (A–Z, süre vb.) korunur. Kalıcı içerik kimlikleri, çeviri eşleşmeleri, sonuç kayıtları, favoriler ve okuma ilerlemeleri sıralama nedeniyle değişmemelidir. Yeni içerikleri veri dizisinin sonuna ekleyin veya eklenme tarihi kaydedin; arayüzde yeni → eski sıralayın. Yeni özellikler ilgili keşif veya kategori listesinde önde yer alır; sabit navigasyon ve günün içeriği korunur.
