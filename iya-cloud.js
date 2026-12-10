@@ -2,7 +2,7 @@
 (()=>{
 'use strict';
 if(window.IYACloud)return;
-const KEYS=new Set(['iyaCustomWheel','odak-pomodoro-v1','kisilikArsiviResultsV3','iya-reader-premium-v1','iyt-favorites-2027','iya-active-days-v1','iya-activity-v1','iya-profile-v1','iya-streak-celebrated-v1','iya-todo-weekdays-v1','iya-todo-sounds-v1','iya-weight-welcome-v1','iya-weight-v1','iya-weight-goal-v1','iya-water-v1','iya-journal-v1','iya-breath-v1','iya-language','iya-book-favorites-v1','iya-challenge-progress-v1','iya-programs-v1','iya-mood-v1','iya-content-read-v1']);
+const KEYS=new Set(['iyaCustomWheel','odak-pomodoro-v1','iya-pomodoro-session-v1','kisilikArsiviResultsV3','iya-reader-premium-v1','iyt-favorites-2027','iya-active-days-v1','iya-activity-v1','iya-profile-v1','iya-streak-celebrated-v1','iya-todo-weekdays-v1','iya-todo-sounds-v1','iya-weight-welcome-v1','iya-weight-v1','iya-weight-goal-v1','iya-water-v1','iya-journal-v1','iya-breath-v1','iya-language','iya-book-favorites-v1','iya-challenge-progress-v1','iya-programs-v1','iya-mood-v1','iya-content-read-v1']);
 const authKey='sb-jcnokkpduzdgymwvxuoh-auth-token',prefix='iya-cloud-v1:';
 const storage=window.localStorage,proto=Storage.prototype,nativeGet=proto.getItem,nativeSet=proto.setItem,nativeRemove=proto.removeItem;
 const get=k=>nativeGet.call(storage,k),set=(k,v)=>nativeSet.call(storage,k,v),remove=k=>nativeRemove.call(storage,k);
@@ -30,6 +30,8 @@ proto.setItem=function(k,v){k=String(k);v=String(v);if(this!==storage||!scope||!
 proto.removeItem=function(k){k=String(k);if(this!==storage||!scope||!KEYS.has(k))return nativeRemove.call(this,k);remove(dataKey(scope,k));mark(k)};
 function mergeRaw(k,before,local,remote){
  if(local===remote)return local;
+ if(k==='iya-pomodoro-session-v1'){try{const l=JSON.parse(local||'null'),r=JSON.parse(remote||'null');return !r||(l&&Number(l.stamp)>=Number(r.stamp))?local:remote}catch{return undefined}}
+ if(k==='iya-activity-v1'){try{const l=JSON.parse(local||'[]'),r=JSON.parse(remote||'[]');const b=JSON.parse(JSON.parse(before||'null')||'[]');if(![l,r,b].every(Array.isArray))return undefined;const out=[...r];const seen=new Set(r.filter(x=>x.type==='focus'&&x.id).map(x=>x.id));const counts=new Map();for(const x of b){const k=JSON.stringify(x);counts.set(k,(counts.get(k)||0)+1)}for(const x of l){const k=JSON.stringify(x),n=counts.get(k)||0;if(n){counts.set(k,n-1);continue}if(x.type==='focus'&&x.id){if(seen.has(x.id))continue;seen.add(x.id)}out.push(x)}return JSON.stringify(out)}catch{return undefined}}
  if(k==='iya-content-read-v1'){try{const l=JSON.parse(local||'{}'),r=JSON.parse(remote||'{}');if(!l||!r||Array.isArray(l)||Array.isArray(r)||typeof l!=='object'||typeof r!=='object')return undefined;const out=Object.create(null);for(const source of [l,r])for(const [id,stamp] of Object.entries(source))if(/^(blog|book|story):/.test(id)&&Number.isFinite(stamp)&&stamp>0)out[id]=Math.max(out[id]||0,stamp);return JSON.stringify(out)}catch{return undefined}}
 
  let base;try{base=JSON.parse(before)}catch{}
@@ -52,7 +54,7 @@ async function pull(){
  if(get(dataKey(id,k))!==raw){if(raw===null)remove(dataKey(id,k));else set(dataKey(id,k),raw);changed.push(k)}
  set(baseKey(id,k),row.updated_at);set(prefix+id+':snapshot:'+k,JSON.stringify(raw));
  }
- if(changed.length){if(changed.includes('iya-content-read-v1'))window.dispatchEvent(new Event('iya-content-read-sync'));for(const frame of document.querySelectorAll('iframe')){try{if(changed.includes('iya-content-read-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-content-read-sync'));if(changed.includes('iya-mood-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-mood-refresh'));if(changed.includes('iya-programs-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-program-refresh'));if(changed.includes('iya-profile-v1')||changed.includes('iya-active-days-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-profile-refresh'));if(changed.some(k=>['iya-weight-v1','iya-water-v1','iya-breath-v1','iya-journal-v1'].includes(k)))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-page-refresh'));}catch{}}window.dispatchEvent(new CustomEvent('iya-cloud-updated',{detail:changed}));status('Bulut verileri güncellendi.');}
+ if(changed.length){if(changed.includes('iya-content-read-v1'))window.dispatchEvent(new Event('iya-content-read-sync'));for(const frame of document.querySelectorAll('iframe')){try{if(changed.includes('iya-content-read-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-content-read-sync'));if(changed.includes('iya-pomodoro-session-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-pomodoro-sync'));if(changed.includes('iya-mood-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-mood-refresh'));if(changed.includes('iya-programs-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-program-refresh'));if(changed.includes('iya-profile-v1')||changed.includes('iya-active-days-v1'))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-profile-refresh'));if(changed.some(k=>['iya-weight-v1','iya-water-v1','iya-breath-v1','iya-journal-v1'].includes(k)))frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-page-refresh'));}catch{}}window.dispatchEvent(new CustomEvent('iya-cloud-updated',{detail:changed}));status('Bulut verileri güncellendi.');}
  }catch{}finally{pulling=false;lastPull=Date.now()}
 }
 function pending(id,k){try{return JSON.parse(get(dirtyKey(id,k))||'null')}catch{return null}}
@@ -74,7 +76,7 @@ async function flush(){
  const current=pending(id,k);if(current?.stamp!==d.stamp){failed=true;continue}
  const merged=mergeRaw(k,d.before,raw,remote.data.value?.raw);
  if(merged===undefined){conflicts++;continue}
- raw=merged;if(raw===null)remove(dataKey(id,k));else set(dataKey(id,k),raw);
+ raw=merged;if(raw===null)remove(dataKey(id,k));else set(dataKey(id,k),raw);if(k==='iya-pomodoro-session-v1')for(const frame of document.querySelectorAll('iframe')){try{frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('iya-pomodoro-sync'))}catch{}}
  result=await client.from('iya_account_state').update({value:{raw},updated_at:new Date().toISOString()}).eq('user_id',id).eq('feature_key',k).eq('updated_at',remote.data.updated_at).select('updated_at').maybeSingle();
  }
  if(result.error){failed=true;continue}if(!result.data){conflicts++;continue}
@@ -100,7 +102,7 @@ async function connect(c,session,event){
  for(const row of result.data||[]){const k=row.feature_key;if(!KEYS.has(k)||!row.value||!Object.prototype.hasOwnProperty.call(row.value,'raw'))continue;
  const dirty=pending(id,k),raw=row.value.raw;
  if(dirty){if(get(dataKey(id,k))===raw){set(baseKey(id,k),row.updated_at);set(prefix+id+':snapshot:'+k,JSON.stringify(raw));remove(dirtyKey(id,k))}
- else if(!dirty.base){if(k==='iya-content-read-v1'){const union=mergeRaw(k,null,get(dataKey(id,k)),raw);if(union!==undefined){set(dataKey(id,k),union);set(baseKey(id,k),row.updated_at);set(dirtyKey(id,k),JSON.stringify({...dirty,base:row.updated_at}));changed=true}}else if(k==='iya-active-days-v1'){try{const union=[...new Set([...JSON.parse(raw||'[]'),...JSON.parse(get(dataKey(id,k))||'[]')])].sort();set(dataKey(id,k),JSON.stringify(union));set(baseKey(id,k),row.updated_at);set(dirtyKey(id,k),JSON.stringify({...dirty,base:row.updated_at}));changed=true}catch{}}}continue}
+ else if(!dirty.base){if(k==='iya-content-read-v1'||k==='iya-pomodoro-session-v1'||k==='iya-activity-v1'){const union=mergeRaw(k,null,get(dataKey(id,k)),raw);if(union!==undefined){set(dataKey(id,k),union);set(baseKey(id,k),row.updated_at);set(dirtyKey(id,k),JSON.stringify({...dirty,base:row.updated_at}));changed=true}}else if(k==='iya-active-days-v1'){try{const union=[...new Set([...JSON.parse(raw||'[]'),...JSON.parse(get(dataKey(id,k))||'[]')])].sort();set(dataKey(id,k),JSON.stringify(union));set(baseKey(id,k),row.updated_at);set(dirtyKey(id,k),JSON.stringify({...dirty,base:row.updated_at}));changed=true}catch{}}}continue}
  if(get(dataKey(id,k))!==raw){if(raw===null)remove(dataKey(id,k));else if(typeof raw==='string')set(dataKey(id,k),raw);changed=true}
  set(baseKey(id,k),row.updated_at);set(prefix+id+':snapshot:'+k,JSON.stringify(raw));
  }
