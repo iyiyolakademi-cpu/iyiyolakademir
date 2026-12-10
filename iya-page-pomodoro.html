@@ -1,4 +1,4 @@
-<!doctype html><html lang="tr"><head><script src="./iya-cloud.js?v=20261207-stability"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Pomodoro | İyi Yol Akademi</title><style>html,body{margin:0;padding:0;min-height:100%;width:100%}body{overflow-x:hidden}body>p:empty{display:none;margin:0}html{scrollbar-width:thin}button,a,input,select,textarea{touch-action:manipulation}</style><style>
+<!doctype html><html lang="tr"><head><script src="./iya-cloud.js?v=20261210-pomodoro"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Pomodoro | İyi Yol Akademi</title><style>html,body{margin:0;padding:0;min-height:100%;width:100%}body{overflow-x:hidden}body>p:empty{display:none;margin:0}html{scrollbar-width:thin}button,a,input,select,textarea{touch-action:manipulation}</style><style>
 
 #odak-mobiroller{
   width:100%!important;
@@ -318,7 +318,7 @@ html,body{background:#000!important;margin:0!important}
 #odak-mobiroller #iyaFocusReward[hidden]{display:none!important}
 #odak-mobiroller #iyaFocusReward svg{width:112px;height:106px;display:block;margin:0 auto 3px}
 @media(max-width:360px){#odak-mobiroller .iya-focus-buddy svg{width:37px;height:37px}#odak-mobiroller .iya-focus-buddy-msg{font-size:10px}}
-</style><script src="./iya-celebrate.js?v=20261208-1"></script></head><body><!-- ODAK POMODORO · 2027 YILBAŞI ÖZEL · MOBIROLLER KAYNAK KOD -->
+</style><script src="./iya-celebrate.js?v=20261208-1"></script><style>html,body{height:100%;min-height:100%;}#odak-mobiroller,#odak-mobiroller .app{min-height:100vh!important;min-height:100dvh!important;}</style></head><body><!-- ODAK POMODORO · 2027 YILBAŞI ÖZEL · MOBIROLLER KAYNAK KOD -->
 
 <div id="odak-mobiroller">
 <div class="winter-lights" aria-hidden="true"><i class="winter-bulb" style="--x: 3%; --y: 6.7px; --c: #e9c77c; --d: -1.9s;"></i><i class="winter-bulb" style="--x: 10%; --y: 10.4px; --c: #c86b62; --d: -2.1s;"></i><i class="winter-bulb" style="--x: 17%; --y: 13.5px; --c: #e9c77c; --d: -2.9s;"></i><i class="winter-bulb" style="--x: 24%; --y: 15.9px; --c: #7fbc96; --d: -0.6s;"></i><i class="winter-bulb" style="--x: 31%; --y: 17.8px; --c: #e9c77c; --d: -0.2s;"></i><i class="winter-bulb" style="--x: 38%; --y: 19.1px; --c: #c86b62; --d: -2.5s;"></i><i class="winter-bulb" style="--x: 45%; --y: 19.9px; --c: #e9c77c; --d: -1.0s;"></i><i class="winter-bulb" style="--x: 52%; --y: 20.0px; --c: #7fbc96; --d: -1.1s;"></i><i class="winter-bulb" style="--x: 59%; --y: 19.5px; --c: #e9c77c; --d: -2.4s;"></i><i class="winter-bulb" style="--x: 66%; --y: 18.5px; --c: #c86b62; --d: -0.6s;"></i><i class="winter-bulb" style="--x: 73%; --y: 16.8px; --c: #e9c77c; --d: -2.7s;"></i><i class="winter-bulb" style="--x: 80%; --y: 14.6px; --c: #7fbc96; --d: -1.5s;"></i><i class="winter-bulb" style="--x: 87%; --y: 11.8px; --c: #e9c77c; --d: -0.2s;"></i><i class="winter-bulb" style="--x: 94%; --y: 8.4px; --c: #c86b62; --d: -2.8s;"></i></div>
@@ -380,7 +380,7 @@ html,body{background:#000!important;margin:0!important}
   const $ = (s, el=document) => el.querySelector(s);
   const $$ = (s, el=document) => [...el.querySelectorAll(s)];
 
-  const state = { mode:'work', running:false, remaining:25*60, total:25*60, cyclesDone:0, timerId:null, streak:0 };
+  const state = { mode:'work', running:false, remaining:25*60, total:25*60, cyclesDone:0, timerId:null, streak:0, endsAt:0, sessionId:'', stamp:0 };
   let panelOpen = true;
   const buddy=document.querySelector('.iya-focus-buddy .pingo-mascot'),buddyMsg=document.getElementById('iyaFocusBuddyMsg'),buddyReward=document.getElementById('iyaFocusReward');
   function buddyGreeting(){if(!buddy||!buddyMsg)return;buddyMsg.textContent=document.documentElement.lang==='en'?'Ready? Let’s focus together.':'Hazırsan birlikte odaklanalım.';if(!state.running){delete buddy.dataset.act;void buddy.getBoundingClientRect();buddy.dataset.act='wave'}}
@@ -396,6 +396,10 @@ html,body{background:#000!important;margin:0!important}
   };
 
   const STORE_KEY = 'odak-pomodoro-v1';
+  const SESSION_KEY = 'iya-pomodoro-session-v1';
+  function persistSession(){state.stamp=Math.max(Date.now(),state.stamp+1);try{localStorage.setItem(SESSION_KEY,JSON.stringify({mode:state.mode,running:state.running,remaining:state.remaining,total:state.total,endsAt:state.endsAt,sessionId:state.sessionId,streak:state.streak,stamp:state.stamp}));parent.IYACloud?.schedule();}catch{}}
+  function restoreSession(){try{const v=JSON.parse(localStorage.getItem(SESSION_KEY)||'null');if(!v||!['work','short','long'].includes(v.mode)||!Number.isFinite(v.total)||v.total<=0||!Number.isFinite(v.remaining)||!Number.isFinite(v.stamp)||v.stamp<state.stamp)return;clearInterval(state.timerId);setMode(v.mode);Object.assign(state,{running:!!v.running&&Number.isFinite(v.endsAt)&&v.endsAt>0,remaining:Math.max(0,Math.min(v.total,v.remaining)),total:v.total,endsAt:v.endsAt||0,sessionId:v.sessionId||'',streak:v.streak||0,stamp:v.stamp});els.playIcon.style.display=state.running?'none':'block';els.pauseIcon.style.display=state.running?'block':'none';panelOpen=true;updateUiState();if(state.running){state.timerId=setInterval(tick,1000);tick();}else{updateTime();updateRing(state.remaining/state.total);}}catch{}}
+  function recoverView(){if(document.hidden)return;restoreSession();tick();document.documentElement.classList.remove('iya-initializing');els.drawerOverlay.classList.remove('open');panelOpen=true;updateUiState();}
   const originalTitle = document.title;
   const languageKey='iya-language';
   const translations=Object.freeze({"Ayarlar":"Settings","Odak Zamanı":"Focus Time","2027 · KIŞ ÖZEL":"2027 · WINTER SPECIAL","Odak":"Focus","Kısa Mola":"Short Break","Uzun Mola":"Long Break","ODAK ZAMANI":"FOCUS TIME","KISA MOLA":"SHORT BREAK","UZUN MOLA":"LONG BREAK","Kontroller":"Controls","Yağmur":"Rain","Okyanus":"Ocean","Ateş":"Fire","Doğa":"Nature","Çal":"Play","Durdur":"Stop","Sıfırla":"Reset","Başlat / Duraklat":"Start / Pause","Başlat":"Start","Duraklat":"Pause","Turu geç":"Skip session","Yeni yıl, yeni hedefler. ❄":"New year, new goals. ❄","Odak (dk)":"Focus (min)","Kısa mola (dk)":"Short break (min)","Uzun mola (dk)":"Long break (min)","Uzun mola eşiği":"Sessions before long break","Otomatik mod geçişi":"Automatic mode switching","Bitiş sesi aktif":"Completion sound enabled","Şu an çalışıyorum:":"Working on:","(opsiyonel görev adı)":"(optional task name)","Kapat":"Close","Süre tamamlandı":"Session complete","Kısa mola zamanı.":"Time for a short break.","Devam Et":"Continue","Harika iş çıkardın! Uzun mola zamanı.":"Great work! Time for a long break.","Odak turu bitti. Kısa mola zamanı.":"Focus session complete. Time for a short break.","Mola bitti. Haydi tekrar odağa dön.":"Break over. Let’s get back to focusing.","Müziği kapat":"Pause music","Müziği başlat":"Play music","Pomodoro | İyi Yol Akademi":"Pomodoro | İyi Yol Akademi"});
@@ -667,14 +671,18 @@ html,body{background:#000!important;margin:0!important}
 
   function tick(){
     if(!state.running) return;
-    state.remaining -= 1;
+    state.remaining = Math.max(0,Math.ceil((state.endsAt-Date.now())/1000));
     updateRing(Math.max(0,state.remaining)/state.total);
     updateTime();
     if(state.remaining <= 0) finishPhase();
   }
   function start(){
+    if(state.running)return;
     getCtx();
     state.running = true;
+    state.endsAt=Date.now()+state.remaining*1000;
+    if(!state.sessionId)state.sessionId=globalThis.crypto?.randomUUID?.()||String(Date.now())+'-'+Math.random();
+    persistSession();
     els.playIcon.style.display='none'; els.pauseIcon.style.display='block';
     state.timerId = setInterval(tick, 1000);
     updateTime();
@@ -682,23 +690,25 @@ html,body{background:#000!important;margin:0!important}
     updateUiState();
   }
   function pause(){
-    state.running=false; clearInterval(state.timerId);
+    if(state.running)state.remaining=Math.max(0,Math.ceil((state.endsAt-Date.now())/1000));
+    state.running=false; state.endsAt=0; clearInterval(state.timerId);
     els.playIcon.style.display='block'; els.pauseIcon.style.display='none';
     updateTime();
     panelOpen = true;
     updateUiState();
   }
-  function togglePlay(){ state.running ? pause() : start(); }
-  function reset(){ pause(); setMode(state.mode); }
+  function togglePlay(){ if(state.running){if(state.endsAt<=Date.now()){tick();return;}pause();persistSession();}else start(); }
+  function reset(){ pause(); state.sessionId='';setMode(state.mode);persistSession(); }
   function skip(){ finishPhase(false); }
 
   function finishPhase(completed=true){
     const focusComplete=completed&&state.mode==='work';
-    pause();
+    const sessionId=state.sessionId;
+    pause();state.sessionId='';
     let nextMode, msg;
     if(state.mode === 'work'){
       const th = +els.threshold.value || 4;
-      if(focusComplete){try{parent.IYAActivity?.log('focus','',state.total)}catch{}state.streak += 1;}
+      if(focusComplete){try{parent.IYAActivity?.log('focus',sessionId,state.total,true)}catch{}state.streak += 1;}
       const willBeLong = focusComplete && state.streak % th === 0;
       nextMode = willBeLong ? 'long' : 'short';
       msg = willBeLong ? 'Harika iş çıkardın! Uzun mola zamanı.' : 'Odak turu bitti. Kısa mola zamanı.';
@@ -707,12 +717,12 @@ html,body{background:#000!important;margin:0!important}
       nextMode = 'work';
       msg = 'Mola bitti. Haydi tekrar odağa dön.';
     }
-    if(!completed){setMode(nextMode);if(els.autoNext.checked)start();return;}
-    startChimeLoop();
+    if(!completed){setMode(nextMode);persistSession();if(els.autoNext.checked)start();return;}
+    if(!document.hidden && els.soundToggle.checked)startChimeLoop();
     openModal('Süre tamamlandı', msg);
     buddyReward.hidden=!focusComplete;
     if(focusComplete&&!els.autoNext.checked){const art=buddyReward.querySelector('svg');delete art.dataset.act;void art.getBoundingClientRect();art.dataset.act='clap';window.IYACelebrate?.show({kind:nextMode==='long'?'milestone':'focus',host:els.overlay});}
-    setMode(nextMode);
+    setMode(nextMode);persistSession();
     if(els.autoNext.checked){ closeModal(); stopChimeLoop(); start(); }
   }
 
@@ -755,11 +765,11 @@ html,body{background:#000!important;margin:0!important}
     // Web sürümünde site menüsü görünür kalır.
   }
 
-  els.modeBtns.forEach(b=> b.addEventListener('click', ()=> { if(!state.running) setMode(b.dataset.mode); }));
+  els.modeBtns.forEach(b=> b.addEventListener('click', ()=> { if(!state.running){state.sessionId='';setMode(b.dataset.mode);persistSession();} }));
   els.playBtn.addEventListener('click', (e)=>{ e.stopPropagation(); togglePlay(); });
   els.resetBtn.addEventListener('click', (e)=>{ e.stopPropagation(); reset(); });
   els.stopBtn.addEventListener('click', (e)=>{ e.stopPropagation(); skip(); });
-  [els.work, els.short, els.long, els.threshold].forEach(i=> i.addEventListener('change', ()=>{ saveAll(); if(!state.running) setMode(state.mode); }));
+  [els.work, els.short, els.long, els.threshold].forEach(i=> i.addEventListener('change', ()=>{ saveAll(); if(!state.running){state.sessionId='';setMode(state.mode);persistSession();} }));
   [els.autoNext, els.soundToggle].forEach(i=> i.addEventListener('change', saveAll));
   els.stopSoundBtn.addEventListener('click', ()=>{ stopChimeLoop(); closeModal(); });
   els.overlay.addEventListener('click', e=>{ if(e.target===els.overlay){ stopChimeLoop(); closeModal(); } });
@@ -768,13 +778,18 @@ html,body{background:#000!important;margin:0!important}
   els.drawerClose.addEventListener('click', ()=> els.drawerOverlay.classList.remove('open'));
   els.drawerOverlay.addEventListener('click', e=>{ if(e.target===els.drawerOverlay) els.drawerOverlay.classList.remove('open'); });
 
-  document.addEventListener('visibilitychange', ()=>{ if(!document.hidden && state.running) updateTime(); });
+  document.addEventListener('visibilitychange',recoverView);
+  window.addEventListener('pageshow',recoverView);
+  window.addEventListener('iya-pomodoro-resume',recoverView);
+  window.addEventListener('iya-pomodoro-sync',restoreSession);
+  window.addEventListener('storage',e=>{if(e.key===SESSION_KEY||e.key?.endsWith(':data:'+SESSION_KEY))restoreSession();});
 
   loadAll();
   updateTaskLine();
   setMode('work');
   updateUiState();
   alwaysFullscreen();
+  restoreSession();
   collectStaticText();refreshLanguage();buddyGreeting();
   window.addEventListener('iya-language-change',e=>changeLanguage(e.detail?.language));
   window.addEventListener('storage',e=>{if(e.key===languageKey)changeLanguage(e.newValue);});
