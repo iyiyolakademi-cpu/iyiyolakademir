@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://iyiyolakademi-cpu.github.io/iyiyolakademir/sitemap.xml
+Sitemap: https://iyiyolakademi.com/sitemap.xml
