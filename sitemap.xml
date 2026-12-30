@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/blog.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/tarifler.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/testler.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/yapilacaklar.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/hesaplama.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/gizlilik.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/yayin-ilkeleri.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/pomodoro.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/gelisim-araclari.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/premium-testler.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/arama.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://iyiyolakademi-cpu.github.io/iyiyolakademir/kaydedilenler.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://iyiyolakademi.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://iyiyolakademi.com/blog.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://iyiyolakademi.com/tarifler.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://iyiyolakademi.com/testler.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://iyiyolakademi.com/yapilacaklar.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://iyiyolakademi.com/hesaplama.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://iyiyolakademi.com/yayin-ilkeleri.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://iyiyolakademi.com/gizlilik.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://iyiyolakademi.com/pomodoro.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://iyiyolakademi.com/gelisim-araclari.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://iyiyolakademi.com/premium-testler.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://iyiyolakademi.com/arama.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://iyiyolakademi.com/kaydedilenler.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
 </urlset>
