@@ -40,5 +40,6 @@ jobs:
           git add favicon.png
           if ! git diff --cached --quiet; then
             git commit -m "Add 512x512 PNG favicon"
+            git pull --rebase origin main
             git push
           fi
