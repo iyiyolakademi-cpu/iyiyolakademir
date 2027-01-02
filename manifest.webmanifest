@@ -10,9 +10,9 @@
   "lang": "tr",
   "icons": [
     {
-      "src": "./iya-home-icon-2027.webp?v=20270101-brand",
-      "sizes": "320x320",
-      "type": "image/webp",
+      "src": "./favicon.png?v=20270102",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
